@@ -4550,6 +4550,242 @@
    ],
    "body_file": "content/articles/apple-gains-us-phone-shipments-fall.html",
    "head_title": "Apple gains as US phone shipments fall 9 percent | Wire Willow"
+  },
+  {
+   "id": "banned-nvidia-chips",
+   "slug": "banned-nvidia-blackwell-chips-shanghai",
+   "edition": "2026-11-28-midday",
+   "url": "/2026/11/28/banned-nvidia-blackwell-chips-shanghai/",
+   "title": "Banned Nvidia Blackwell chips found in Shanghai",
+   "dek": "A GB300 rack was pledged as collateral at a Shanghai data center tied to Alice Huang, the Megaspeed executive at the center of Nvidia's export scandal.",
+   "category": "industry",
+   "date": "2026-11-28",
+   "published": "2026-11-28T15:07:52-08:00",
+   "modified": "2026-11-28T15:07:52-08:00",
+   "read_time": "2 min read",
+   "image": "/images/banned-nvidia-blackwell-chips-shanghai.webp",
+   "image_alt": "Glowing green server racks with computer chips inside a data center, with shipping crates and a red warning light",
+   "og_image": "https://wirewillow.com/images/og-banned-nvidia-blackwell-chips-shanghai.jpg",
+   "caption": "Illustration: Wire Willow. Banned Blackwell chips turned up at a Shanghai data center tied to Alice Huang, the Megaspeed executive at the center of Nvidia's export scandal.",
+   "sources": [
+    [
+     "Engadget",
+     "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/"
+    ],
+    [
+     "Gizmodo",
+     "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169"
+    ]
+   ],
+   "body_file": "content/articles/banned-nvidia-blackwell-chips-shanghai.html",
+   "head_title": "Banned Nvidia Blackwell chips found in Shanghai | Wire Willow"
+  },
+  {
+   "id": "openai-countersues-apple",
+   "slug": "openai-countersues-apple-trade-secrets",
+   "edition": "2026-11-28-midday",
+   "url": "/2026/11/28/openai-countersues-apple-trade-secrets/",
+   "title": "OpenAI countersues Apple over trade secrets",
+   "dek": "OpenAI accuses Apple of stealing its own secrets and threatening shared suppliers, flipping a July lawsuit over two former Apple engineers.",
+   "category": "industry",
+   "date": "2026-11-28",
+   "published": "2026-11-28T15:07:52-08:00",
+   "modified": "2026-11-28T15:07:52-08:00",
+   "read_time": "2 min read",
+   "image": "/images/openai-countersues-apple-trade-secrets.webp",
+   "image_alt": "Two smartphones facing each other across a courtroom table with a judge's gavel between them",
+   "og_image": "https://wirewillow.com/images/og-openai-countersues-apple-trade-secrets.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI has countersued Apple, accusing it of stealing trade secrets and threatening shared suppliers.",
+   "sources": [
+    [
+     "Engadget",
+     "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+    ]
+   ],
+   "body_file": "content/articles/openai-countersues-apple-trade-secrets.html",
+   "head_title": "OpenAI countersues Apple over trade secrets | Wire Willow"
+  },
+  {
+   "id": "air-force-cloud-one",
+   "slug": "air-force-cloud-one-breach",
+   "edition": "2026-11-28-midday",
+   "url": "/2026/11/28/air-force-cloud-one-breach/",
+   "title": "Air Force cloud platform breached by hackers",
+   "dek": "Intruders reached the Cloud One control plane, which runs personnel, pay and munitions systems, and no one knows what they took.",
+   "category": "industry",
+   "date": "2026-11-28",
+   "published": "2026-11-28T15:07:52-08:00",
+   "modified": "2026-11-28T15:07:52-08:00",
+   "read_time": "2 min read",
+   "image": "/images/air-force-cloud-one-breach.webp",
+   "image_alt": "A glowing cloud server with a red warning triangle and a military radar screen behind it",
+   "og_image": "https://wirewillow.com/images/og-air-force-cloud-one-breach.jpg",
+   "caption": "Illustration: Wire Willow. Hackers broke into the Air Force's Cloud One platform, which runs personnel, pay and munitions systems.",
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/"
+    ],
+    [
+     "Engadget",
+     "https://www.engadget.com/2329586/hackers-reportedly-infiltrated-the-air-force-cloud-systems/"
+    ]
+   ],
+   "body_file": "content/articles/air-force-cloud-one-breach.html",
+   "head_title": "Air Force cloud platform breached by hackers | Wire Willow"
+  },
+  {
+   "id": "trump-intel-10-percent",
+   "slug": "trump-pressed-intel-10-percent-stake",
+   "edition": "2026-11-28-midday",
+   "url": "/2026/11/28/trump-pressed-intel-10-percent-stake/",
+   "title": "Court files show Trump pressed Intel for 10%",
+   "dek": "Unsealed documents show a Commerce lawyer told Intel's board the 10% stake was not a negotiation and rejection would bring consequences.",
+   "category": "finance",
+   "date": "2026-11-28",
+   "published": "2026-11-28T15:07:52-08:00",
+   "modified": "2026-11-28T15:07:52-08:00",
+   "read_time": "2 min read",
+   "image": "/images/trump-pressed-intel-10-percent-stake.webp",
+   "image_alt": "A computer chip on a desk beside a stack of legal documents and a government seal",
+   "og_image": "https://wirewillow.com/images/og-trump-pressed-intel-10-percent-stake.jpg",
+   "caption": "Illustration: Wire Willow. Unsealed court documents show the Trump administration pressed Intel's board to hand over a 10% stake.",
+   "sources": [
+    [
+     "Ars Technica (WIRED report)",
+     "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
+    ],
+    [
+     "Data Center Dynamics",
+     "https://www.datacenterdynamics.com/en/news/trump-administration-pressured-intel-into-accepting-govt-stake-in-company-lawsuit-documents-allege/"
+    ]
+   ],
+   "body_file": "content/articles/trump-pressed-intel-10-percent-stake.html",
+   "head_title": "Court files show Trump pressed Intel for 10% | Wire Willow"
+  },
+  {
+   "id": "la-schools-ai-overviews",
+   "slug": "la-schools-block-google-ai-overviews",
+   "edition": "2026-11-28-midday",
+   "url": "/2026/11/28/la-schools-block-google-ai-overviews/",
+   "title": "LA schools block Google AI search summaries",
+   "dek": "Los Angeles Unified, with about 500,000 students, quietly disabled AI Overviews after Google said search and AI could not be separated.",
+   "category": "ai",
+   "date": "2026-11-28",
+   "published": "2026-11-28T15:07:52-08:00",
+   "modified": "2026-11-28T15:07:52-08:00",
+   "read_time": "2 min read",
+   "image": "/images/la-schools-block-google-ai-overviews.webp",
+   "image_alt": "A school Chromebook showing a search page with the AI summary box crossed out, in a classroom",
+   "og_image": "https://wirewillow.com/images/og-la-schools-block-google-ai-overviews.jpg",
+   "caption": "Illustration: Wire Willow. Los Angeles Unified has disabled Google's AI Overviews on school-issued devices.",
+   "sources": [
+    [
+     "Engadget",
+     "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/"
+    ],
+    [
+     "Associated Press via Barchart",
+     "https://www.barchart.com/story/news/9026850/los-angeles-schools-block-google-s-ai-features-consider-dropping-tech-giant-s-products"
+    ]
+   ],
+   "body_file": "content/articles/la-schools-block-google-ai-overviews.html",
+   "head_title": "LA schools block Google AI search summaries | Wire Willow"
+  },
+  {
+   "id": "sap-job-cuts",
+   "slug": "sap-weighs-10000-job-cuts",
+   "edition": "2026-11-28-midday",
+   "url": "/2026/11/28/sap-weighs-10000-job-cuts/",
+   "title": "SAP weighs cutting 10,000 jobs for AI",
+   "dek": "Bloomberg reports the cuts would hit at least 9% of SAP's workforce, its second restructuring of about 10,000 roles in under three years.",
+   "category": "finance",
+   "date": "2026-11-28",
+   "published": "2026-11-28T15:07:52-08:00",
+   "modified": "2026-11-28T15:07:52-08:00",
+   "read_time": "1 min read",
+   "image": "/images/sap-weighs-10000-job-cuts.webp",
+   "image_alt": "A glass office tower with a bar chart and large gears beside it",
+   "og_image": "https://wirewillow.com/images/og-sap-weighs-10000-job-cuts.jpg",
+   "caption": "Illustration: Wire Willow. SAP is considering cutting at least 10,000 jobs as it reshapes the company around AI.",
+   "sources": [
+    [
+     "Calcalist (Bloomberg report)",
+     "https://www.calcalistech.com/ctechnews/article/al8iwkfjx"
+    ],
+    [
+     "Morningstar / Dow Jones",
+     "https://www.morningstar.com/news/dow-jones/202611271012/sap-says-no-decisions-made-on-job-cuts-as-ai-reshapes-landscape"
+    ],
+    [
+     "TheStreet",
+     "https://www.thestreet.com/employment/sap-10000-job-cuts-ai-restructuring"
+    ]
+   ],
+   "body_file": "content/articles/sap-weighs-10000-job-cuts.html",
+   "head_title": "SAP weighs cutting 10,000 jobs for AI | Wire Willow"
+  },
+  {
+   "id": "anthropic-ipo-price",
+   "slug": "anthropic-retakes-ipo-price-rally",
+   "edition": "2026-11-28-midday",
+   "url": "/2026/11/28/anthropic-retakes-ipo-price-rally/",
+   "title": "Anthropic retakes IPO price as AI stocks rally",
+   "dek": "Anthropic closed at $91.88, up 11% in a short Black Friday session, while Nvidia slipped early on the Blackwell report and ended up 0.8%.",
+   "category": "finance",
+   "date": "2026-11-28",
+   "published": "2026-11-28T15:07:52-08:00",
+   "modified": "2026-11-28T15:07:52-08:00",
+   "read_time": "1 min read",
+   "image": "/images/anthropic-retakes-ipo-price-rally.webp",
+   "image_alt": "A stock ticker board with green upward arrows and a small rocket climbing",
+   "og_image": "https://wirewillow.com/images/og-anthropic-retakes-ipo-price-rally.jpg",
+   "caption": "Illustration: Wire Willow. Anthropic climbed back above its $83 IPO price in a short Black Friday session.",
+   "sources": [
+    [
+     "Investopedia",
+     "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11272026-12283022"
+    ],
+    [
+     "Crypto Briefing",
+     "https://cryptobriefing.com/sp-500-best-thanksgiving-week-since-2008/"
+    ]
+   ],
+   "body_file": "content/articles/anthropic-retakes-ipo-price-rally.html",
+   "head_title": "Anthropic retakes IPO price as AI stocks rally | Wire Willow"
+  },
+  {
+   "id": "meta-fca-muse",
+   "slug": "meta-refused-fca-test-muse",
+   "edition": "2026-11-28-midday",
+   "url": "/2026/11/28/meta-refused-fca-test-muse/",
+   "title": "Meta refused UK regulator test of Muse",
+   "dek": "The FCA wanted to test the AI agent in its sandbox before the UK launch, but Meta declined and the regulator must now watch it in the wild.",
+   "category": "ai",
+   "date": "2026-11-28",
+   "published": "2026-11-28T15:07:52-08:00",
+   "modified": "2026-11-28T15:07:52-08:00",
+   "read_time": "2 min read",
+   "image": "/images/meta-refused-fca-test-muse.webp",
+   "image_alt": "A smartphone showing a shopping bag, with a magnifying glass over a bright shield",
+   "og_image": "https://wirewillow.com/images/og-meta-refused-fca-test-muse.jpg",
+   "caption": "Illustration: Wire Willow. Meta declined the British regulator's offer to test its Muse agent in a sandbox before launch.",
+   "sources": [
+    [
+     "Crypto Briefing (WIRED report)",
+     "https://cryptobriefing.com/meta-declines-fca-sandbox-muse-ai/"
+    ],
+    [
+     "ChipDispatch (WIRED report)",
+     "https://chipdispatch.com/articles/meta-refused-fca-offer-to-jointly-test-muse-agent-in-uk-sandbox"
+    ]
+   ],
+   "body_file": "content/articles/meta-refused-fca-test-muse.html",
+   "head_title": "Meta refused UK regulator test of Muse | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -4925,6 +5161,25 @@
       [
        "9to5Google",
        "https://9to5google.com/2026/11/24/kagi-the-paid-google-search-alternative-now-has-a-gmail-rival-too/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-11-28-midday": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "OpenAI fix makes GPT-6.2 limits hit faster",
+     "body": "OpenAI has fixed a billing error that undercounted usage of its GPT-6.2 Astra and Sol models, and paying subscribers will now hit their limits sooner. Thibault Sottiaux, who works on ChatGPT and Codex at OpenAI, said in a post on X on Thursday that the company \"made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users.\" He added: \"We've fixed this now, so the same work will use more of your plan's usage allowance.\" Compared with last week, users will reach their limits 40% faster on Astra and 25% faster on Sol. The models launched on November 17 and are available in ChatGPT Work and Codex. OpenAI will not charge users for the difference on past usage, and it is adding one banked reset for everyone on Go, Plus, Pro and Business as an apology; the reset expires a month after it is added. Sottiaux said both models still go further than their predecessors, GPT-6 Astra and GPT-6.1 Sol.",
+     "sources": [
+      [
+       "BleepingComputer",
+       "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/"
+      ],
+      [
+       "InfoWorld",
+       "https://www.infoworld.com/article/4253883/openais-gpt%e2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee.html"
       ]
      ]
     }
@@ -6564,12 +6819,121 @@
    "archive_summary": "10 stories and 2 briefs: the 1Password breach, Microsoft's ARTEX warning, X's first parental controls, Google's Android developer addresses, Volvo's humanoid robots, the N3ON voice-clone sentence, Rockstar's union vote, Amazon's recall loss, the Black Friday strikes, and Apple's phone gains.",
    "archive_read_text": "Read the full edition →",
    "seq": 17
+  },
+  {
+   "id": "2026-11-28-midday",
+   "kind": "edition",
+   "date": "2026-11-28",
+   "url": "/2026/11/28-midday/",
+   "head": {
+    "title": "Wire Willow — Edition No. 018 — Saturday, November 28, 2026",
+    "description": "Edition No. 018: Banned Nvidia Blackwell chips turned up in Shanghai — plus OpenAI's countersuit against Apple, the Air Force cloud breach, the Intel 10% stake, LA schools blocking Google AI, SAP's job cuts, Anthropic's rally, and Meta's refused FCA test."
+   },
+   "lead_slug": "banned-nvidia-blackwell-chips-shanghai",
+   "article_slugs": [
+    "banned-nvidia-blackwell-chips-shanghai",
+    "openai-countersues-apple-trade-secrets",
+    "air-force-cloud-one-breach",
+    "trump-pressed-intel-10-percent-stake",
+    "la-schools-block-google-ai-overviews",
+    "sap-weighs-10000-job-cuts",
+    "anthropic-retakes-ipo-price-rally",
+    "meta-refused-fca-test-muse"
+   ],
+   "briefs": "2026-11-28-midday",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "TECH INDUSTRY",
+     "Banned Nvidia Blackwell chips found in Shanghai",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "OpenAI countersues Apple over trade secrets",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Air Force cloud platform breached by hackers",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Court files show Trump pressed Intel for 10%",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "LA schools block Google AI search summaries",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "SAP weighs cutting 10,000 jobs for AI",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Anthropic retakes IPO price as AI stocks rally",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Meta refused UK regulator test of Muse",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI fix makes GPT-6.2 limits hit faster",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "800,000",
+     "Servers the Shanghai data center may eventually hold"
+    ],
+    [
+     "10%",
+     "The stake in Intel the Trump administration pressed the board to hand over"
+    ],
+    [
+     "10,000",
+     "Jobs SAP is considering cutting, at least 9% of its workforce"
+    ],
+    [
+     "$91.88",
+     "Anthropic's close on Friday, back above its $83 IPO price"
+    ]
+   ],
+   "watchbox": [
+    "Whether Jensen Huang's December 3 testimony before Congress sheds light on how the Blackwell chips reached Shanghai",
+    "Whether SAP's board approves the 10,000-job restructuring after talks with employee representatives",
+    "Whether the FCA takes further action on AI agents after Meta declined its sandbox test",
+    "Whether other school districts follow Los Angeles in blocking Google's AI features"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Banned Nvidia Blackwell chips found in Shanghai",
+   "archive_summary": "8 stories and 1 brief: the banned Blackwell chips in Shanghai, OpenAI's countersuit against Apple, the Air Force cloud breach, the Intel 10% stake, LA schools blocking Google AI, SAP's job cuts, Anthropic's rally, and Meta's refused FCA test.",
+   "archive_read_text": "Read the full edition →",
+   "seq": 18
   }
  ],
  "homepage": {
-  "edition": "2026-11-28",
-  "briefs": "2026-11-28",
-  "briefs_label": "Two more things",
+  "edition": "2026-11-28-midday",
+  "briefs": "2026-11-28-midday",
+  "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow — Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
