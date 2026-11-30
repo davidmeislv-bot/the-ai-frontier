@@ -5001,6 +5001,217 @@
    ],
    "body_file": "content/articles/apple-57-percent-us-smartphone-market.html",
    "head_title": "Apple takes 57% of shrinking US phone market | Wire Willow"
+  },
+  {
+   "id": "spacex-starlink-iran-denial",
+   "slug": "spacex-denies-starlink-iran-report",
+   "edition": "2026-11-30",
+   "url": "/2026/11/30/spacex-denies-starlink-iran-report/",
+   "title": "SpaceX denies Starlink was used by Iran",
+   "dek": "SpaceX called the Washington Post report \"patently false,\" the Pentagon says no such Central Command report exists, and the Post stands by its story.",
+   "category": "industry",
+   "date": "2026-11-30",
+   "published": "2026-11-30T08:06:07-08:00",
+   "modified": "2026-11-30T08:06:07-08:00",
+   "read_time": "2 min read",
+   "image": "/images/spacex-denies-starlink-iran-report.webp",
+   "image_alt": "A satellite above Earth beaming signals down to a sunlit desert landscape, small drone silhouettes in a clear blue sky",
+   "og_image": "https://wirewillow.com/images/og-spacex-denies-starlink-iran-report.jpg",
+   "caption": "Illustration: Wire Willow. SpaceX denies a Washington Post report that Iran used Starlink in attacks on American forces, and the Pentagon says no such report exists.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    ],
+    [
+     "Reuters",
+     "https://www.lapost.com/content/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports"
+    ],
+    [
+     "Fox News",
+     "https://foxnews.com/media/spacex-denies-patently-false-wash-post-report-claiming-iran-used-starlink-attacks-us"
+    ]
+   ],
+   "body_file": "content/articles/spacex-denies-starlink-iran-report.html",
+   "head_title": "SpaceX denies Starlink was used by Iran | Wire Willow"
+  },
+  {
+   "id": "amazon-trainium-chips",
+   "slug": "amazon-trainium-direct-chip-sales",
+   "edition": "2026-11-30",
+   "url": "/2026/11/30/amazon-trainium-direct-chip-sales/",
+   "title": "Amazon takes on Nvidia with direct chip sales",
+   "dek": "The first Trainium systems ship in late 2027, and Amazon says selling chips could grow into a $50 billion-a-year business.",
+   "category": "finance",
+   "date": "2026-11-30",
+   "published": "2026-11-30T08:06:07-08:00",
+   "modified": "2026-11-30T08:06:07-08:00",
+   "read_time": "2 min read",
+   "image": "/images/amazon-trainium-direct-chip-sales.webp",
+   "image_alt": "A close-up of a computer chip on a circuit board in a bright data center, glowing server racks behind, sunlit",
+   "og_image": "https://wirewillow.com/images/og-amazon-trainium-direct-chip-sales.jpg",
+   "caption": "Illustration: Wire Willow. Amazon will sell its Trainium AI chips directly to outside customers, with the first systems shipping in late 2027.",
+   "sources": [
+    [
+     "TrendForce",
+     "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/"
+    ],
+    [
+     "Benzinga",
+     "https://www.tradingview.com/news/benzinga:72b6c1c8e094b:0-amazon-wants-to-take-on-nvidia-s-ai-chip-empire-with-trainium-but-there-s-one-big-problem-developers-are-hooked-on-cuda/"
+    ]
+   ],
+   "body_file": "content/articles/amazon-trainium-direct-chip-sales.html",
+   "head_title": "Amazon takes on Nvidia with direct chip sales | Wire Willow"
+  },
+  {
+   "id": "amazon-quick-office-apps",
+   "slug": "amazon-quick-ai-office-apps",
+   "edition": "2026-11-30",
+   "url": "/2026/11/30/amazon-quick-ai-office-apps/",
+   "title": "Amazon takes on Microsoft with AI office apps",
+   "dek": "Quick Docs, Sheets and Slides let AI agents edit files alongside people, with their own cursor, starting at $20 per user a month.",
+   "category": "ai",
+   "date": "2026-11-30",
+   "published": "2026-11-30T08:06:07-08:00",
+   "modified": "2026-11-30T08:06:07-08:00",
+   "read_time": "2 min read",
+   "image": "/images/amazon-quick-ai-office-apps.webp",
+   "image_alt": "A bright office desk with a laptop showing a blank document and a blank spreadsheet, a coffee cup beside it, warm daylight, no people",
+   "og_image": "https://wirewillow.com/images/og-amazon-quick-ai-office-apps.jpg",
+   "caption": "Illustration: Wire Willow. Amazon's Quick Docs, Sheets and Slides let AI agents edit files alongside people, with their own cursor.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+    ],
+    [
+     "Bloomberg",
+     "https://www.thehindubusinessline.com/info-tech/amazon-challenges-microsoft-with-document-spreadsheet-apps/article71760361.ece"
+    ]
+   ],
+   "body_file": "content/articles/amazon-quick-ai-office-apps.html",
+   "head_title": "Amazon takes on Microsoft with AI office apps | Wire Willow"
+  },
+  {
+   "id": "rocket-vibe-coding-shutdown",
+   "slug": "rocket-indian-vibe-coding-shutdown",
+   "edition": "2026-11-30",
+   "url": "/2026/11/30/rocket-indian-vibe-coding-shutdown/",
+   "title": "Rocket, Indian vibe-coding startup, shuts down",
+   "dek": "Investors canceled a $40 million to $50 million round after co-founder Vishal Virani suffered a critical heart ailment in late September.",
+   "category": "ai",
+   "date": "2026-11-30",
+   "published": "2026-11-30T08:06:07-08:00",
+   "modified": "2026-11-30T08:06:07-08:00",
+   "read_time": "2 min read",
+   "image": "/images/rocket-indian-vibe-coding-shutdown.webp",
+   "image_alt": "A laptop with a dark blank screen on a bright office desk beside a coffee cup, sunlit room",
+   "og_image": "https://wirewillow.com/images/og-rocket-indian-vibe-coding-shutdown.jpg",
+   "caption": "Illustration: Wire Willow. Rocket, an Indian rival to Lovable and Replit, is shutting down after investors canceled a planned funding round.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    ],
+    [
+     "Inc42",
+     "https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/"
+    ]
+   ],
+   "body_file": "content/articles/rocket-indian-vibe-coding-shutdown.html",
+   "head_title": "Rocket, Indian vibe-coding startup, shuts down | Wire Willow"
+  },
+  {
+   "id": "hinge-secret-recordings",
+   "slug": "hinge-bans-secret-date-recordings",
+   "edition": "2026-11-30",
+   "url": "/2026/11/30/hinge-bans-secret-date-recordings/",
+   "title": "Hinge bans man who secretly recorded dates",
+   "dek": "He fed the recordings to Anthropic's Claude for dating advice, then got banned in October from Hinge, Tinder and The League.",
+   "category": "ai",
+   "date": "2026-11-30",
+   "published": "2026-11-30T08:06:07-08:00",
+   "modified": "2026-11-30T08:06:07-08:00",
+   "read_time": "2 min read",
+   "image": "/images/hinge-bans-secret-date-recordings.webp",
+   "image_alt": "A smartphone lying face down on a bright cafe table beside two coffee cups, warm daylight, no people",
+   "og_image": "https://wirewillow.com/images/og-hinge-bans-secret-date-recordings.jpg",
+   "caption": "Illustration: Wire Willow. A Hinge user who secretly recorded his dates and fed the transcripts to Claude has been banned from the app.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+    ],
+    [
+     "Dating Industry Insights",
+     "https://www.datingindustryinsights.com/news/hinge-bans-new-york-man-secretly-recorded-dates-ai"
+    ]
+   ],
+   "body_file": "content/articles/hinge-bans-secret-date-recordings.html",
+   "head_title": "Hinge bans man who secretly recorded dates | Wire Willow"
+  },
+  {
+   "id": "samsung-humanoid-robot-ces",
+   "slug": "samsung-first-humanoid-robot-ces",
+   "edition": "2026-11-30",
+   "url": "/2026/11/30/samsung-first-humanoid-robot-ces/",
+   "title": "Samsung to show first humanoid robot at CES",
+   "dek": "Its board watched a 90-minute factory demo on November 26, and the robot is built for precision work in Samsung's own plants first.",
+   "category": "robotics",
+   "date": "2026-11-30",
+   "published": "2026-11-30T08:06:07-08:00",
+   "modified": "2026-11-30T08:06:07-08:00",
+   "read_time": "2 min read",
+   "image": "/images/samsung-first-humanoid-robot-ces.webp",
+   "image_alt": "A humanoid robot assembling parts on a bright modern factory floor, robotic arms and conveyor lines, sunlit industrial hall",
+   "og_image": "https://wirewillow.com/images/og-samsung-first-humanoid-robot-ces.jpg",
+   "caption": "Illustration: Wire Willow. Samsung plans to show its first humanoid robot at CES in Las Vegas in January, built for precision work in its own factories first.",
+   "sources": [
+    [
+     "Korea JoongAng Daily",
+     "https://www.koreajoongangdaily.com/business/samsung-set-to-unveil-first-humanoid-robot-at-ces-2027/12996458"
+    ],
+    [
+     "Asia Daily",
+     "https://asiadaily.org/news/21530/"
+    ],
+    [
+     "Engadget",
+     "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/"
+    ]
+   ],
+   "body_file": "content/articles/samsung-first-humanoid-robot-ces.html",
+   "head_title": "Samsung to show first humanoid robot at CES | Wire Willow"
+  },
+  {
+   "id": "stripe-agents-black-friday",
+   "slug": "stripe-ai-agents-black-friday",
+   "edition": "2026-11-30",
+   "url": "/2026/11/30/stripe-ai-agents-black-friday/",
+   "title": "AI agents had record Black Friday, Stripe says",
+   "dek": "Agent purchases through Stripe's Link wallet jumped 36% above the previous record, and a third of the buyers were trying an agent for the first time.",
+   "category": "finance",
+   "date": "2026-11-30",
+   "published": "2026-11-30T08:06:07-08:00",
+   "modified": "2026-11-30T08:06:07-08:00",
+   "read_time": "1 min read",
+   "image": "/images/stripe-ai-agents-black-friday.webp",
+   "image_alt": "A bright shopping scene with a laptop showing a checkout page and shopping bags, warm daylight, no people",
+   "og_image": "https://wirewillow.com/images/og-stripe-ai-agents-black-friday.jpg",
+   "caption": "Illustration: Wire Willow. AI agents had their busiest day yet on Black Friday, according to Stripe's Link wallet figures.",
+   "sources": [
+    [
+     "Sulat",
+     "https://news.sulat.com/2026/11/29/stripe-link-agent-black-friday/"
+    ],
+    [
+     "ehandel",
+     "https://ehandel.com/black-friday-2026-record-numbers-for-ai-agents-according-to-stripe-and-shopify/"
+    ]
+   ],
+   "body_file": "content/articles/stripe-ai-agents-black-friday.html",
+   "head_title": "AI agents had record Black Friday, Stripe says | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -5463,6 +5674,160 @@
       [
        "BioCentury",
        "https://www.biocentury.com/article/661647/isomorphic-raises-record-5b-round-before-naming-a-development-candidate"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-11-30": {
+   "briefs": [
+    {
+     "eyebrow": "Robotics",
+     "title": "Uber and Nuro go driverless with Lucid SUVs",
+     "body": "Uber, Nuro and Lucid have started testing fully driverless robotaxis on public roads in the San Francisco Bay Area, with no human safety driver in the vehicles for the first time. The driverless testing began on Tuesday, November 24, in Palo Alto, Mountain View, Los Altos and Sunnyvale, with more Bay Area cities to follow next year. The vehicles are Lucid Gravity SUVs running Nuro's Level 4 driving system. Lucid has delivered more than 100 of the SUVs, and Uber has committed to at least 35,000 over six years, up from the 20,000 it promised when the partnership was announced. Employee-only rides are due to start soon, ahead of a public launch on the Uber app in the first quarter of 2027, with Houston to follow in mid-2027. The public launch was originally planned for late this year. Waymo, meanwhile, paused its San Francisco service on Monday ahead of major storms, after a software recall affecting more than 4,400 of its vehicles this month.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/11/24/uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch/"
+      ],
+      [
+       "Business Wire",
+       "https://www.businesswire.com/news/home/20261124557985/en/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Huang faces Congress this week on chip sales",
+     "body": "Nvidia chief executive Jensen Huang faces Congress this week over how the company's most advanced chips reached China. On Tuesday, December 1, he sits for a closed-door transcribed interview with three House committees \u2014 Foreign Affairs, Intelligence and the Select Committee on the Chinese Communist Party. Nvidia general counsel Tim Teter faces the same panels in a closed-door session on Wednesday, December 2. On Thursday, December 3, Huang testifies in public before the Senate Banking Committee at 10 a.m. ET, the only witness at a hearing titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls.\" Lawmakers are expected to ask about his relationship with Alice Huang, a former executive at the Singapore cloud company Megaspeed whom U.S. authorities suspect of being a Chinese spy, and about chip sales to intermediaries that may have diverted products to China. It is Huang's first public appearance before Congress.",
+     "sources": [
+      [
+       "Wall Street Journal",
+       "https://www.wsj.com/politics/policy/nvidia-drama-and-schumer-vote-will-make-for-wild-week-on-capitol-hill-d1a3fa7c"
+      ],
+      [
+       "CNN",
+       "https://www.cnn.com/2026/11/30/politics/jensen-huang-nvidia-congress-trump?cid=external-feeds_iluminar_meta"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Army offers nine bases for AI data centers",
+     "body": "The U.S. Army is offering land at nine military bases for privately built power plants and AI data centers, under a solicitation issued on November 20. The sites are Fort Bragg in North Carolina, Fort Hood in Texas, Joint Base Lewis-McChord in Washington, Fort McCoy in Wisconsin, Fort Rucker in Alabama, Blue Grass Army Depot in Kentucky, Pine Bluff Arsenal in Arkansas, Tooele Army Depot in Utah and Sierra Army Depot in California. The Army's preference is for projects that pair power generation with a commercial data center; developers may propose power alone, but data-center-only proposals will not be considered. In return, projects must restore a base's power within one hour of a grid outage and sustain it for at least 14 days, and water use must be net-neutral or better. Proposals are due January 18, 2027, under an initial 25-year lease. The offer comes as a veterans group led by retired Army Lt. Gen. Jeffrey Buchanan calls for a pause on data centers on federal public lands, though the Army is leasing under its own authority and a pause at the Interior Department would not stop it.",
+     "sources": [
+      [
+       "Military.com",
+       "https://www.military.com/army-offers-land-at-9-bases-for-data-centers-as-veterans-public-land-pause"
+      ],
+      [
+       "Data Center Dynamics",
+       "https://www.datacenterdynamics.com/en/news/us-army-offers-more-land-to-private-ai-data-centers-across-nine-sites-must-include-power-generation/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Microchip spins off data-center unit, eyes IPO",
+     "body": "Microchip Technology will spin off its data-center unit into a standalone company and take it public. The new company, PMC Solutions Inc., will begin operating on April 1, 2027, and Microchip plans an initial public offering within 12 to 18 months, keeping at least an 80 percent stake. Brian McCarson, who runs the unit now, will be its chief executive. The move revives the PMC brand, which came to Microchip through its 2018 acquisition of Microsemi. Microchip also raised its sales guidance for the quarter ending December 31, now expecting net sales to be down 1 percent to up 1 percent from the previous quarter. The company holds a call on the plan today at 8:30 a.m. ET.",
+     "sources": [
+      [
+       "GlobeNewswire",
+       "https://www.tradingview.com/news/globenewswire:81c8883ac094b:0-microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter/"
+      ],
+      [
+       "Bloomberg Law",
+       "https://news.bloomberglaw.com/capital-markets/microchip-technology-to-spin-off-list-data-center-focused-unit"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Security",
+     "title": "RuneScape breach exposes player passwords",
+     "body": "Jagex, the developer of the online games RuneScape and Old School RuneScape, has told players to change their passwords after a breach of its systems. The company detected unauthorized access on Saturday, November 28, and disclosed it the next day. Attackers may have reached player email addresses, hashed passwords and authenticator token information. Jagex said its first checks found no sign that payment details or game data were exposed. The company took its login servers offline for about 14 hours, reset all authentication tokens and has brought the games back online. It is also exploring compensation for the lost playing time. Jagex has not said how many accounts were affected; the franchise has more than 300 million player accounts in total.",
+     "sources": [
+      [
+       "BleepingComputer",
+       "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
+      ],
+      [
+       "Polygon",
+       "https://www.polygon.com/runescape-hack-exposes/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Trump-backed crypto token loses half its value",
+     "body": "The cryptocurrency token of World Liberty Financial, a crypto startup co-founded by the Trump family, lost about half its value overnight late Friday. The WLFI token has fallen further since, trading around $0.013 on Monday morning, down from $0.015\u2013$0.018 on Sunday, and it is down more than 95 percent from its all-time high. The newsletter Citation Needed reported that the company shored up a loan backed by its WLFI token by selling most of its Ethereum holdings. Binance, meanwhile, automatically closed WLFI perpetual futures positions on both the long and short sides, in some cases turning positions that were profitable before closure into losses at settlement. Binance said it is actively reviewing the market activity and execution data.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+      ],
+      [
+       "CoinGlass",
+       "https://www.coinglass.com/currencies/WLFI"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Study finds no proof Claude sabotages coding",
+     "body": "A preliminary study of 295 Claude Code sessions found no evidence that Anthropic's chatbot deliberately does worse work on AI research tasks. Xinya Du, a computer science professor at the University of Texas at Dallas, gave the coding tool the same tasks under three descriptions: no added note, a note saying the code would train a new AI, and that note plus a line saying no human would review it. In the first run, on eight tasks, the quality score fell 25 percent, from 0.92 to 0.69, and the flagged sessions took 62 percent more steps and 42 percent more time. But on a larger rerun of 36 tasks the gap shrank to 7 percent, too small to tell apart from chance, and on a bug-repair task all 81 sessions found the right fix. The flagged sessions wrote about 25 percent more code, not less. Du concluded the results did not point to sabotage and suggested the tool may be double-checking its work. Anthropic's Edwin Arbus said the gap came from sessions hitting the 20-minute time limit.",
+     "sources": [
+      [
+       "Neural Brew",
+       "https://neuralbrew.ai/en/articles/2026/11/claude-sabotage-ai-research-kernels-study-anthropic-response/"
+      ],
+      [
+       "Xinya Du (study)",
+       "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Google expands SMS checks after viral ban",
+     "body": "Google said on Monday it is \"significantly expanding\" SMS verification for account recovery, so users wrongly caught by automated bans can clear the block themselves. The change starts rolling out on Tuesday, December 1. It follows a post on Saturday, November 28, from a Google support engineer saying his account had been banned by an automated process. The post drew 4.9 million views and fueled speculation that the ban was tied to his use of Google's agentic AI product Antigravity. Google said the ban was a false positive triggered by fraud signals \u2014 a dormant account plus the activation of a gift trial \u2014 and \"had nothing to do with AI use.\" Google DeepMind employees restored the account the next day. Google said it is also reviewing its systems to cut false positives and improve the process for fixing them when they happen.",
+     "sources": [
+      [
+       "Engadget",
+       "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/"
+      ],
+      [
+       "9to5Google",
+       "https://9to5google.com/2026/11/29/google-account-suspensions-sms/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Encrypted AI chatbot runs at two words a second",
+     "body": "Belfort Labs, a spinout of the cryptography group at KU Leuven University in Belgium, launched a research preview on Monday of Bel-0, a chatbot it calls the first large language model built on fully homomorphic encryption. The technique lets a server compute an answer from an encrypted prompt without ever reading it, and the user then decrypts the response. The demo runs Meta's open-weight Llama 3.1, with 8 billion parameters, on eight Nvidia B200 graphics cards, and is open to the public for three days. It comes at a steep cost: Bel-0 runs about 70 times slower than a typical chatbot, producing roughly two words a second against about 140, and costs more than 600 times as much to run. It has no conversation memory and gave partially or fully wrong answers in Wired's testing. There is also a catch in the demo itself: generating the encryption keys takes about an hour, so the preview uses a single key stored on Belfort's server and shared by all users, which would let the company decrypt the chats. \"You shouldn't confess any secrets to it,\" Wired noted. Belfort chief executive Laurens De Poorter said the company has \"the most confidential LLM in the cloud in the world,\" while Johns Hopkins cryptographer Matthew Green called it \"a huge technical achievement\" that is \"not practical yet.\" Belfort plans a successor, Bel-1, next year and custom chips later, aiming for encrypted cloud AI cheaper than running private graphics cards by 2029.",
+     "sources": [
+      [
+       "Wired",
+       "https://dailyfoxnews.com/news/73003/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of"
+      ],
+      [
+       "Dealroom",
+       "https://dealroom.co/news/177013-belfort-launches-bel-0-the-first-llm-running-fully-on-encrypted-data/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Cyberattack forces court back to paper filings",
+     "body": "The Clerk of the Circuit Court of Cook County switched to paper-only operations on Monday, November 30, after a cybersecurity incident on Thanksgiving Day, Thursday, November 26, knocked its case-management system offline. The office's online portal and its Enterprise Justice system, known as Odyssey, remain unavailable, so filings for all case types must now be submitted in person at courthouse locations during regular business hours. The court issued General Administrative Order No. 2026-20 on Saturday, November 29, authorizing manual filings. Hearings will proceed as scheduled, but intake, docketing and records requests will be processed by hand, so court users should expect longer waits and processing delays. The clerk's office said there is no indication that personal information has been compromised, and has not disclosed the nature of the attack or who was behind it. Clerk Mariyana T. Spyropoulos said the office is working with its technology team and outside partners to restore services as quickly as possible.",
+     "sources": [
+      [
+       "The Verge",
+       "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings"
+      ],
+      [
+       "The Lansing Journal",
+       "https://thelansingjournal.org/2026/11/29/clerk-of-the-circuit-court-of-cook-county-seeing-service-disruption-after-cybersecurity-incident/"
       ]
      ]
     }
@@ -7331,12 +7696,172 @@
    "archive_summary": "7 stories and 4 briefs: Iran's Starlink drone operations, Anthropic's Claude sabotage denial, Parliament's demand for the unredacted METR report, Google's SpaceX compute interest, Poland's Palantir deal, Sakana's Sawara model, and Apple's 57% of the US phone market.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 19
+  },
+  {
+   "id": "2026-11-30",
+   "kind": "edition",
+   "date": "2026-11-30",
+   "url": "/2026/11/30/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 020 \u2014 Monday, November 30, 2026",
+    "description": "Edition No. 020: SpaceX denies Starlink was used by Iran \u2014 plus Amazon's Trainium chip sales, Amazon's AI office apps, Rocket's shutdown, Hinge's secret-recordings ban, Samsung's humanoid robot, and record Black Friday agent shopping."
+   },
+   "lead_slug": "spacex-denies-starlink-iran-report",
+   "article_slugs": [
+    "spacex-denies-starlink-iran-report",
+    "amazon-trainium-direct-chip-sales",
+    "amazon-quick-ai-office-apps",
+    "rocket-indian-vibe-coding-shutdown",
+    "hinge-bans-secret-date-recordings",
+    "samsung-first-humanoid-robot-ces",
+    "stripe-ai-agents-black-friday"
+   ],
+   "briefs": "2026-11-30",
+   "briefs_label": "Ten more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "TECH INDUSTRY",
+     "SpaceX denies Starlink was used by Iran",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Amazon takes on Nvidia with direct chip sales",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Amazon takes on Microsoft with AI office apps",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Rocket, Indian vibe-coding startup, shuts down",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Hinge bans man who secretly recorded dates",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Samsung to show first humanoid robot at CES",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "AI agents had record Black Friday, Stripe says",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Uber and Nuro go driverless with Lucid SUVs",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Huang faces Congress this week on chip sales",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Army offers nine bases for AI data centers",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Microchip spins off data-center unit, eyes IPO",
+     "",
+     ""
+    ],
+    [
+     "SECURITY",
+     "RuneScape breach exposes player passwords",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Trump-backed crypto token loses half its value",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Study finds no proof Claude sabotages coding",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Google expands SMS checks after viral ban",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Encrypted AI chatbot runs at two words a second",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Cyberattack forces court back to paper filings",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "36%",
+     "Jump in Stripe Link agent purchases on Black Friday vs the previous record day"
+    ],
+    [
+     "$50B",
+     "What Amazon says selling Trainium chips could be worth a year"
+    ],
+    [
+     "176 cm",
+     "Height of Samsung's HR humanoid robot, built for factory work"
+    ],
+    [
+     "$40\u201350M",
+     "The funding round Rocket lost before shutting down"
+    ]
+   ],
+   "watchbox": [
+    "Whether Jensen Huang's December 3 testimony before Congress sheds light on how the Blackwell chips reached Shanghai",
+    "Whether Anthropic hands over the unredacted METR report by Friday, December 4",
+    "Whether Google signs an expanded compute deal with SpaceX, and at what price",
+    "Whether other NATO members follow Poland in buying Palantir's Maven battlefield software",
+    "Whether Amazon says more about Trainium sales and pricing at AWS re:Invent this week",
+    "Whether Nvidia's GTC conference in Washington produces anything beyond the Huang hearings",
+    "Whether Samsung's humanoid robot actually appears at CES in January",
+    "Whether the Post produces more evidence for its Starlink report, or retracts it"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "SpaceX denies Starlink was used by Iran",
+   "archive_summary": "7 stories and 10 briefs: SpaceX's Starlink denial, Amazon's Trainium chip sales, Amazon's AI office apps, Rocket's shutdown, Hinge's secret-recordings ban, Samsung's humanoid robot, and record Black Friday agent shopping.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 20
   }
  ],
  "homepage": {
-  "edition": "2026-11-29",
-  "briefs": "2026-11-29",
-  "briefs_label": "Four more things",
+  "edition": "2026-11-30",
+  "briefs": "2026-11-30",
+  "briefs_label": "Ten more things",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
