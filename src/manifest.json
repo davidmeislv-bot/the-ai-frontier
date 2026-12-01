@@ -5212,6 +5212,209 @@
    ],
    "body_file": "content/articles/stripe-ai-agents-black-friday.html",
    "head_title": "AI agents had record Black Friday, Stripe says | Wire Willow"
+  },
+  {
+   "id": "anthropic-delays-ai-model",
+   "slug": "anthropic-delays-next-ai-model",
+   "edition": "2026-12-01",
+   "url": "/2026/12/01/anthropic-delays-next-ai-model/",
+   "title": "Anthropic delays next AI model over safety",
+   "dek": "Amodei also proposed a 60-to-90-day law to slow AI self-improvement, while OpenAI answered hours later with its own vaguer call for limits.",
+   "category": "ai",
+   "date": "2026-12-01",
+   "published": "2026-12-01T07:53:24-08:00",
+   "modified": "2026-12-01T07:53:24-08:00",
+   "read_time": "3 min read",
+   "image": "/images/anthropic-delays-next-ai-model.webp",
+   "image_alt": "A large AI data-center control room with a giant paused progress bar on a wall screen, safety checklists on bright desks, sunlit",
+   "og_image": "https://wirewillow.com/images/og-anthropic-delays-next-ai-model.jpg",
+   "caption": "Illustration: Wire Willow. Anthropic is delaying training of its next AI model by at least six weeks and asking lawmakers to slow the industry down.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    ],
+    [
+     "Ars Technica",
+     "https://wire.sakhanda.co/en/r/anthropic-delays-ai-model-training-to-address-safety-self-improvement"
+    ]
+   ],
+   "body_file": "content/articles/anthropic-delays-next-ai-model.html",
+   "head_title": "Anthropic delays next AI model over safety | Wire Willow"
+  },
+  {
+   "id": "nvidia-kyber-galaxy-gpus",
+   "slug": "nvidia-kyber-galaxy-space-gpus",
+   "edition": "2026-12-01",
+   "url": "/2026/12/01/nvidia-kyber-galaxy-space-gpus/",
+   "title": "Nvidia unveils space AI chips for SpaceX",
+   "dek": "The Kyber Galaxy packs 72 Rubin GPUs into a box one-third the size of its Earth rack, and the first units launch into orbit next year.",
+   "category": "industry",
+   "date": "2026-12-01",
+   "published": "2026-12-01T07:53:24-08:00",
+   "modified": "2026-12-01T07:53:24-08:00",
+   "read_time": "2 min read",
+   "image": "/images/nvidia-kyber-galaxy-space-gpus.webp",
+   "image_alt": "A compact satellite with solar panels above a sunlit Earth, glowing data-center modules, clear blue atmosphere edge",
+   "og_image": "https://wirewillow.com/images/og-nvidia-kyber-galaxy-space-gpus.jpg",
+   "caption": "Illustration: Wire Willow. Nvidia's Kyber Galaxy packs 72 Rubin GPUs into a space-ready box for SpaceX's planned orbital data centers.",
+   "sources": [
+    [
+     "Nvidia Newsroom",
+     "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    ],
+    [
+     "Engadget",
+     "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/"
+    ]
+   ],
+   "body_file": "content/articles/nvidia-kyber-galaxy-space-gpus.html",
+   "head_title": "Nvidia unveils space AI chips for SpaceX | Wire Willow"
+  },
+  {
+   "id": "college-board-ai-hack",
+   "slug": "college-board-ai-hack-student-data",
+   "edition": "2026-12-01",
+   "url": "/2026/12/01/college-board-ai-hack-student-data/",
+   "title": "College Board says AI hack hit student data",
+   "dek": "Names and emails were exposed and some passwords reset, days before the December 5 SAT and December 1 financial-aid deadlines.",
+   "category": "industry",
+   "date": "2026-12-01",
+   "published": "2026-12-01T07:53:24-08:00",
+   "modified": "2026-12-01T07:53:24-08:00",
+   "read_time": "2 min read",
+   "image": "/images/college-board-ai-hack-student-data.webp",
+   "image_alt": "A bright university admissions desk with a laptop, envelopes and a blank wall calendar, warm daylight",
+   "og_image": "https://wirewillow.com/images/og-college-board-ai-hack-student-data.jpg",
+   "caption": "Illustration: Wire Willow. Hackers used AI tools to break into the College Board's account and financial-aid systems, exposing student names and emails.",
+   "sources": [
+    [
+     "NPR",
+     "https://www.kdlg.org/as-heard-on-npr/2026-11-29/college-board-says-hackers-likely-used-ai-to-access-student-accounts"
+    ],
+    [
+     "The Chronicle of Higher Education",
+     "https://www.chronicle.com/article/what-we-know-about-the-ai-hack-thats-disrupting-college-admissions-deadlines"
+    ]
+   ],
+   "body_file": "content/articles/college-board-ai-hack-student-data.html",
+   "head_title": "College Board says AI hack hit student data | Wire Willow"
+  },
+  {
+   "id": "apple-licenses-news-siri",
+   "slug": "apple-licenses-news-siri-ai",
+   "edition": "2026-12-01",
+   "url": "/2026/12/01/apple-licenses-news-siri-ai/",
+   "title": "Apple licenses news to sharpen Siri AI",
+   "dek": "Deals with the AP, BBC, CNN and more than 20 other publishers let Siri answer news questions with fresh reporting and links.",
+   "category": "ai",
+   "date": "2026-12-01",
+   "published": "2026-12-01T07:53:24-08:00",
+   "modified": "2026-12-01T07:53:24-08:00",
+   "read_time": "1 min read",
+   "image": "/images/apple-licenses-news-siri-ai.webp",
+   "image_alt": "A smartphone on a side table beside a folded newspaper, warm daylight",
+   "og_image": "https://wirewillow.com/images/og-apple-licenses-news-siri-ai.jpg",
+   "caption": "Illustration: Wire Willow. Apple licensed news from more than two dozen publishers so Siri can answer questions with fresh reporting.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+    ],
+    [
+     "Apple Newsroom",
+     "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+    ]
+   ],
+   "body_file": "content/articles/apple-licenses-news-siri-ai.html",
+   "head_title": "Apple licenses news to sharpen Siri AI | Wire Willow"
+  },
+  {
+   "id": "china-humanoid-export-curbs",
+   "slug": "china-curbs-humanoid-robot-exports",
+   "edition": "2026-12-01",
+   "url": "/2026/12/01/china-curbs-humanoid-robot-exports/",
+   "title": "China curbs exports of humanoid robots",
+   "dek": "The licensing rules start December 29 and cover heavy legged robots, key joints and training software, squeezing Western supply chains.",
+   "category": "robotics",
+   "date": "2026-12-01",
+   "published": "2026-12-01T07:53:24-08:00",
+   "modified": "2026-12-01T07:53:24-08:00",
+   "read_time": "2 min read",
+   "image": "/images/china-curbs-humanoid-robot-exports.webp",
+   "image_alt": "A humanoid robot torso and articulated robot arms on a bright modern factory assembly line, sunlit industrial hall",
+   "og_image": "https://wirewillow.com/images/og-china-curbs-humanoid-robot-exports.jpg",
+   "caption": "Illustration: Wire Willow. China will require export licenses for heavy legged robots, key joints and training software starting December 29.",
+   "sources": [
+    [
+     "Ars Technica",
+     "https://wire.sakhanda.co/en/r/china-s-new-export-rules-may-block-us-access-to-robotics-hardware"
+    ],
+    [
+     "State Council Information Office",
+     "http://english.scio.gov.cn/pressroom/2026-12/01/content_118795767.html"
+    ]
+   ],
+   "body_file": "content/articles/china-curbs-humanoid-robot-exports.html",
+   "head_title": "China curbs exports of humanoid robots | Wire Willow"
+  },
+  {
+   "id": "google-ai-training-reversal",
+   "slug": "google-reverses-ai-training-search-history",
+   "edition": "2026-12-01",
+   "url": "/2026/12/01/google-reverses-ai-training-search-history/",
+   "title": "Google reverses AI training on search history",
+   "dek": "A new standalone setting lets users keep recording search history without letting Google train its AI models on the data.",
+   "category": "industry",
+   "date": "2026-12-01",
+   "published": "2026-12-01T07:53:24-08:00",
+   "modified": "2026-12-01T07:53:24-08:00",
+   "read_time": "1 min read",
+   "image": "/images/google-reverses-ai-training-search-history.webp",
+   "image_alt": "A laptop on a bright desk showing a settings page with blank toggle switches, a coffee cup beside it, sunlit room",
+   "og_image": "https://wirewillow.com/images/og-google-reverses-ai-training-search-history.jpg",
+   "caption": "Illustration: Wire Willow. Google is adding a standalone setting so users can keep search history on without letting Google train AI on it.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    ],
+    [
+     "Engadget",
+     "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/"
+    ]
+   ],
+   "body_file": "content/articles/google-reverses-ai-training-search-history.html",
+   "head_title": "Google reverses AI training on search history | Wire Willow"
+  },
+  {
+   "id": "aws-developer-tools-reinvent",
+   "slug": "aws-rebuilds-developer-tools-reinvent",
+   "edition": "2026-12-01",
+   "url": "/2026/12/01/aws-rebuilds-developer-tools-reinvent/",
+   "title": "AWS rebuilds developer tools around AI agents",
+   "dek": "A rebuilt Amplify, shared Kiro Crews and bug-hunting Project C2 target the work around AI-written code: shipping, teamwork and trust.",
+   "category": "ai",
+   "date": "2026-12-01",
+   "published": "2026-12-01T07:53:24-08:00",
+   "modified": "2026-12-01T07:53:24-08:00",
+   "read_time": "2 min read",
+   "image": "/images/aws-rebuilds-developer-tools-reinvent.webp",
+   "image_alt": "A bright modern software office with large monitors showing colorful dashboards and charts, sunlit room",
+   "og_image": "https://wirewillow.com/images/og-aws-rebuilds-developer-tools-reinvent.jpg",
+   "caption": "Illustration: Wire Willow. AWS rebuilt its developer tools around AI agents at re:Invent, with a new Amplify, shared Kiro Crews and bug-hunting Project C2.",
+   "sources": [
+    [
+     "TechMonitor",
+     "https://www.techmonitor.ai/news/aws-launches-agentic-ai-tools-and-bug-detection-at-reinvent"
+    ],
+    [
+     "tbreak",
+     "https://tbreak.com/aws-reinvent-2026-amplify-kiro-crews-project-c2/"
+    ]
+   ],
+   "body_file": "content/articles/aws-rebuilds-developer-tools-reinvent.html",
+   "head_title": "AWS rebuilds developer tools around AI agents | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -5828,6 +6031,164 @@
       [
        "The Lansing Journal",
        "https://thelansingjournal.org/2026/11/29/clerk-of-the-circuit-court-of-cook-county-seeing-service-disruption-after-cybersecurity-incident/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-01": {
+   "briefs": [
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Nvidia tightens chip controls before hearings",
+     "body": "Nvidia announced on Monday, November 30, new senior security and governance roles, including a chief compliance officer and a chief security officer, and said it will require all non-U.S. neocloud customers to use its Fleet Intelligence software. The open-source tool, launched in May, tracks GPU activity after deployment and can provide the integrity and attestation data needed to verify where chips are. Fleet Intelligence does not send data directly to Nvidia and cannot by itself identify smuggled inventory; the requirement is meant to make the data verifiable and available to regulators such as the U.S. Bureau of Industry and Security. The move comes a day before chief executive Jensen Huang's closed-door interview with three House committees on Tuesday, December 1, and ahead of his public testimony before the Senate Banking Committee on Thursday, December 3. It also follows the discovery of Nvidia Blackwell chips at a data center in China linked to the Singapore cloud company Megaspeed. Taiwanese server maker Gigabyte said Monday it traced AI servers with Nvidia equipment reportedly found in Shanghai to a buyer in Malaysia in late 2025, saying it obtained the necessary export permits and does not know how the equipment reached China.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+      ],
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "SpaceX taps Bloom fuel cells for Texas AI site",
+     "body": "SpaceX plans to use Bloom Energy fuel-cell systems to power a large AI data center at its Starbase site in Texas, Bloomberg reported on Monday, citing a November 13 air-quality permit application filed with the Texas Commission on Environmental Quality. The planned installation would have about 4.3 gigawatts of generating capacity \u2014 more than four conventional nuclear reactors \u2014 at a roughly $24 billion super-compute facility, and the data center would train an AI model for SpaceX's planned Starmind orbital data-center satellite network. Bloom's solid-oxide fuel cells convert natural gas to electricity electrochemically rather than by combustion, which the company says uses less water and produces less noise and air pollution than conventional gas turbines. No signed purchase contract has been confirmed: the permit application does not establish a binding order, a contract value or a delivery schedule. Bloom Energy shares still closed up about 18 percent on Monday, the best gain in the S&amp;P 500 that day.",
+     "sources": [
+      [
+       "Reuters",
+       "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/"
+      ],
+      [
+       "Barron's",
+       "https://www.barrons.com/articles/bloom-energy-stock-spacex-ai-data-center-b7d231e8"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Trump weighs U.S. stake in Nvidia",
+     "body": "President Donald Trump has floated the possibility of the U.S. government taking an equity stake in Nvidia, Semafor reported, citing senior White House officials and advisers. Trump has raised the idea privately and has not yet raised it directly with Nvidia, and no stake size, price, funding source or timetable has been reported. The officials said Trump often looks for ways to get taxpayer returns from businesses seeking government support, and that his comments about Nvidia should be taken seriously. The idea follows the administration's move a little over a year ago to take a roughly 10 percent stake in rival Intel, an $8.9 billion investment announced in August 2025. Nvidia shares were up 4.3 percent at $159.09 in late-morning trading on Tuesday, according to Finnhub. The White House and Nvidia did not immediately respond to requests for comment. The report landed on the day chief executive Jensen Huang was due for a closed-door House interview.",
+     "sources": [
+      [
+       "Bloomberg Law",
+       "https://news.bloomberglaw.com/tech-and-telecom-law/trump-administration-weighs-taking-nvidia-stake-semafor-says"
+      ],
+      [
+       "Barron's",
+       "https://www.barrons.com/articles/nvidia-stock-price-huang-kress-289a27a5"
+      ],
+      [
+       "Finnhub",
+       "https://finnhub.io/?q=%22NVDA%22"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Apple says OpenAI stole 481 trade secrets",
+     "body": "Apple has filed an amended complaint alleging it has identified at least 481 trade secrets that OpenAI stole through raided employees, Bloomberg reported \u2014 up from 104 in August. The filing, days after OpenAI countersued Apple for trade-secret theft, asks the court to update the lawsuit Apple first brought in July. Many of the new claims involve Tang Tan, the former Apple vice president of product design for the iPhone and Apple Watch who moved to OpenAI as chief hardware officer. Apple says Tan transferred tens of thousands of confidential files and his entire work email account from a company MacBook to a personal computer shortly before his last day at Apple on February 2, 2024, and obscured confidentiality markings on documents. The files allegedly included concept mock-ups of future Apple products, product costs broken down by component and material across generations, pricing and strategic direction presentations, and compilations of employee salaries and ratings. Apple called the findings \"the tip of the iceberg.\" OpenAI filed an 81-page countersuit on Friday, November 27, in federal court in San Jose, accusing Apple of the same kind of theft, of pressuring shared suppliers not to work with OpenAI, and of using employment policies to \"trap\" workers. Apple called the countersuit \"a transparent attempt to distract.\" A jury trial is set for July 19, 2027.",
+     "sources": [
+      [
+       "Engadget",
+       "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/"
+      ],
+      [
+       "Bloomberg Law",
+       "https://news.bloomberglaw.com/california-brief/apple-alleges-openai-stole-481-secrets-calls-out-hardware-chief"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Cursor becomes Grok Build after SpaceX deal",
+     "body": "The coding tool Cursor has a new name: Grok Build. SpaceX said in a blog post on Monday, November 30, that it is bringing its AI coding products under a single name, four months after completing its roughly $60 billion acquisition of Cursor in August. The desktop app keeps the features that made Cursor popular, and SpaceX's own terminal tool keeps its interface but now runs Cursor's software to coordinate coding agents. SpaceX says it rewrote the agent-management interface from scratch, claiming 3-to-10-times faster performance and lower memory use, near-instant switching between long chats, teammates working with agents in the same project, and agents able to open a desktop app to check whether a change looks right. The terminal tool supports models from Anthropic and Google plus some open-weight systems; OpenAI had planned to cut off Cursor's access on November 12 but temporarily extended it, with no stated end date. From December 7, users must tag @Build instead of @Cursor in apps like Slack and GitHub.",
+     "sources": [
+      [
+       "Engadget",
+       "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+      ],
+      [
+       "Grok",
+       "https://grok.com/news/cursor-is-now-grok-build"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Nuvacore raises $200M at $2.2B valuation",
+     "body": "Chip startup Nuvacore has raised more than $200 million in a Series A round led by Coatue, valuing the company above $2.2 billion. The startup was founded eight months ago by former Apple engineers Gerard Williams, John Bruno and Ram Srinivasan, who sold their previous startup, Nuvia, to Qualcomm for $1.4 billion in 2021. Nuvacore plans to build an energy-efficient, Arm-based general-purpose CPU, betting that the rise of AI agents will bring CPUs back into focus as inference work grows. \"CPU is going to come back into the limelight,\" Williams, the chief executive, told TechCrunch. The company is \"very early in the chip design phase\" and aims to bring its first chip to market within a few years, competing with Intel and Arm \u2014 Arm is also a strategic investor. Coatue co-founder Thomas Laffont, who rarely takes seats at portfolio companies, has joined Nuvacore's board. The seed round, closed months earlier, was led by Sequoia Capital. The startup has about 140 employees across four offices, including Silicon Valley and Austin.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+      ],
+      [
+       "Reuters",
+       "https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Valve cancels Steam fest as AI games flood in",
+     "body": "Valve has canceled the February 2027 edition of Steam Next Fest, the showcase where unreleased games offer free demos, which had been scheduled for February 22 to March 1, 2027. Valve announced the cancellation on Monday, November 30, blaming a \"recent substantial increase in games and their associated content\" that has delayed its review process: reviews that normally took 3 to 5 business days now average 12 business days. Valve did not mention AI in its announcement, but developers and gamers pointed to the flood of low-effort AI-generated games: Steam saw a record 5,253 releases in November 2026, about 53 percent of them \u2014 2,790 \u2014 carrying a generative-AI disclosure, according to SteamDB. Valve said it will rework how the fest works, add staff to review submissions and improve onboarding, and aims to have the changes ready for the June 2027 fest. It also postponed a developer Q&amp;A scheduled for December 8. Indie developers who planned launches around February's event were left scrambling: Monkey Strike Games called the cancellation \"pretty devastating,\" and Buldozer Productions' Josef \u0160m\u00edd said, \"So it's basically over for devs like me who've been working for years and planning around this event for their release.\"",
+     "sources": [
+      [
+       "Polygon",
+       "https://www.polygon.com/valve-cancels-steam-next-fest/"
+      ],
+      [
+       "Ars Technica",
+       "https://wire.sakhanda.co/en/r/february-s-steam-next-fest-is-canceled-as-valve-is-swamped-by-ai-slop"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Perplexity sued over Comet browser privacy lapse",
+     "body": "Perplexity has been sued by users of its Comet browser, who allege it tracked the websites they visited even after they switched off the setting meant to stop it. The proposed class action was filed Friday, November 27, in federal court in San Francisco by Sean Libiran of San Diego and Megan Martin of Ivanhoe, California. The suit says Comet, Perplexity's agentic browser, captured the full-string URLs of every site visited even after users toggled off the Browsing History Access Setting, known as BHAS. Full URLs can contain sensitive data such as search queries, passwords, account numbers, health history or political and religious content. \"Even with the BHAS switched off and the AI Assistant never opened, Comet continues to transmit the full-string URL and embedded data of every page the user visits to Perplexity's servers,\" the complaint says, calling the toggle \"worse than offering no privacy at all\" because it deceived users. The suit seeks an injunction, deletion of the data and damages, including $5,000 per violation under California law. Perplexity did not immediately respond to a request for comment. Comet launched in summer 2025 and later expanded to Android and iOS.",
+     "sources": [
+      [
+       "Engadget",
+       "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/"
+      ],
+      [
+       "Reuters",
+       "https://www.reuters.com/business/perplexity-ais-comet-browser-snoops-users-who-shut-off-tracking-feature-lawsuit-2026-11-30/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Anthropic finds theoretical crack in encryption",
+     "body": "Anthropic has published four theoretical papers on lattice cryptography, including a 283-page paper describing a quantum algorithm that in theory breaks the mathematics behind two U.S. post-quantum encryption standards, ML-KEM and ML-DSA. The catch is scale: the method only beats known attacks at key sizes far larger than any deployed system uses, and at real-world key sizes it is dramatically slower than existing attacks. The independent Cryptography Incident Review Group, 21 cryptographers who reviewed the work in advance, called the attack scale \"galactic,\" saying even 2 to the power of 1,000 quantum operations would fall far below its cost against the smallest parameter sets, ML-KEM-512 and ML-DSA-44. Anthropic says it tested whether the result extends to a practical threat and concluded it could not, and still rates ML-KEM and ML-DSA as \"two of the strongest public key algorithms available.\" The company shared drafts with the review group on November 16 and with the U.S. government. The papers follow days of online panic, including a viral rumor that 2048-bit RSA had been cracked, which cryptographers dismissed. The results lower Anthropic's long-term confidence in structured lattices, while the other three papers raise confidence in unstructured lattices.",
+     "sources": [
+      [
+       "Wired",
+       "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+      ],
+      [
+       "AI Weekly",
+       "https://aiweekly.co/alerts/anthropics-quantum-lattice-attack-lands-but-at-galactic-scale"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Security",
+     "title": "UK says pensions cyberattack was AI-enabled",
+     "body": "British Prime Minister Andy Burnham has confirmed that a cyberattack on the government's benefits and pensions department was likely carried out with AI-powered tools. The Department for Work and Pensions, which administers state benefits and pension payments to millions of people, took many of its public-facing systems offline after detecting the attack. \"The speed and nature of the activity we observed when the attack became apparent does indicate that this was an attack enabled using AI tools,\" Burnham told lawmakers at a parliamentary committee on Monday, November 30. \"We are confirming that it was an AI-enabled attack.\" He said there was \"no evidence\" yet that personal data had been stolen and that regular welfare payments are continuing, though the ability to make new claims remains disrupted. The department has drafted in an extra 600 staff for helplines, and Work and Pensions Secretary Pat McFadden announced three reviews, including a rapid cross-government review of departments' cyber defenses. The government has not published the evidence behind its assessment that the attack was AI-enabled.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+      ],
+      [
+       "Alliance News",
+       "https://www.lse.co.uk/news/update-cyber-attack-on-dwp-was-ai-enabled-uk-pm-andy-burnham-qylfox0czhd44cz.html"
       ]
      ]
     }
@@ -7856,11 +8217,171 @@
    "archive_summary": "7 stories and 10 briefs: SpaceX's Starlink denial, Amazon's Trainium chip sales, Amazon's AI office apps, Rocket's shutdown, Hinge's secret-recordings ban, Samsung's humanoid robot, and record Black Friday agent shopping.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 20
+  },
+  {
+   "id": "2026-12-01",
+   "kind": "edition",
+   "date": "2026-12-01",
+   "url": "/2026/12/01/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 021 \u2014 Tuesday, December 1, 2026",
+    "description": "Edition No. 021: Anthropic delays next AI model over safety \u2014 plus Nvidia's space AI chips for SpaceX, the College Board AI hack, Apple's news deals for Siri, China's humanoid export curbs, Google's AI-training reversal, and AWS's agent-first developer tools."
+   },
+   "lead_slug": "anthropic-delays-next-ai-model",
+   "article_slugs": [
+    "anthropic-delays-next-ai-model",
+    "nvidia-kyber-galaxy-space-gpus",
+    "college-board-ai-hack-student-data",
+    "apple-licenses-news-siri-ai",
+    "china-curbs-humanoid-robot-exports",
+    "google-reverses-ai-training-search-history",
+    "aws-rebuilds-developer-tools-reinvent"
+   ],
+   "briefs": "2026-12-01",
+   "briefs_label": "Ten more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Anthropic delays next AI model over safety",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Nvidia unveils space AI chips for SpaceX",
+     "",
+     ""
+    ],
+    [
+     "SECURITY",
+     "College Board says AI hack hit student data",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Apple licenses news to sharpen Siri AI",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "China curbs exports of humanoid robots",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Google reverses AI training on search history",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "AWS rebuilds developer tools around AI agents",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Nvidia tightens chip controls before hearings",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "SpaceX taps Bloom fuel cells for Texas AI site",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Trump weighs U.S. stake in Nvidia",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Apple says OpenAI stole 481 trade secrets",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Cursor becomes Grok Build after SpaceX deal",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Nuvacore raises $200M at $2.2B valuation",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Valve cancels Steam fest as AI games flood in",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Perplexity sued over Comet browser privacy lapse",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Anthropic finds theoretical crack in encryption",
+     "",
+     ""
+    ],
+    [
+     "SECURITY",
+     "UK says pensions cyberattack was AI-enabled",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "6 weeks",
+     "How long Anthropic is delaying training of its next frontier AI model"
+    ],
+    [
+     "72",
+     "Rubin GPUs packed into Nvidia's Kyber Galaxy space computer"
+    ],
+    [
+     "4.3 GW",
+     "Generating capacity of the Bloom fuel cells SpaceX plans for its Texas AI site"
+    ],
+    [
+     "481",
+     "Trade secrets Apple now says OpenAI stole, up from 104 in August"
+    ]
+   ],
+   "watchbox": [
+    "Whether Huang's closed-door House interview on Tuesday and public Senate testimony on Thursday shed light on how the Blackwell chips reached China",
+    "Whether the Trump administration moves from floating a Nvidia stake to a formal proposal",
+    "Whether Anthropic's six-week delay pressures other frontier labs to slow down \u2014 and whether it hands over the unredacted METR report by Friday, December 4",
+    "Whether the College Board restores the CSS Profile before more financial-aid deadlines pass",
+    "Whether AWS's chief executive keynote on Tuesday brings bigger re:Invent announcements, including on Trainium",
+    "Whether China's robot export licenses are granted or denied \u2014 and to whom",
+    "Whether Samsung's humanoid robot actually appears at CES in January",
+    "Whether the Post produces more evidence for its Starlink report, or retracts it"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Anthropic delays next AI model over safety",
+   "archive_summary": "7 stories and 10 briefs: Anthropic's AI delay, Nvidia's space chips for SpaceX, the College Board AI hack, Apple's news deals for Siri, China's humanoid export curbs, Google's AI-training reversal, and AWS's agent-first developer tools.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 21
   }
  ],
  "homepage": {
-  "edition": "2026-11-30",
-  "briefs": "2026-11-30",
+  "edition": "2026-12-01",
+  "briefs": "2026-12-01",
   "briefs_label": "Ten more things",
   "briefs_links": false,
   "head": {
