@@ -5415,6 +5415,209 @@
    ],
    "body_file": "content/articles/aws-rebuilds-developer-tools-reinvent.html",
    "head_title": "AWS rebuilds developer tools around AI agents | Wire Willow"
+  },
+  {
+   "id": "amazon-ergo-open-weight",
+   "slug": "amazon-releases-open-weight-ergo",
+   "edition": "2026-12-02",
+   "url": "/2026/12/02/amazon-releases-open-weight-ergo/",
+   "title": "Amazon releases open-weight AI model Ergo",
+   "dek": "The 1.1-trillion-parameter model runs on Amazon's own Trainium chips, hits 2,200 tokens a second in turbo mode, and costs $1 per million input tokens.",
+   "category": "ai",
+   "date": "2026-12-02",
+   "published": "2026-12-02T06:46:26-08:00",
+   "modified": "2026-12-02T06:46:26-08:00",
+   "read_time": "2 min read",
+   "image": "/images/amazon-releases-open-weight-ergo.webp",
+   "image_alt": "A bright modern server room with a large open crate of glowing computer chips and a sunlit wall of code, warm daylight",
+   "og_image": "https://wirewillow.com/images/og-amazon-releases-open-weight-ergo.jpg",
+   "caption": "Illustration: Wire Willow. Amazon released Ergo, its first open-weight AI model, a 1.1-trillion-parameter system built for coding and AI agents.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    ],
+    [
+     "Decrypt",
+     "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding"
+    ]
+   ],
+   "body_file": "content/articles/amazon-releases-open-weight-ergo.html",
+   "head_title": "Amazon releases open-weight AI model Ergo | Wire Willow"
+  },
+  {
+   "id": "motional-driverless-las-vegas",
+   "slug": "motional-robotaxis-driverless-las-vegas",
+   "edition": "2026-12-02",
+   "url": "/2026/12/02/motional-robotaxis-driverless-las-vegas/",
+   "title": "Motional robotaxis go driverless in Las Vegas",
+   "dek": "Riders who request an UberX or Comfort car may be matched with a driverless Hyundai Ioniq 5 at no extra cost, with a human driver still an option.",
+   "category": "robotics",
+   "date": "2026-12-02",
+   "published": "2026-12-02T06:46:26-08:00",
+   "modified": "2026-12-02T06:46:26-08:00",
+   "read_time": "2 min read",
+   "image": "/images/motional-robotaxis-driverless-las-vegas.webp",
+   "image_alt": "A driverless white car with roof sensors driving past bright Las Vegas Strip hotels in warm morning light",
+   "og_image": "https://wirewillow.com/images/og-motional-robotaxis-driverless-las-vegas.jpg",
+   "caption": "Illustration: Wire Willow. Motional began running fully driverless robotaxis in Las Vegas through the Uber app, starting with fewer than two dozen cars.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/technology/hyundai-backed-motional-launches-driverless-robotaxis-uber-las-vegas-2026-12-02/"
+    ]
+   ],
+   "body_file": "content/articles/motional-robotaxis-driverless-las-vegas.html",
+   "head_title": "Motional robotaxis go driverless in Las Vegas | Wire Willow"
+  },
+  {
+   "id": "new-mexico-sues-xai-grok",
+   "slug": "new-mexico-sues-musk-xai-grok",
+   "edition": "2026-12-02",
+   "url": "/2026/12/02/new-mexico-sues-musk-xai-grok/",
+   "title": "New Mexico sues Musk, xAI over Grok images",
+   "dek": "The 83-page complaint says Grok made sexualized images of real New Mexico children and seeks $5,000 per willful violation of state law.",
+   "category": "ai",
+   "date": "2026-12-02",
+   "published": "2026-12-02T06:46:26-08:00",
+   "modified": "2026-12-02T06:46:26-08:00",
+   "read_time": "2 min read",
+   "image": "/images/new-mexico-sues-musk-xai-grok.webp",
+   "image_alt": "A bright courthouse building with tall columns and a flag, sunlit plaza, clear sky",
+   "og_image": "https://wirewillow.com/images/og-new-mexico-sues-musk-xai-grok.jpg",
+   "caption": "Illustration: Wire Willow. New Mexico sued Elon Musk and xAI, alleging Grok generated child sexual abuse material and nonconsensual intimate images.",
+   "sources": [
+    [
+     "New Mexico Department of Justice",
+     "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"
+    ],
+    [
+     "New Mexico Political Report",
+     "https://abq.news/2026/12/fresh-from-meta-lawsuit-win-new-mexico-sues-elon-musks-xai-to-block-grok-from-making-ai-generated-images-of-children/"
+    ]
+   ],
+   "body_file": "content/articles/new-mexico-sues-musk-xai-grok.html",
+   "head_title": "New Mexico sues Musk, xAI over Grok images | Wire Willow"
+  },
+  {
+   "id": "huang-congress-testimony",
+   "slug": "huang-congress-serious-mistakes-testimony",
+   "edition": "2026-12-02",
+   "url": "/2026/12/02/huang-congress-serious-mistakes-testimony/",
+   "title": "Huang tells Congress he made serious mistakes",
+   "dek": "In a five-page statement, the Nvidia chief denied giving secrets to alleged Chinese spy Alice Huang and defended selling chips to China.",
+   "category": "industry",
+   "date": "2026-12-02",
+   "published": "2026-12-02T06:46:26-08:00",
+   "modified": "2026-12-02T06:46:26-08:00",
+   "read_time": "2 min read",
+   "image": "/images/huang-congress-serious-mistakes-testimony.webp",
+   "image_alt": "A bright congressional hearing room with an empty witness table, microphones and wood paneling in warm daylight",
+   "og_image": "https://wirewillow.com/images/og-huang-congress-serious-mistakes-testimony.jpg",
+   "caption": "Illustration: Wire Willow. Nvidia chief Jensen Huang told Congress he made serious mistakes, denied sharing secrets with Alice Huang, and defended selling chips to China.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+    ],
+    [
+     "USA Today",
+     "https://www.usatoday.com/story/news/politics/2026/12/01/jensen-huang-nvidia-alice-huang-chinese-spy/93030748007/"
+    ]
+   ],
+   "body_file": "content/articles/huang-congress-serious-mistakes-testimony.html",
+   "head_title": "Huang tells Congress he made serious mistakes | Wire Willow"
+  },
+  {
+   "id": "character-ai-data-sale",
+   "slug": "character-ai-bankrupt-sell-user-data",
+   "edition": "2026-12-02",
+   "url": "/2026/12/02/character-ai-bankrupt-sell-user-data/",
+   "title": "Bankrupt Character.AI to sell users' chat data",
+   "dek": "The bankrupt chatbot company is auctioning conversations, locations and risk scores from 21 million accounts, including 2.1 million teens.",
+   "category": "ai",
+   "date": "2026-12-02",
+   "published": "2026-12-02T06:46:26-08:00",
+   "modified": "2026-12-02T06:46:26-08:00",
+   "read_time": "1 min read",
+   "image": "/images/character-ai-bankrupt-sell-user-data.webp",
+   "image_alt": "A bright office desk with a laptop showing a chat window and a stack of sealed envelopes, sunlit room",
+   "og_image": "https://wirewillow.com/images/og-character-ai-bankrupt-sell-user-data.jpg",
+   "caption": "Illustration: Wire Willow. Bankrupt Character.AI is auctioning data from 21 million U.S. accounts, including conversations and location metadata.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    ],
+    [
+     "North Carolina DOJ (via Minnesota Business Reporter)",
+     "https://www.minnesotabusinessreporter.com/article/959872124-attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy"
+    ]
+   ],
+   "body_file": "content/articles/character-ai-bankrupt-sell-user-data.html",
+   "head_title": "Bankrupt Character.AI to sell users' chat data | Wire Willow"
+  },
+  {
+   "id": "faa-ground-stop-cause",
+   "slug": "faa-router-install-ground-stop-cause",
+   "edition": "2026-12-02",
+   "url": "/2026/12/02/faa-router-install-ground-stop-cause/",
+   "title": "FAA blames forced router install for ground stop",
+   "dek": "A technician forced a router onto a faulty fiber line in Arkansas, flooding the network with 1,000 connection attempts every four to five seconds.",
+   "category": "industry",
+   "date": "2026-12-02",
+   "published": "2026-12-02T06:46:26-08:00",
+   "modified": "2026-12-02T06:46:26-08:00",
+   "read_time": "2 min read",
+   "image": "/images/faa-router-install-ground-stop-cause.webp",
+   "image_alt": "A bright air traffic control tower and radar dish against a clear blue sky, sunlit",
+   "og_image": "https://wirewillow.com/images/og-faa-router-install-ground-stop-cause.jpg",
+   "caption": "Illustration: Wire Willow. The FAA says a technician forcing a router onto a faulty fiber line in Arkansas caused the November 13 nationwide ground stop.",
+   "sources": [
+    [
+     "CNN",
+     "https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure?cid=external-feeds_iluminar_meta"
+    ],
+    [
+     "FedScoop",
+     "https://fedscoop.com/faa-groundstop-cause-root-analysis-preliminary-hearing/"
+    ]
+   ],
+   "body_file": "content/articles/faa-router-install-ground-stop-cause.html",
+   "head_title": "FAA blames forced router install for ground stop | Wire Willow"
+  },
+  {
+   "id": "neuralink-link-trial",
+   "slug": "neuralink-fda-link-pivotal-trial",
+   "edition": "2026-12-02",
+   "url": "/2026/12/02/neuralink-fda-link-pivotal-trial/",
+   "title": "Neuralink wins FDA nod for brain-implant trial",
+   "dek": "The LINK study will enroll 20 adults with severe paralysis from ALS and follow each for three months, building on more than 30 people already implanted.",
+   "category": "industry",
+   "date": "2026-12-02",
+   "published": "2026-12-02T06:46:26-08:00",
+   "modified": "2026-12-02T06:46:26-08:00",
+   "read_time": "1 min read",
+   "image": "/images/neuralink-fda-link-pivotal-trial.webp",
+   "image_alt": "A bright modern hospital research lab with a microscope and computer monitors showing brain scans, sunlit room",
+   "og_image": "https://wirewillow.com/images/og-neuralink-fda-link-pivotal-trial.jpg",
+   "caption": "Illustration: Wire Willow. Neuralink won FDA approval to run the first pivotal trial of an implantable brain-computer interface in the United States.",
+   "sources": [
+    [
+     "Neuralink",
+     "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
+    ],
+    [
+     "Wired",
+     "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+    ]
+   ],
+   "body_file": "content/articles/neuralink-fda-link-pivotal-trial.html",
+   "head_title": "Neuralink wins FDA nod for brain-implant trial | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -6189,6 +6392,160 @@
       [
        "Alliance News",
        "https://www.lse.co.uk/news/update-cyber-attack-on-dwp-was-ai-enabled-uk-pm-andy-burnham-qylfox0czhd44cz.html"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-02": {
+   "briefs": [
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Etched in talks to raise at $40B valuation",
+     "body": "AI chip startup Etched is in talks to raise a new funding round led by Khosla Ventures that would value the company at $40 billion, the Wall Street Journal reported on Tuesday, December 1, citing people familiar with the matter. The round is not finalized, terms could change, and the Journal could not immediately confirm how much the startup is raising. Etched did not respond to requests for comment. The $40 billion figure would nearly double Etched's valuation since August, when a Jane Street-led round of $700 million valued it at $21 billion; Jane Street also signed as its first customer. That followed a $300 million round led by Sequoia Capital in July at about a $10 billion valuation. Founded in 2022 in San Jose by three Harvard dropouts, Etched builds a chip purpose-built for AI inference. \"It's very challenging to be a $20 billion chip company. You really need to go ahead and get to a much, much bigger scale,\" chief executive Gavin Uberti told the Journal.",
+     "sources": [
+      [
+       "The Wall Street Journal",
+       "https://www.wsj.com/pro/venture-capital/new-funding-round-led-by-khosla-ventures-would-value-chip-startup-etched-at-40-billion-b811d742"
+      ],
+      [
+       "Daily AI Brief",
+       "https://dailyaibrief.com/news/etched-khosla-ventures-round-40-billion-valuation-AOImOVp6"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "OpenAI struggles to close $20B funding round",
+     "body": "OpenAI is struggling to close a funding round of up to $20 billion at a $1.25 trillion valuation, the Financial Times reported on Tuesday, December 1, citing six people familiar with the matter. The company set out in September to raise $30 billion at a valuation of at least $1.4 trillion, then cut both the size and the price as demand came in weaker than in past rounds, and has given investors more time to commit. About $11 billion was committed at a first close in early November, and CNBC reported the total had reached $15 billion by November 12 \u2014 leaving the round roughly $5 billion to $9 billion short of its ceiling. Investors are weighing OpenAI's ask against rival Anthropic, which priced its November IPO at $83 a share, about $1.5 trillion fully diluted, and now trades at about $1.4 trillion. The Financial Times reported OpenAI's operating loss last quarter was about $13.5 billion, including stock-based compensation, against about $567 million at Anthropic. OpenAI told the paper its annualized revenue run rate grew more than 70 percent in the third quarter, it serves 1.2 billion weekly users including nearly 100 million paying users, and it expects revenue of about $105 billion in 2027, up from about $35 billion in 2026. The company is also on pace to burn about $45 billion in cash this year, and has pushed its planned public listing to the first half of 2027.",
+     "sources": [
+      [
+       "Financial Times (via TechTimes)",
+       "https://www.techtimes.com/articles/332006/20261202/openai-struggles-close-20b-funding-round-investors-balk-125t-price-beside-anthropic-stock.htm"
+      ],
+      [
+       "Finviz",
+       "https://finviz.com/news/428251/openai-reportedly-reduces-funding-target-to-20-billion-as-investors-reassess-125-trillion-valuation"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Amazon raises $13B in convertible bonds",
+     "body": "Amazon raised $13 billion from the sale of three-year convertible notes, with initial purchasers holding an option for another $2 billion, Bloomberg Law reported on Tuesday, December 1. The notes mature in January 2030, carry a 0.75 percent coupon, and convert at a premium of about 30 percent over Amazon's December 1 share price of $262.48. It appears to be the first time Amazon has used this kind of financing since the dot-com era. The company has sold about $97 billion in regular bonds this year and now owes about $181 billion in long-term debt, up from about $69 billion at the end of 2025. Amazon expects about $220 billion in cash capital spending in 2026, chiefly on technology infrastructure supporting AWS, and chief executive Andy Jassy said spending would rise \"meaningfully\" in 2027. The spending now outruns the cash the businesses bring in: free cash flow was negative $42.4 billion for the 12 months ended in September, compared with positive $14.8 billion a year earlier, mainly because of AI investments. Proceeds are for general corporate purposes, not earmarked for AI, and part of the money funds capped calls to limit dilution.",
+     "sources": [
+      [
+       "Bloomberg Law",
+       "https://news.bloomberglaw.com/esg/amazon-com-raises-13-billion-in-convertible-bond-offering-2"
+      ],
+      [
+       "GeekWire",
+       "https://www.geekwire.com/2026/amazon-is-borrowing-like-its-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Marvell posts record quarter, shares still fall",
+     "body": "Marvell Technology reported record revenue of $3.155 billion for the quarter ended October 31, up 52 percent from a year earlier and 15 percent from the previous quarter, the company said on Tuesday, December 1. Data-center revenue drove the gain, rising 75 percent to $2.65 billion \u2014 now about 84 percent of the company. Adjusted earnings were $1.11 a share, against $1.10 expected, and operating cash flow set a record at $775.5 million. Marvell guided to $3.9 billion in revenue for the current quarter, plus or minus 5 percent, above the $3.73 billion consensus, with adjusted earnings of $1.38 to $1.56 a share, and said its data-center business should more than double from a year earlier. It also raised its fiscal 2028 revenue outlook above the forecast it gave in October. The company filed registration documents on December 1 for its all-stock acquisition of Lumentum, agreed on November 1 for $115 billion, and now targets closing by the end of 2027, ahead of the original first-half 2028 timetable. Shares closed Tuesday up 6 percent at $153.67, then slipped about 5 percent after hours, as guidance that beat the average forecast did not beat the highest ones.",
+     "sources": [
+      [
+       "Marvell Technology (via The Private Banker)",
+       "https://leprivatebanker.com/2026/12/01/marvell-posts-record-3-16-billion-quarter-as-data-center-sales-jump-75-guides-to-3-9-billion-and-raises-its-fiscal-2028-outlook/"
+      ],
+      [
+       "Nemo",
+       "https://nemo.money/posts/marvell-grew-sales-52-to-a-record-3-2-billion-the-shares-fell"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Okta beats earnings, sinks on soft guidance",
+     "body": "Okta shares fell 8.6 percent in after-hours trading on Tuesday, December 1, even after the identity security company beat Wall Street's third-quarter estimates. For the quarter ended October 31, revenue was $834 million, up 12 percent from a year earlier, against about $816 million expected, and adjusted earnings were $1.04 a share against $0.93 expected. Total remaining performance obligations \u2014 the subscription backlog \u2014 crossed $5 billion for the first time, at $5.019 billion, up 17 percent. But fourth-quarter guidance disappointed: adjusted earnings of $0.97 to $0.99 a share, below the roughly $1.03 analysts expected, with a non-GAAP operating margin of 24 to 25 percent, down from 26.7 percent in the third quarter. Management cited deliberate investment, including in \"Okta for AI Agents,\" and said it takes a prudent approach to guidance. Okta raised its full-year outlook to revenue of $3.241 billion to $3.245 billion and adjusted earnings of $3.98 to $4.00 a share. Shares had already climbed about 139 percent this year before the report.",
+     "sources": [
+      [
+       "TipRanks",
+       "https://www.tipranks.com/news/why-okta-stock-fell-in-after-hours-trading-on-tuesday-despite-q3-beat"
+      ],
+      [
+       "The Wall Street Journal",
+       "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31a2faa3"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Robotics",
+     "title": "Waymo picks AMD chips for robotaxi brain",
+     "body": "Waymo and AMD announced a multiyear strategic partnership on Tuesday, December 1, under which Waymo selected AMD embedded x86 processors for its autonomous driving compute platform. The AMD chips handle perception, planning and real-time vehicle control on Waymo's software stack, alongside Waymo's own custom 5nm front-end chip. Waymo says its driver has proved statistically up to 20 times safer than human drivers for serious crash injuries in the areas where it operates, and it now runs fully autonomous ride-hailing in 15 U.S. cities. Financial terms and processor models were not disclosed. AMD shares jumped about 8 percent on Tuesday on the news.",
+     "sources": [
+      [
+       "Waymo",
+       "https://waymo.com/blog/2026/12/waymoxamd/"
+      ],
+      [
+       "The Wall Street Journal",
+       "https://www.wsj.com/business/autos/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet-b027adc8"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Parents sue Google over Gemini in schools",
+     "body": "Eight parents, suing for 11 children, filed a proposed class action on Tuesday, December 1, against Google, DeepMind and Alphabet over Gemini in school Chromebooks and Google's education apps. The 146-page complaint, filed in the U.S. District Court for the Eastern District of Texas in Marshall (case 2:26-cv-01076), seeks no money: it asks the court to order Google to remove Gemini from its education products, or failing that, to switch Gemini off by default until a parent gives verifiable consent, and to give schools controls to disable AI Overviews and AI Mode in Search. The proposed class covers current and future K-12 students required to use a school-issued Chromebook; the complaint says Chromebooks are used in 80 percent of U.S. classrooms and more than 150 million students and teachers worldwide use Google's education products. At issue is Google's November 3 announcement that schools that do not adopt its AI tools lose student access to Search \u2014 a choice the complaint calls a Hobson's choice \u2014 with schools given until January 2027 to decide. The suit also alleges Gemini was turned on for students of all ages in August 2026 regardless of admin settings. Google spokesperson Jos\u00e9 Casta\u00f1eda said the company will review the claims. Separately, three members of Congress sent letters on November 30 asking the Justice Department and the Federal Trade Commission to investigate, and asked Google for written answers by December 15.",
+     "sources": [
+      [
+       "Reuters",
+       "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
+      ],
+      [
+       "The Hindu BusinessLine",
+       "https://www.thehindubusinessline.com/news/education/google-faces-lawsuit-from-parents-over-ai-in-schools/article71767672.ece"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "AWS chief pitches five-layer agent AI stack",
+     "body": "Amazon Web Services chief executive Matt Garman used his re:Invent keynote on Tuesday, December 1, in Las Vegas to pitch a five-layer technology stack for autonomous AI agents: infrastructure, data foundation, inference, agent platform and agentic applications. On the infrastructure layer, AWS introduced Trainium3SR, a new system pairing Trainium3 chips with an SRAM-based chip for faster AI inference, in limited preview, and six new Graviton5 instances plus Nitro v7, which supports up to 1.6 terabits per second of bandwidth, four times the previous generation. Trainium4 is now targeted to deliver 10 times the compute of Trainium3 when its UltraServers reach production in the second half of 2027. AWS also introduced P7 Vera Rubin UltraServers, which it says deliver 2.5 times the inference performance of its GB300 servers, and AWS Greenlight, an automated-reasoning guardrail tool for agents, in preview. AWS Context, which helps agents understand how enterprise data connects, is now generally available for free, and Athena is now powered by DuckDB. AWS said its custom silicon business passed a $25 billion annual revenue run rate in the second quarter of 2026, and that 80 percent of tokens on Bedrock run on Trainium.",
+     "sources": [
+      [
+       "Technology Magazine",
+       "https://technologymagazine.com/news/matt-garman-doubles-down-on-awss-agentic-ai-strategy"
+      ],
+      [
+       "Datacenter Knowledge",
+       "https://www.datacenterknowledge.com/data-center-chips/aws-fills-ai-chip-gap-with-trainium3sr"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "SpaceX plans $19B of chips into space yearly",
+     "body": "SpaceX's plan to launch as many as a million orbital data-center satellites comes with a chip bill to match. Each Nvidia Kyber Galaxy computer \u2014 72 Rubin GPUs and 36 Vera CPUs, announced on Tuesday \u2014 holds about $4 million in chips, according to market research by Epoch.ai, so a million satellites would cost $4 trillion in chips alone. The Federal Communications Commission license, granted last week, requires SpaceX to launch half the constellation by 2038, which would mean about $2 trillion in chip commitments. More realistically, if SpaceX meets Elon Musk's expectation of deploying 1 gigawatt of compute a year by the end of 2027 \u2014 about 4,500 satellites a year \u2014 the annual chip cost alone would be about $19 billion. Nvidia says it expects the Kyber Galaxy system to be available to customers in 2027, and Musk said he expects the first SpaceX data centers to start launching in the third quarter of next year. The FCC also declined SpaceX's request to waive rules requiring satellites to burn up in the atmosphere at the end of their lives, saying the company had not shared enough information about what it would do instead. SpaceX also plans a terrestrial data center in Cameron County, Texas, and has said it will build its own semiconductor fabrication plant with Tesla and Intel, though it is not clear when that facility will be ready.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+      ],
+      [
+       "Nvidia Newsroom (via TechCrunch)",
+       "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Ora raises $75M to make web ready for agents",
+     "body": "San Francisco startup Ora has emerged from stealth with $75 million in funding \u2014 a seed round led by Sequoia Capital and Index Ventures and a Series A led by Bessemer Venture Partners \u2014 at a $435 million valuation. Ora wants to fix what chief executive Assaf Elovic calls the \"agent tax\": its internal research found that AI agents navigating websites designed for humans consume 45 times as many tokens as on websites optimized for agents. Ora deploys AI agents on a business's website to find where agents struggle, then adapts the site for agents without a rebuild, and monitors incoming agent traffic to keep improving it. More than 160,000 businesses have used its free scoring tool, and it has dozens of paying customers including MongoDB and Vercel. MongoDB saw a 25 percent increase in recommendations by AI agents and a 270 percent increase in agent conversions to sign-ups since working with Ora, Elovic said. Backers include Andrew Ng, Marc Benioff, Dharmesh Shah, Aravind Srinivas and Guillermo Rauch. \"My argument is that AEO is going to be dead over the next few years,\" Elovic said, referring to answer-engine optimization. Ora has 25 employees in San Francisco and Tel Aviv.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+      ],
+      [
+       "Globes",
+       "https://en.globes.co.il/en/article-ora-raises-75m-to-redesign-internet-for-ai-agents-1001565987"
       ]
      ]
     }
@@ -8377,11 +8734,171 @@
    "archive_summary": "7 stories and 10 briefs: Anthropic's AI delay, Nvidia's space chips for SpaceX, the College Board AI hack, Apple's news deals for Siri, China's humanoid export curbs, Google's AI-training reversal, and AWS's agent-first developer tools.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 21
+  },
+  {
+   "id": "2026-12-02",
+   "kind": "edition",
+   "date": "2026-12-02",
+   "url": "/2026/12/02/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 022 \u2014 Wednesday, December 2, 2026",
+    "description": "Edition No. 022: Amazon releases open-weight AI model Ergo \u2014 plus Motional's driverless robotaxis in Las Vegas, New Mexico's Grok lawsuit, Huang's testimony, Character.AI's data auction, the FAA ground-stop cause, and Neuralink's pivotal trial."
+   },
+   "lead_slug": "amazon-releases-open-weight-ergo",
+   "article_slugs": [
+    "amazon-releases-open-weight-ergo",
+    "motional-robotaxis-driverless-las-vegas",
+    "new-mexico-sues-musk-xai-grok",
+    "huang-congress-serious-mistakes-testimony",
+    "character-ai-bankrupt-sell-user-data",
+    "faa-router-install-ground-stop-cause",
+    "neuralink-fda-link-pivotal-trial"
+   ],
+   "briefs": "2026-12-02",
+   "briefs_label": "Ten more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Amazon releases open-weight AI model Ergo",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Motional robotaxis go driverless in Las Vegas",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "New Mexico sues Musk, xAI over Grok images",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Huang tells Congress he made serious mistakes",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Bankrupt Character.AI to sell users' chat data",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "FAA blames forced router install for ground stop",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Neuralink wins FDA nod for brain-implant trial",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Etched in talks to raise at $40B valuation",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "OpenAI struggles to close $20B funding round",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Amazon raises $13B in convertible bonds",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Marvell posts record quarter, shares still fall",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Okta beats earnings, sinks on soft guidance",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Waymo picks AMD chips for robotaxi brain",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Parents sue Google over Gemini in schools",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "AWS chief pitches five-layer agent AI stack",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "SpaceX plans $19B of chips into space yearly",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Ora raises $75M to make web ready for agents",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "2,200",
+     "Tokens per second Ergo produces in turbo mode on Trainium3SR"
+    ],
+    [
+     "7,000",
+     "Robotaxis the Nevada permits allow in Clark County over 12 months"
+    ],
+    [
+     "$4 trillion",
+     "Chip cost of SpaceX's planned million-satellite constellation"
+    ],
+    [
+     "21 million",
+     "U.S. Character.AI accounts whose data is up for auction"
+    ]
+   ],
+   "watchbox": [
+    "Whether Huang's public Senate Banking testimony on Thursday, December 3, and the closed-door minutes due the same day, add to Tuesday's account",
+    "Whether Transportation Secretary Sean Duffy's Senate testimony on Wednesday sheds new light on the FAA ground stop",
+    "Whether Anthropic hands over the unredacted METR report by Friday, December 4",
+    "Whether the College Board restores the CSS Profile before more financial-aid deadlines pass",
+    "Whether OpenAI closes its $20 billion round \u2014 and at what price",
+    "Whether China's robot export licenses are granted or denied \u2014 and to whom",
+    "Whether Samsung's humanoid robot actually appears at CES in January",
+    "Whether the Trump administration moves from floating a Nvidia stake to a formal proposal"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Amazon releases open-weight AI model Ergo",
+   "archive_summary": "7 stories and 10 briefs: Amazon's open-weight Ergo model, Motional's driverless robotaxis in Las Vegas, New Mexico's Grok lawsuit, Huang's testimony, Character.AI's data auction, the FAA ground-stop cause, and Neuralink's pivotal trial.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 22
   }
  ],
  "homepage": {
-  "edition": "2026-12-01",
-  "briefs": "2026-12-01",
+  "edition": "2026-12-02",
+  "briefs": "2026-12-02",
   "briefs_label": "Ten more things",
   "briefs_links": false,
   "head": {
