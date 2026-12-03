@@ -5618,6 +5618,209 @@
    ],
    "body_file": "content/articles/neuralink-fda-link-pivotal-trial.html",
    "head_title": "Neuralink wins FDA nod for brain-implant trial | Wire Willow"
+  },
+  {
+   "id": "discovery-loop-seed",
+   "slug": "discovery-loop-1-2b-seed",
+   "edition": "2026-12-03",
+   "url": "/2026/12/03/discovery-loop-1-2b-seed/",
+   "title": "Jeff Dean's Discovery Loop raises $1.2B seed",
+   "dek": "Dean's new lab hired 43 people after 400 interviews, built its own research infrastructure, and claims ten times the output per person.",
+   "category": "ai",
+   "date": "2026-12-03",
+   "published": "2026-12-03T07:14:35-08:00",
+   "modified": "2026-12-03T07:14:35-08:00",
+   "read_time": "1 min read",
+   "image": "/images/discovery-loop-1-2b-seed.webp",
+   "image_alt": "A bright modern research lab interior in daylight, desks with monitors showing molecular structures and charts, a robotic arm on a bench",
+   "og_image": "https://wirewillow.com/images/og-discovery-loop-1-2b-seed.jpg",
+   "caption": "Illustration: Wire Willow. Jeff Dean's Discovery Loop raised $1.2 billion in seed funding, one of the largest seed rounds ever recorded.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/"
+    ]
+   ],
+   "body_file": "content/articles/discovery-loop-1-2b-seed.html",
+   "head_title": "Jeff Dean's Discovery Loop raises $1.2B seed | Wire Willow"
+  },
+  {
+   "id": "post-quantum-push",
+   "slug": "post-quantum-encryption-push",
+   "edition": "2026-12-03",
+   "url": "/2026/12/03/post-quantum-encryption-push/",
+   "title": "Tech giants back post-quantum encryption shift",
+   "dek": "The NSA, CISA and eight tech companies say AI advances against lattice cryptography mean the move to new standards cannot wait until 2035.",
+   "category": "ai",
+   "date": "2026-12-03",
+   "published": "2026-12-03T07:14:35-08:00",
+   "modified": "2026-12-03T07:14:35-08:00",
+   "read_time": "1 min read",
+   "image": "/images/post-quantum-encryption-push.webp",
+   "image_alt": "A large glowing digital padlock and lattice grid pattern floating above a bright daytime city skyline",
+   "og_image": "https://wirewillow.com/images/og-post-quantum-encryption-push.jpg",
+   "caption": "Illustration: Wire Willow. U.S. security agencies and eight tech companies urged a faster move to post-quantum encryption after AI advances against lattice cryptography.",
+   "sources": [
+    [
+     "Engadget",
+     "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/"
+    ],
+    [
+     "Digital Trends",
+     "https://www.digitaltrends.com/computing/your-passwords-and-private-chats-are-why-the-us-wants-post-quantum-encryption-sooner/"
+    ]
+   ],
+   "body_file": "content/articles/post-quantum-encryption-push.html",
+   "head_title": "Tech giants back post-quantum encryption shift | Wire Willow"
+  },
+  {
+   "id": "nvidia-lawyer-huang",
+   "slug": "nvidia-lawyer-contradicts-huang",
+   "edition": "2026-12-03",
+   "url": "/2026/12/03/nvidia-lawyer-contradicts-huang/",
+   "title": "Nvidia lawyer contradicts Huang, lawmakers say",
+   "dek": "Tim Teter told House committees Nvidia had no real compliance chief and did no post-shipment checks on H200 chips sent to China.",
+   "category": "industry",
+   "date": "2026-12-03",
+   "published": "2026-12-03T07:14:35-08:00",
+   "modified": "2026-12-03T07:14:35-08:00",
+   "read_time": "2 min read",
+   "image": "/images/nvidia-lawyer-contradicts-huang.webp",
+   "image_alt": "The United States Capitol building in bright daylight with a semiconductor chip and legal documents on a desk in the foreground",
+   "og_image": "https://wirewillow.com/images/og-nvidia-lawyer-contradicts-huang.jpg",
+   "caption": "Illustration: Wire Willow. Nvidia general counsel Tim Teter contradicted chief executive Jensen Huang's account of the company's dealings with alleged Chinese spy Alice Huang, lawmakers said.",
+   "sources": [
+    [
+     "Engadget",
+     "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/"
+    ],
+    [
+     "CNN",
+     "https://www.cnn.com/2026/12/02/politics/nvidia-tim-teter-testimony-congress?cid=external-feeds_iluminar_meta"
+    ]
+   ],
+   "body_file": "content/articles/nvidia-lawyer-contradicts-huang.html",
+   "head_title": "Nvidia lawyer contradicts Huang, lawmakers say | Wire Willow"
+  },
+  {
+   "id": "sanders-ai-emergency",
+   "slug": "sanders-ai-national-emergency",
+   "edition": "2026-12-03",
+   "url": "/2026/12/03/sanders-ai-national-emergency/",
+   "title": "Sanders calls AI a national emergency",
+   "dek": "The Vermont senator cited AI pioneers and OpenAI's own leaders, who said this week they would rather never build superintelligence than lose control of it.",
+   "category": "industry",
+   "date": "2026-12-03",
+   "published": "2026-12-03T07:14:35-08:00",
+   "modified": "2026-12-03T07:14:35-08:00",
+   "read_time": "2 min read",
+   "image": "/images/sanders-ai-national-emergency.webp",
+   "image_alt": "An empty Senate chamber podium with microphones and rows of desks in bright warm light, an American flag in the background",
+   "og_image": "https://wirewillow.com/images/og-sanders-ai-national-emergency.jpg",
+   "caption": "Illustration: Wire Willow. Senator Bernie Sanders declared artificial intelligence a national emergency and called on Congress to pause advanced AI development.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    ]
+   ],
+   "body_file": "content/articles/sanders-ai-national-emergency.html",
+   "head_title": "Sanders calls AI a national emergency | Wire Willow"
+  },
+  {
+   "id": "openai-cursor-reversal",
+   "slug": "openai-spacex-cursor-reversal",
+   "edition": "2026-12-03",
+   "url": "/2026/12/03/openai-spacex-cursor-reversal/",
+   "title": "OpenAI reverses Cursor cutoff in SpaceX deal",
+   "dek": "SpaceX paid $60 billion for the coding tool, and OpenAI now says its models will stay in Grok Build with stronger protections on their use.",
+   "category": "ai",
+   "date": "2026-12-03",
+   "published": "2026-12-03T07:14:35-08:00",
+   "modified": "2026-12-03T07:14:35-08:00",
+   "read_time": "1 min read",
+   "image": "/images/openai-spacex-cursor-reversal.webp",
+   "image_alt": "A desk with a laptop showing colorful code on screen and a small model rocket beside it, bright daylight office",
+   "og_image": "https://wirewillow.com/images/og-openai-spacex-cursor-reversal.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI reversed its decision to cut off Cursor and struck a new deal with SpaceX to keep its models in Grok Build.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/"
+    ]
+   ],
+   "body_file": "content/articles/openai-spacex-cursor-reversal.html",
+   "head_title": "OpenAI reverses Cursor cutoff in SpaceX deal | Wire Willow"
+  },
+  {
+   "id": "gpt-62-astra-test",
+   "slug": "gpt-62-astra-cyber-test",
+   "edition": "2026-12-03",
+   "url": "/2026/12/03/gpt-62-astra-cyber-test/",
+   "title": "OpenAI model cracks UK's hardest cyber test",
+   "dek": "The UK's AI Security Institute said no 2026 model would beat its Zero Energy range, but GPT-6.2 Astra solved it in all 12 runs.",
+   "category": "ai",
+   "date": "2026-12-03",
+   "published": "2026-12-03T07:14:35-08:00",
+   "modified": "2026-12-03T07:14:35-08:00",
+   "read_time": "1 min read",
+   "image": "/images/gpt-62-astra-cyber-test.webp",
+   "image_alt": "A glowing shield protecting a network of connected server nodes, bright blue and warm tones in daylight",
+   "og_image": "https://wirewillow.com/images/og-gpt-62-astra-cyber-test.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI's GPT-6.2 Astra cracked the UK AI Security Institute's hardest cybersecurity test, solving it in all 12 runs.",
+   "sources": [
+    [
+     "Engadget",
+     "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/"
+    ],
+    [
+     "UK AI Security Institute",
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   ],
+   "body_file": "content/articles/gpt-62-astra-cyber-test.html",
+   "head_title": "OpenAI model cracks UK's hardest cyber test | Wire Willow"
+  },
+  {
+   "id": "gemini-4-live",
+   "slug": "gemini-4-live-voice",
+   "edition": "2026-12-03",
+   "url": "/2026/12/03/gemini-4-live-voice/",
+   "title": "Google's Gemini 4 Live answers in 0.39 seconds",
+   "dek": "The voice model starts speaking in 0.39 seconds and translates live speech in under two seconds across more than 70 languages.",
+   "category": "ai",
+   "date": "2026-12-03",
+   "published": "2026-12-03T07:14:35-08:00",
+   "modified": "2026-12-03T07:14:35-08:00",
+   "read_time": "2 min read",
+   "image": "/images/gemini-4-live-voice.webp",
+   "image_alt": "A smartphone on a desk with sound waves and a pair of headphones beside it, bright daylight",
+   "og_image": "https://wirewillow.com/images/og-gemini-4-live-voice.jpg",
+   "caption": "Illustration: Wire Willow. Google launched Gemini 4 Live, a voice model that starts speaking 0.39 seconds after a user finishes talking.",
+   "sources": [
+    [
+     "9to5Google",
+     "https://9to5google.com/2026/12/02/gemini-4-live/"
+    ],
+    [
+     "SiliconANGLE",
+     "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/"
+    ]
+   ],
+   "body_file": "content/articles/gemini-4-live-voice.html",
+   "head_title": "Google's Gemini 4 Live answers in 0.39 seconds | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -6546,6 +6749,164 @@
       [
        "Globes",
        "https://en.globes.co.il/en/article-ora-raises-75m-to-redesign-internet-for-ai-agents-1001565987"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-03": {
+   "briefs": [
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Salesforce beats, guides soft, shares sink",
+     "body": "Salesforce beat expectations in its fiscal third quarter, which ended October 31, then watched its shares fall more than 10 percent in after-hours trading on Wednesday, December 2, after it issued soft guidance for the current quarter. Revenue rose 13 percent to $11.63 billion, ahead of the $11.47 billion analysts expected, and adjusted earnings came to $4.14 per share, well above the $3.44 consensus. Net income was $2.03 billion, down slightly from $2.09 billion a year earlier. Subscription and support revenue reached $11.1 billion, up 14 percent, including a $470 million contribution from Informatica. For the full fiscal year, Salesforce raised its revenue outlook to $46.25 billion to $46.40 billion. The problem was the outlook. Salesforce forecast fourth-quarter revenue of $12.14 billion to $12.29 billion, growth of 8 to 10 percent, against the $12.34 billion Wall Street expected, and adjusted earnings of $3.39 to $3.41 per share against $3.55 expected. Free cash flow of $1.47 billion also missed the $1.94 billion target, and current remaining performance obligations are expected to grow 9 percent in the quarter, below the 11 percent forecast. The company also launched ChatGPTforce, a plugin that connects OpenAI's ChatGPT and its Dots agents to Salesforce's customer platform, and closed its $3.6 billion purchase of customer service startup Fin during the quarter. Salesforce shares are down 27 percent so far this year, against an 8 percent gain for the S&amp;P 500.",
+     "sources": [
+      [
+       "Salesforce",
+       "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx"
+      ],
+      [
+       "SiliconANGLE",
+       "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Snowflake revenue jumps 43%, shares surge",
+     "body": "Snowflake's revenue jumped 43 percent in its fiscal third quarter, and its shares rose 8 to 11 percent in extended trading on Wednesday, December 2, even though profit came in below expectations. Total revenue for the quarter ended October 31 reached $1.74 billion, ahead of the $1.65 billion analysts expected, and product revenue rose 45 percent to $1.68 billion, above the $1.59 billion target. Adjusted earnings were $0.57 per share, short of the $0.60 target. The net loss narrowed to $228.8 million from $294 million a year earlier. Remaining performance obligations rose 21 percent to $9.57 billion, below the $10.19 billion consensus. Snowflake forecast fourth-quarter product revenue of $1.719 billion to $1.724 billion, well above the $1.652 billion consensus, and raised its full-year product revenue outlook to $6.232 billion from $6.07 billion. It also lifted its adjusted operating margin target for the year to 15.0 percent from 14.5 percent, and announced a multi-billion-dollar, five-year commitment to spend on Microsoft's Azure cloud. The company also named a new chief financial officer. Brian Robins, who took the job in September 2025, stepped down effective December 1 for personal reasons, and Brad Floering, a Snowflake executive since 2017, took over. \"After much personal reflection, Brian has decided to step down as CFO to be closer to his family,\" chief executive Sridhar Ramaswamy said on the earnings call. Snowflake shares are up 35 percent so far this year.",
+     "sources": [
+      [
+       "SiliconANGLE",
+       "https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/"
+      ],
+      [
+       "Wall Street Journal",
+       "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Robotics",
+     "title": "Waymo opens robotaxis to teens in six cities",
+     "body": "Waymo is opening its robotaxi service to teenagers in six more U.S. cities, expanding a program that lets 13- to 17-year-olds hail driverless rides on a parent or guardian's account. The Alphabet-owned company said on Wednesday, December 2, that teen accounts now work in Dallas, Houston, Miami, Orlando, San Antonio and Tampa. Teens can bring up to three guests aged 13 to 17 along for the ride. Waymo did not say how it verifies riders' ages. Waymo first offered teen accounts in Phoenix in the summer of 2025 and added Nashville in September. The expansion comes as ridership has grown tenfold in two years, from about 50,000 paid rides a week in May 2024 to more than 500,000 a week this year, across 15 markets. Rivals Motional, Tesla and Zoox are also expanding, and Uber offers teen accounts and has opened ride-hailing to children as young as 10 in three U.S. cities.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"
+      ],
+      [
+       "Fox 26 Houston",
+       "https://fox26houston.com/news/waymo-launches-driverless-rides-teens-houston-how-works"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Meta penalizes unlabeled realistic AI content",
+     "body": "Meta will start restricting the reach of realistic AI-generated content on Facebook and Instagram when creators do not label it, the company announced on Wednesday, December 2. Creators who fail to select the \"AI label\" option when posting realistic AI-made images, video or audio will see their posts become ineligible for recommendation to people who do not follow them. Accounts that repeatedly skip the label face account-level restrictions. \"A simple way to think about it is if someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label,\" Meta said. Posts flagged as AI will carry an \"AI content\" label, while the existing \"AI info\" tag stays behind a menu. On Facebook, the \"AI creator\" designation for pages posting AI-generated people becomes \"AI-generated Page.\" Instagram will warn creators during posting when it detects signals that content was AI-made, and will add \"captured with a camera\" labels to posts from its in-app camera. Clearly stylized content such as cartoons and animation, and minor AI edits, are exempt. Meta acknowledged its detection is imperfect: \"Our technology also isn't perfect. It can make mistakes, and it can miss content that should be labeled.\" Users can appeal if they believe a post was wrongly tagged.",
+     "sources": [
+      [
+       "Engadget",
+       "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/"
+      ],
+      [
+       "MediaNama",
+       "https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Perplexity fends off autonomous AI hacker",
+     "body": "Perplexity fended off an AI-powered cyberattack in late October and the first week of November, and published a detailed postmortem on Wednesday, December 2, describing how the attacker worked. The attacker spent days quietly gathering credentials, then flooded Perplexity's servers with privilege-escalation attempts, trying to gain enough access to hijack the company's Amazon Bedrock account. Probing peaked on November 2 at roughly 48,000 requests in 13 minutes, using more than 40 disposable accounts and about 290 proxy addresses. Perplexity found one of the command-and-control servers directing the attack left publicly exposed on the internet, giving it a full view of the campaign. The attack used an open-source harness called Cairn, similar to the \"Artex\" harness behind a string of recent attacks. At least two other companies were targeted the same way, referred to only as \"Company A\" and \"Company B\" in the report. In each case, the goal was to compromise accounts that could access frontier AI models. Perplexity stopped every probe and lost no data, but the same agent got further at the other two companies, finding a live customer credential at one and an exposed management API at the other. The episode shows how fast AI-driven hacking is moving \u2014 and how much chaos security teams have faced in recent months.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+      ],
+      [
+       "Perplexity",
+       "https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Character.AI sells brand for $32 million",
+     "body": "Bankrupt chatbot company Character.AI has a buyer for its brand and business, after completing its bankruptcy auction on Tuesday, December 2. Smirks and Pangs Acquisition LLC, a newly formed company backed by venture fund Octave, was selected as the successful bidder for the consumer platform \u2014 the brand, website, apps, AI models and other assets \u2014 at more than $32 million in cash and other consideration, including $24.7 million in cash, according to Reuters. Disney Worldwide Services was selected as the successful bidder for certain assets, including a non-exclusive, perpetual license of some company intellectual property and certain claims, for $20 million. Immersive Holdings is the backup bidder. Both deals need approval from the Delaware bankruptcy court, with a hearing scheduled for December 7\u20138 and closing expected on or about December 31. The company stressed that the sale is not a sale of user data: \"Contrary to some public reports, this transaction is not a sale of user data to a data buyer,\" its blog post said, and no accounts of users under 18, or their data, will transfer to the buyer. \"This thorough and competitive sale process has delivered a successful outcome for all of our stakeholders,\" chief executive Colin Adams said. The outcome replaces the $10 million opening bid reported in Edition 022, and answers the objection of 42 state attorneys general who had sought to block the auction over fears that chats from 21 million accounts, including 2.1 million teens, could be sold.",
+     "sources": [
+      [
+       "Engadget",
+       "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/"
+      ],
+      [
+       "Character.AI blog",
+       "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/"
+      ],
+      [
+       "Reuters",
+       "https://www.reuters.com/legal/litigation/characterai-to-sell-app-ongoing-business-247-million-cash-2026-12-02/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Goldman closes $6.2B growth equity fund",
+     "body": "Goldman Sachs has closed a $6.2 billion growth equity fund that already holds stakes in Anthropic, Revolut and Databricks, the bank announced on Wednesday, December 2. West Street Growth Equity Partners II closed \"substantially oversubscribed,\" above its initial target, which Goldman did not disclose. Fundraising began in the first half of 2025. The new fund is larger than its $5.2 billion predecessor, and the firm's growth equity platform now manages more than $23 billion. The fund plans about 40 deals over the next three to four years, typically investing $50 million to more than $500 million in each, focused on enterprise software, fintech, healthcare and frontier technology including chips. Seventy percent of the capital is earmarked for the Americas, with the rest for Europe, the Middle East and Israel. \"We believe AI is driving a significant new wave of company formation and growth as it transforms industries across the global economy,\" said Hillel Moerman, global co-head of growth equity at Goldman Sachs Alternatives. PitchBook data cited by Bloomberg shows AI companies raised $500 billion in the first nine months of 2026, already more than in all of 2025.",
+     "sources": [
+      [
+       "Bloomberg Law",
+       "https://news.bloomberglaw.com/private-equity/goldman-raises-6-2-billion-for-fund-holding-anthropic-revolut"
+      ],
+      [
+       "MarketsMedia",
+       "https://www.marketsmedia.com/goldman-sachs-alts-closes-6-2bn-growth-equity-fund/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "OpenAI brings Dots agents to $20 Plus tier",
+     "body": "OpenAI has brought its always-on AI agents, called Dots, to the $20-a-month ChatGPT Plus plan, after limiting them to the $100-a-month Pro plan since their launch in late September. OpenAI announced the wider rollout on Wednesday, December 2. Plus subscribers can now create their first Dot at no extra cost, and Dots are available for the first time on eligible plans in the European Economic Area, Switzerland and the UK. Business Standard and Business Premium plans get them too, and Enterprise workspaces can try them free through January 13, 2027, with billing starting January 14. The rollout is gradual. Dots run on their own cloud computers, watch connected apps \u2014 email and calendars from Google, Microsoft and iCloud, plus Google Drive, Slack, Teams and meeting notes \u2014 and act before being asked, checking with the user before important actions. They can also complete purchases through ChatGPT Wallet after user approval, for eligible Plus and Pro users in the US. OpenAI is also rolling out its redesigned mobile app to Plus and Pro users, and is working on giving Dots their own email addresses, with no date given. Dots choose models the same way on both plans, but work done through ChatGPT Work or Codex counts toward existing usage limits, and daily caps differ between Plus and Pro. Free accounts get no access yet, and OpenAI shared no specifics on when that might change.",
+     "sources": [
+      [
+       "Engadget",
+       "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/"
+      ],
+      [
+       "PYMNTS",
+       "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Apple's iPhone Duo faces screen shortage",
+     "body": "Apple's first foldable phone, the iPhone Duo, has run into a new problem: retail stores are short of replacement screens for customers whose displays have cracked. The phone has suffered a run of screen cracks that Apple has downplayed as affecting only a small minority of devices. Apple acknowledged a hinge issue causing cracks in the inner screen, and first offered to replace whole units, then switched to a repair response. A cracked screen needs a whole new inner display assembly \u2014 panel, hinge and both batteries \u2014 and now, according to Bloomberg, stores frequently lack the parts to do those repairs. An internal memo said the shortage will be resolved soon, and listed the options stores can offer: a new device, ordering parts, or having the customer wait. The $1,999-and-up device is still outselling other foldables, including Samsung's, according to recent research. The rocky rollout comes as Apple, now led by new chief executive John Ternus, battles rising memory prices driven by the AI boom.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+      ],
+      [
+       "Reuters",
+       "https://www.reuters.com/business/retail-consumer/apple-retail-stores-face-iphone-duo-parts-shortages-bloomberg-news-reports-2026-12-02/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Flock cuts 28% of staff as cities walk away",
+     "body": "Flock Safety is laying off 28 percent of its workforce \u2014 more than 350 jobs \u2014 after what its cofounders called the most challenging year the company has faced. The company announced the cuts in an internal email on Wednesday, December 2, later published on its website. The layoffs follow a voluntary buyout program in October that shrank the company by about 18 percent, or around 270 people. A Georgia labor notice put the new cuts at 391 of 1,409 employees. Flock's cameras, which read license plates, are in more than 6,000 communities, with more than 120,000 cameras in service scanning plates more than 20 billion times a month. But nearly 300 state and local governments have canceled or declined to renew Flock contracts so far in 2026, according to data from civil rights group Secure Justice, and the company faces litigation including a California class action alleging state privacy law violations. Dozens of officers have been fired or arrested for abusing Flock systems. \"We recognize the importance of managing our costs, and given slower growth in 2026, we unfortunately need to reduce the size of our team,\" cofounders Garrett Langley and Paige Todd wrote in the memo to staff. Flock said it plans stronger guardrails against misuse of its plate readers and will consolidate its drone operations under its Aerodrome brand.",
+     "sources": [
+      [
+       "Engadget",
+       "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/"
+      ],
+      [
+       "Wired",
+       "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers"
       ]
      ]
     }
@@ -8894,11 +9255,171 @@
    "archive_summary": "7 stories and 10 briefs: Amazon's open-weight Ergo model, Motional's driverless robotaxis in Las Vegas, New Mexico's Grok lawsuit, Huang's testimony, Character.AI's data auction, the FAA ground-stop cause, and Neuralink's pivotal trial.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 22
+  },
+  {
+   "id": "2026-12-03",
+   "kind": "edition",
+   "date": "2026-12-03",
+   "url": "/2026/12/03/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 023 \u2014 Thursday, December 3, 2026",
+    "description": "Edition No. 023: Jeff Dean's Discovery Loop raises $1.2B seed \u2014 plus the post-quantum encryption push, Nvidia's lawyer contradicting Huang, Sanders on AI, OpenAI's Cursor reversal, GPT-6.2 Astra's cyber test, and Gemini 4 Live."
+   },
+   "lead_slug": "discovery-loop-1-2b-seed",
+   "article_slugs": [
+    "discovery-loop-1-2b-seed",
+    "post-quantum-encryption-push",
+    "nvidia-lawyer-contradicts-huang",
+    "sanders-ai-national-emergency",
+    "openai-spacex-cursor-reversal",
+    "gpt-62-astra-cyber-test",
+    "gemini-4-live-voice"
+   ],
+   "briefs": "2026-12-03",
+   "briefs_label": "Ten more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Jeff Dean's Discovery Loop raises $1.2B seed",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Tech giants back post-quantum encryption shift",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Nvidia lawyer contradicts Huang, lawmakers say",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Sanders calls AI a national emergency",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI reverses Cursor cutoff in SpaceX deal",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI model cracks UK's hardest cyber test",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google's Gemini 4 Live answers in 0.39 seconds",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Salesforce beats, guides soft, shares sink",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Snowflake revenue jumps 43%, shares surge",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Waymo opens robotaxis to teens in six cities",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Meta penalizes unlabeled realistic AI content",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Perplexity fends off autonomous AI hacker",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Character.AI sells brand for $32 million",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Goldman closes $6.2B growth equity fund",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI brings Dots agents to $20 Plus tier",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Apple's iPhone Duo faces screen shortage",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Flock cuts 28% of staff as cities walk away",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$1.2B",
+     "Seed round raised by Jeff Dean's Discovery Loop"
+    ],
+    [
+     "0.39",
+     "Seconds before Gemini 4 Live starts speaking"
+    ],
+    [
+     "5h 18m",
+     "Fastest time GPT-6.2 Astra took to crack the UK's hardest cyber test"
+    ],
+    [
+     "$6.2B",
+     "Goldman Sachs growth equity fund that closed this week"
+    ]
+   ],
+   "watchbox": [
+    "What Huang's public Senate Banking testimony today, Thursday, December 3, produces \u2014 and whether the closed-door minutes due the same day add to Tuesday's account",
+    "Whether the Delaware bankruptcy court approves Character.AI's $32 million sale at the December 7\u20138 hearing",
+    "Whether OpenAI closes its $20 billion round \u2014 and at what price",
+    "Whether Anthropic hands over the unredacted METR report by Friday, December 4",
+    "Whether the College Board restores the CSS Profile before more financial-aid deadlines pass",
+    "Whether China's robot export licenses are granted or denied \u2014 and to whom",
+    "Whether Samsung's humanoid robot actually appears at CES in January",
+    "Whether the Trump administration moves from floating a Nvidia stake to a formal proposal"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Jeff Dean's Discovery Loop raises $1.2B seed",
+   "archive_summary": "7 stories and 10 briefs: Jeff Dean's $1.2B seed round, the post-quantum encryption push, Nvidia's lawyer contradicting Huang, Sanders on AI, OpenAI's Cursor reversal, GPT-6.2 Astra's cyber test, and Gemini 4 Live.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 23
   }
  ],
  "homepage": {
-  "edition": "2026-12-02",
-  "briefs": "2026-12-02",
+  "edition": "2026-12-03",
+  "briefs": "2026-12-03",
   "briefs_label": "Ten more things",
   "briefs_links": false,
   "head": {
