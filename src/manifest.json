@@ -5821,6 +5821,217 @@
    ],
    "body_file": "content/articles/gemini-4-live-voice.html",
    "head_title": "Google's Gemini 4 Live answers in 0.39 seconds | Wire Willow"
+  },
+  {
+   "id": "cognition-78b",
+   "slug": "cognition-78b-valuation",
+   "edition": "2026-12-04",
+   "url": "/2026/12/04/cognition-78b-valuation/",
+   "title": "Cognition raises over $3B at $78B valuation",
+   "dek": "Cognition said its revenue run rate rose from nearly $900 million in September to over $1.4 billion as Devin demand climbed.",
+   "category": "finance",
+   "date": "2026-12-04",
+   "published": "2026-12-04T06:56:09-08:00",
+   "modified": "2026-12-04T06:56:09-08:00",
+   "read_time": "1 min read",
+   "image": "/images/cognition-78b-valuation.webp",
+   "image_alt": "A bright daytime office with a laptop showing colorful code blocks and a rising bar chart on a wall screen",
+   "og_image": "https://wirewillow.com/images/og-cognition-78b-valuation.jpg",
+   "caption": "Illustration: Wire Willow. Cognition, maker of the Devin coding agent, raised more than $3 billion at a $78 billion valuation, its third raise of 2026.",
+   "sources": [
+    [
+     "Cognition announcement via TechCrunch",
+     "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+    ],
+    [
+     "Reuters via SRN News",
+     "https://srnnews.com/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/"
+    ]
+   ],
+   "body_file": "content/articles/cognition-78b-valuation.html",
+   "head_title": "Cognition raises over $3B at $78B valuation | Wire Willow"
+  },
+  {
+   "id": "baseten-30b",
+   "slug": "baseten-3b-30b-valuation",
+   "edition": "2026-12-04",
+   "url": "/2026/12/04/baseten-3b-30b-valuation/",
+   "title": "Baseten raises $3B at $30B valuation",
+   "dek": "Baseten said its run rate tripled since June, when it raised $1.5 billion at valuations of $11 billion and $13 billion in two tranches.",
+   "category": "finance",
+   "date": "2026-12-04",
+   "published": "2026-12-04T06:56:09-08:00",
+   "modified": "2026-12-04T06:56:09-08:00",
+   "read_time": "1 min read",
+   "image": "/images/baseten-3b-30b-valuation.webp",
+   "image_alt": "Rows of bright server racks in a well-lit data hall with blue and warm light, cables and status lights",
+   "og_image": "https://wirewillow.com/images/og-baseten-3b-30b-valuation.jpg",
+   "caption": "Illustration: Wire Willow. Baseten raised $3 billion at a $30 billion valuation to expand the infrastructure companies use to run AI models in production.",
+   "sources": [
+    [
+     "Baseten press release via GlobeNewswire",
+     "https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+    ]
+   ],
+   "body_file": "content/articles/baseten-3b-30b-valuation.html",
+   "head_title": "Baseten raises $3B at $30B valuation | Wire Willow"
+  },
+  {
+   "id": "huang-board-ask",
+   "slug": "huang-board-did-not-ask",
+   "edition": "2026-12-04",
+   "url": "/2026/12/04/huang-board-did-not-ask/",
+   "title": "Huang says board did not ask him to leave",
+   "dek": "Huang told senators he resigned Nov. 12 over a conduct breach, was reinstated 11 days later, and cut Megaspeed in June 2025.",
+   "category": "industry",
+   "date": "2026-12-04",
+   "published": "2026-12-04T06:56:09-08:00",
+   "modified": "2026-12-04T06:56:09-08:00",
+   "read_time": "2 min read",
+   "image": "/images/huang-board-did-not-ask.webp",
+   "image_alt": "The United States Capitol building in bright daylight with a semiconductor chip on a hearing-room desk in the foreground",
+   "og_image": "https://wirewillow.com/images/og-huang-board-did-not-ask.jpg",
+   "caption": "Illustration: Wire Willow. Jensen Huang told the Senate Banking Committee he resigned on his own in November and that Nvidia's board did not ask him to leave.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+    ],
+    [
+     "WSJ live coverage",
+     "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/jensen-huang-says-he-wasn-t-asked-to-resign-r72Rtlrzji47laliQ99F"
+    ]
+   ],
+   "body_file": "content/articles/huang-board-did-not-ask.html",
+   "head_title": "Huang says board did not ask him to leave | Wire Willow"
+  },
+  {
+   "id": "tesla-spacex-merger",
+   "slug": "tesla-spacex-no-merger-agreement",
+   "edition": "2026-12-04",
+   "url": "/2026/12/04/tesla-spacex-no-merger-agreement/",
+   "title": "Tesla and SpaceX have not agreed merger yet",
+   "dek": "Chair Robyn Denholm told shareholders talks have progressed, no deal is set, and Musk, Denholm and Straubel were reelected.",
+   "category": "industry",
+   "date": "2026-12-04",
+   "published": "2026-12-04T06:56:09-08:00",
+   "modified": "2026-12-04T06:56:09-08:00",
+   "read_time": "1 min read",
+   "image": "/images/tesla-spacex-no-merger-agreement.webp",
+   "image_alt": "A bright assembly hall with an electric car and a white rocket on display side by side in daylight",
+   "og_image": "https://wirewillow.com/images/og-tesla-spacex-no-merger-agreement.jpg",
+   "caption": "Illustration: Wire Willow. Tesla chair Robyn Denholm told shareholders the company and SpaceX have not yet reached agreement on a merger.",
+   "sources": [
+    [
+     "Reuters via 94.7 The Beast",
+     "https://947thebeast.com/2026/12/03/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom/"
+    ],
+    [
+     "The Motley Fool",
+     "https://www.fool.com/investing/breakfast-news/2026/12/04/breakfast-news/"
+    ]
+   ],
+   "body_file": "content/articles/tesla-spacex-no-merger-agreement.html",
+   "head_title": "Tesla and SpaceX have not agreed merger yet | Wire Willow"
+  },
+  {
+   "id": "google-pillowfort",
+   "slug": "google-pillowfort-game-builder",
+   "edition": "2026-12-04",
+   "url": "/2026/12/04/google-pillowfort-game-builder/",
+   "title": "Google Pillowfort builds games with AI help",
+   "dek": "Pillowfort runs on Gemini 4, handles setup and code, and rolled out Dec. 3 to adults in seven countries with a waitlist elsewhere.",
+   "category": "ai",
+   "date": "2026-12-04",
+   "published": "2026-12-04T06:56:09-08:00",
+   "modified": "2026-12-04T06:56:09-08:00",
+   "read_time": "1 min read",
+   "image": "/images/google-pillowfort-game-builder.webp",
+   "image_alt": "A laptop on a bright desk showing a colorful 2D game world with a castle and hills, a sketchbook beside it",
+   "og_image": "https://wirewillow.com/images/og-google-pillowfort-game-builder.jpg",
+   "caption": "Illustration: Wire Willow. Google Labs' Pillowfort lets creators build, change and share playable 2D and 3D games with AI assistance.",
+   "sources": [
+    [
+     "Google blog",
+     "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+    ],
+    [
+     "SiliconANGLE",
+     "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/"
+    ]
+   ],
+   "body_file": "content/articles/google-pillowfort-game-builder.html",
+   "head_title": "Google Pillowfort builds games with AI help | Wire Willow"
+  },
+  {
+   "id": "ford-fathom-handsfree",
+   "slug": "ford-fathom-hands-free-system",
+   "edition": "2026-12-04",
+   "url": "/2026/12/04/ford-fathom-hands-free-system/",
+   "title": "Ford puts new hands-free system in Fathom truck",
+   "dek": "Ford says the new system costs about 30% less to build, will be standard on every Fathom, and supports on-ramp to off-ramp driving.",
+   "category": "industry",
+   "date": "2026-12-04",
+   "published": "2026-12-04T06:56:09-08:00",
+   "modified": "2026-12-04T06:56:09-08:00",
+   "read_time": "1 min read",
+   "image": "/images/ford-fathom-hands-free-system.webp",
+   "image_alt": "A blue electric pickup truck driving on a bright highway at midday with sensor waves around it",
+   "og_image": "https://wirewillow.com/images/og-ford-fathom-hands-free-system.jpg",
+   "caption": "Illustration: Wire Willow. Ford's next hands-free driving system, about 30 percent cheaper to build, will be standard on every Fathom electric truck.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/"
+    ],
+    [
+     "Detroit Free Press",
+     "https://www.freep.com/story/money/cars/ford/2026/12/03/ford-plans-to-use-ai-on-advanced-driving-technology-for-new-fathom/93036849007/"
+    ]
+   ],
+   "body_file": "content/articles/ford-fathom-hands-free-system.html",
+   "head_title": "Ford puts new hands-free system in Fathom truck | Wire Willow"
+  },
+  {
+   "id": "aikido-4b",
+   "slug": "aikido-370m-4b-valuation",
+   "edition": "2026-12-04",
+   "url": "/2026/12/04/aikido-370m-4b-valuation/",
+   "title": "Aikido raises $370M at $4B valuation",
+   "dek": "Aikido quadrupled its $1 billion January valuation, plans to grow from 400 staff to over 700 in 2027, and counts Revolut as a client.",
+   "category": "finance",
+   "date": "2026-12-04",
+   "published": "2026-12-04T06:56:09-08:00",
+   "modified": "2026-12-04T06:56:09-08:00",
+   "read_time": "1 min read",
+   "image": "/images/aikido-370m-4b-valuation.webp",
+   "image_alt": "A glowing shield over a laptop and cloud servers in a bright modern office",
+   "og_image": "https://wirewillow.com/images/og-aikido-370m-4b-valuation.jpg",
+   "caption": "Illustration: Wire Willow. Aikido Security raised $370 million at a $4 billion valuation, quadrupling its January price in under a year.",
+   "sources": [
+    [
+     "Aikido press release via GlobeNewswire",
+     "https://www.globenewswire.com/news-release/2026/12/03/3415108/0/en/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense.html"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/transactional/aikido-security-quadruples-valuation-4-billion-latest-funding-round-2026-12-03/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    ]
+   ],
+   "body_file": "content/articles/aikido-370m-4b-valuation.html",
+   "head_title": "Aikido raises $370M at $4B valuation | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -6907,6 +7118,115 @@
       [
        "Wired",
        "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-04": {
+   "briefs": [
+    {
+     "eyebrow": "Tech Finance",
+     "title": "OpenAI trails its own revenue targets, WSJ says",
+     "body": "The Wall Street Journal reported on December 3, citing people familiar with the matter, that OpenAI ended November at about $50 billion in annualized revenue, roughly flat with two months earlier and nearly 20% below its internal outlook for the quarter. The Journal linked the slowdown in part to a lackluster debut for GPT-6.2. OpenAI said it ended the third quarter with more than $130 billion on its balance sheet. These are reported figures from unnamed sources, not company disclosures.",
+     "sources": [
+      [
+       "WSJ",
+       "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+      ],
+      [
+       "WSJ",
+       "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "YouTube TV base plan rises $7 to $89.99",
+     "body": "YouTube confirmed to TechCrunch on Thursday, December 3, that YouTube TV's base plan rises by $7, from $82.99 to $89.99 a month. New members pay the new price now. Existing members move to it on their first billing date on or after January 6, 2027. The increase adds $84 a year. Genre-based plans, including Sports at $64.99 and Entertainment at $54.99, did not change price in the reports checked.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
+      ],
+      [
+       "TheWrap",
+       "https://www.thewrap.com/industry-news/business/youtube-tv-base-plan-price-increase-december-2026/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Automattic buys AI design tool Miles",
+     "body": "Automattic, the parent of WordPress.com, said on Thursday, December 3, that it has acquired Miles, an AI design agent for WordPress. Miles was built by Andy Peatling, whose earlier startup BuddyPress was acquired by Automattic in 2008; Peatling left Automattic in 2025 to build Miles and will keep building it at Automattic, chief executive Matt Mullenweg said in a blog post. No price was disclosed. The deal lands during a period of executive departures, boardroom disputes and layoffs at Automattic, TechCrunch reported.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+      ],
+      [
+       "Miles",
+       "https://bymiles.ai"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Fintech",
+     "title": "California sues Kalshi over sports contracts",
+     "body": "California Attorney General Rob Bonta filed suit on Wednesday, December 2, in Sacramento County Superior Court, alleging \u2014 as an allegation in a lawsuit, not a finding \u2014 that Kalshi's sports event contracts are illegal sports betting under California law, where sports betting is illegal. \"Rebranding illegal sports gambling as a prediction market does not legitimize Kalshi's operations which have effectively placed a casino inside consumers' pockets,\" Bonta said. The state seeks an injunction, restitution, disgorgement and $2,500 per violation, plus another $2,500 per violation against a senior or a person with a disability. Kalshi's general counsel Yaakov Roth said in a statement reported Dec. 2 that \"Kalshi is a not a sportsbook\" [sic in the reported statement]. California is at least the 14th state to sue Kalshi, according to CoinTelegraph reporting of the filing.",
+     "sources": [
+      [
+       "California complaint (primary, via Attorney General)",
+       "https://oag.ca.gov/system/files/attachments/press-docs/kalshi.pdf"
+      ],
+      [
+       "Engadget",
+       "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Databricks in talks at $232B valuation, reports say",
+     "body": "Databricks is in talks to raise $2 billion to $3 billion at a $232 billion pre-money valuation, Bloomberg reported on December 2, citing people familiar with the matter, with TPG in discussions to lead. This is a reported negotiation, not an announced round, and the terms could change. Databricks last raised $5 billion at $190 billion in August, when it said its revenue run rate had passed $7 billion and was growing more than 80% year over year. Chief executive Ali Ghodsi has said the company will go public eventually but called 2026 a poor year to do it.",
+     "sources": [
+      [
+       "Bloomberg via Seeking Alpha",
+       "https://seekingalpha.com/news/4678925-databricks-in-talks-for-funding-round-at-232b-valuation---bloomberg"
+      ],
+      [
+       "RuntimeWire",
+       "https://runtimewire.com/article/databricks-talks-232-billion-valuation-tpg"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Warren says Huang lied, weighs prosecution referral",
+     "body": "Senator Elizabeth Warren said after Thursday's hearing that Jensen Huang \"demonstrably lied to Congress \u2014 that is a felony,\" and that she would talk with committee colleagues about referring him to the Justice Department for prosecution. That is Warren's allegation; no referral has been made, and TechCrunch noted it is not clear which statements she meant or whether the committee would back a referral. At the hearing Warren said: \"The main questions here are not about who Mr. Huang slept with. The main questions are how Mr. Huang spent years boosting the profits of his company by putting America's national security at risk, and why our government let him do that.\" Nvidia said after the hearing that Huang \"made clear NVIDIA's compliance with export control laws and its new measures to further strengthen our national security safeguards,\" as reported by USA Today. Nvidia shares fell 0.8% on the day, USA Today reported.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+      ],
+      [
+       "USA Today live coverage",
+       "https://www.usatoday.com/story/news/politics/2026/12/03/jensen-huang-nvidia-senate-hearing-appearance-updates--live/93015935007/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Robotics",
+     "title": "Tesla reshapes service centers for Cybercab, WSJ says",
+     "body": "The Wall Street Journal reported on December 3, based on permits it viewed and a person familiar with the matter, that Tesla is remaking service and delivery centers in Austin to repair and charge Cybercab fleets, and converting parking at centers in Austin, Dallas, Orlando and Fort Lauderdale into Superchargers reserved for Cybercab and self-driving Model Y robotaxis, not for existing owners. Tesla has said it would offer Cybercabs to handpicked customers by the end of this year for $29,990, with a $299 monthly subscription and limited operating areas. This is a reported plan, not a Tesla announcement.",
+     "sources": [
+      [
+       "WSJ via TechCrunch",
+       "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/"
+      ],
+      [
+       "WSJ",
+       "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5"
       ]
      ]
     }
@@ -9415,12 +9735,154 @@
    "archive_summary": "7 stories and 10 briefs: Jeff Dean's $1.2B seed round, the post-quantum encryption push, Nvidia's lawyer contradicting Huang, Sanders on AI, OpenAI's Cursor reversal, GPT-6.2 Astra's cyber test, and Gemini 4 Live.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 23
+  },
+  {
+   "id": "2026-12-04",
+   "kind": "edition",
+   "date": "2026-12-04",
+   "url": "/2026/12/04/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 024 \u2014 Friday, December 4, 2026",
+    "description": "Edition No. 024: Cognition raises over $3B at $78B valuation \u2014 plus Baseten's $30B round, Huang's Senate testimony, Tesla and SpaceX merger talks, Google's Pillowfort, Ford's Fathom hands-free system, and Aikido's $4B valuation."
+   },
+   "lead_slug": "cognition-78b-valuation",
+   "article_slugs": [
+    "cognition-78b-valuation",
+    "baseten-3b-30b-valuation",
+    "huang-board-did-not-ask",
+    "tesla-spacex-no-merger-agreement",
+    "google-pillowfort-game-builder",
+    "ford-fathom-hands-free-system",
+    "aikido-370m-4b-valuation"
+   ],
+   "briefs": "2026-12-04",
+   "briefs_label": "Seven more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "TECH FINANCE",
+     "Cognition raises over $3B at $78B valuation",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Baseten raises $3B at $30B valuation",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Huang says board did not ask him to leave",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Tesla and SpaceX have not agreed merger yet",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google Pillowfort builds games with AI help",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Ford puts new hands-free system in Fathom truck",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Aikido raises $370M at $4B valuation",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "OpenAI trails its own revenue targets, WSJ says",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "YouTube TV base plan rises $7 to $89.99",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Automattic buys AI design tool Miles",
+     "",
+     ""
+    ],
+    [
+     "FINTECH",
+     "California sues Kalshi over sports contracts",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Databricks in talks at $232B valuation, reports say",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Warren says Huang lied, weighs prosecution referral",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Tesla reshapes service centers for Cybercab, WSJ says",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$78B",
+     "Cognition's valuation after its third raise of 2026"
+    ],
+    [
+     "$30B",
+     "Baseten's valuation in its $3 billion Series G"
+    ],
+    [
+     "$232B",
+     "Valuation Databricks is discussing, reports say"
+    ],
+    [
+     "30%",
+     "Cheaper Ford's new hands-free system is to build"
+    ]
+   ],
+   "watchbox": [
+    "Whether Databricks confirms the reported $232 billion round \u2014 or the terms move again",
+    "Whether the Senate Banking Committee backs Warren's call for a prosecution referral of Huang",
+    "Whether Tesla and SpaceX settle merger terms before Christmas, as reported",
+    "What Ford charges for the new hands-free system \u2014 its pricing strategy is due in 2027",
+    "Whether California's Kalshi suit produces a settlement, an injunction, or a court fight",
+    "Whether OpenAI's revenue growth resumes after two flat months",
+    "Whether Huang's promised answer on the Commerce Department notification reaches the committee",
+    "Whether Google expands Pillowfort beyond its first seven countries"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Cognition raises over $3B at $78B valuation",
+   "archive_summary": "7 stories and 7 briefs: Cognition's $78B valuation, Baseten's $30B round, Huang's Senate testimony, the Tesla-SpaceX merger talks, Google's Pillowfort, Ford's Fathom hands-free system, and Aikido's $4B round.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 24
   }
  ],
  "homepage": {
-  "edition": "2026-12-03",
-  "briefs": "2026-12-03",
-  "briefs_label": "Ten more things",
+  "edition": "2026-12-04",
+  "briefs": "2026-12-04",
+  "briefs_label": "Seven more things",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
