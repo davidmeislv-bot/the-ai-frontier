@@ -6032,6 +6032,221 @@
    ],
    "body_file": "content/articles/aikido-370m-4b-valuation.html",
    "head_title": "Aikido raises $370M at $4B valuation | Wire Willow"
+  },
+  {
+   "id": "nvidia-10q-delay",
+   "slug": "nvidia-delays-10q-faults-management",
+   "edition": "2026-12-05",
+   "url": "/2026/12/05/nvidia-delays-10q-faults-management/",
+   "title": "Nvidia delays 10-Q, faults senior management",
+   "dek": "Nvidia missed its Dec. 4 filing deadline, disclosed control weaknesses tied to senior leaders, and expects to file by Dec. 9.",
+   "category": "finance",
+   "date": "2026-12-05",
+   "published": "2026-12-05T09:22:47-08:00",
+   "modified": "2026-12-05T09:22:47-08:00",
+   "read_time": "1 min read",
+   "image": "/images/nvidia-delays-10q-faults-management.webp",
+   "image_alt": "A bright office desk with a thick quarterly report folder, a wall calendar and a semiconductor chip in daylight",
+   "og_image": "https://wirewillow.com/images/og-nvidia-delays-10q-faults-management.jpg",
+   "caption": "Illustration: Wire Willow. Nvidia missed its Dec. 4 deadline to file its quarterly 10-Q and disclosed control weaknesses tied to senior management.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    ],
+    [
+     "WSJ",
+     "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+    ]
+   ],
+   "body_file": "content/articles/nvidia-delays-10q-faults-management.html",
+   "head_title": "Nvidia delays 10-Q, faults senior management | Wire Willow"
+  },
+  {
+   "id": "tsmc-arizona-265b",
+   "slug": "tsmc-arizona-total-265b",
+   "edition": "2026-12-05",
+   "url": "/2026/12/05/tsmc-arizona-total-265b/",
+   "title": "TSMC says Arizona total stays at $265B",
+   "dek": "TSMC told Reuters the $100B figure was already in its $265B Arizona total, after Trump put the total at $365B on Dec. 4.",
+   "category": "industry",
+   "date": "2026-12-05",
+   "published": "2026-12-05T09:22:47-08:00",
+   "modified": "2026-12-05T09:22:47-08:00",
+   "read_time": "1 min read",
+   "image": "/images/tsmc-arizona-total-265b.webp",
+   "image_alt": "A bright desert construction site with cranes building a large semiconductor factory under a blue sky",
+   "og_image": "https://wirewillow.com/images/og-tsmc-arizona-total-265b.jpg",
+   "caption": "Illustration: Wire Willow. TSMC said its Arizona investment total remains $265 billion, after President Trump put the total at $365 billion.",
+   "sources": [
+    [
+     "Reuters clarification",
+     "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    ],
+    [
+     "Reuters first report",
+     "https://www.reuters.com/world/asia-pacific/tsmc-invest-additional-100-billion-us-2026-12-04/"
+    ]
+   ],
+   "body_file": "content/articles/tsmc-arizona-total-265b.html",
+   "head_title": "TSMC says Arizona total stays at $265B | Wire Willow"
+  },
+  {
+   "id": "apollo-openai-access",
+   "slug": "openai-apollo-evaluator-access-dispute",
+   "edition": "2026-12-05",
+   "url": "/2026/12/05/openai-apollo-evaluator-access-dispute/",
+   "title": "OpenAI evaluator Apollo disputes access limits",
+   "dek": "Apollo's research head said OpenAI narrowed its check to one part of one model's training; OpenAI called that a mischaracterization.",
+   "category": "ai",
+   "date": "2026-12-05",
+   "published": "2026-12-05T09:22:47-08:00",
+   "modified": "2026-12-05T09:22:47-08:00",
+   "read_time": "1 min read",
+   "image": "/images/openai-apollo-evaluator-access-dispute.webp",
+   "image_alt": "A bright evaluation room with a large screen showing abstract charts and a laptop on a desk in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-apollo-evaluator-access-dispute.jpg",
+   "caption": "Illustration: Wire Willow. Apollo Research, an independent evaluator chosen by OpenAI, says the lab narrowed the access it was promised.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    ],
+    [
+     "Apollo announcement via TechCrunch link",
+     "https://www.apolloresearch.ai"
+    ]
+   ],
+   "body_file": "content/articles/openai-apollo-evaluator-access-dispute.html",
+   "head_title": "OpenAI evaluator Apollo disputes access limits | Wire Willow"
+  },
+  {
+   "id": "doordash-breach",
+   "slug": "doordash-ai-tools-november-breach",
+   "edition": "2026-12-05",
+   "url": "/2026/12/05/doordash-ai-tools-november-breach/",
+   "title": "DoorDash says AI tools aided November breach",
+   "dek": "DoorDash said most data taken was names, emails, phone numbers and delivery addresses; no passwords or full payment data were accessed.",
+   "category": "industry",
+   "date": "2026-12-05",
+   "published": "2026-12-05T09:22:47-08:00",
+   "modified": "2026-12-05T09:22:47-08:00",
+   "read_time": "1 min read",
+   "image": "/images/doordash-ai-tools-november-breach.webp",
+   "image_alt": "A bright tabletop with a red delivery bag, a smartphone and a laptop showing a shield symbol in daylight",
+   "og_image": "https://wirewillow.com/images/og-doordash-ai-tools-november-breach.jpg",
+   "caption": "Illustration: Wire Willow. DoorDash said automated AI tools aided a breach it discovered in November that exposed user contact information.",
+   "sources": [
+    [
+     "DoorDash help center (primary)",
+     "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+    ],
+    [
+     "BleepingComputer",
+     "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    ],
+    [
+     "Engadget",
+     "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"
+    ]
+   ],
+   "body_file": "content/articles/doordash-ai-tools-november-breach.html",
+   "head_title": "DoorDash says AI tools aided November breach | Wire Willow"
+  },
+  {
+   "id": "baaja-permitting",
+   "slug": "permitting-law-reshapes-data-centers",
+   "edition": "2026-12-05",
+   "url": "/2026/12/05/permitting-law-reshapes-data-centers/",
+   "title": "Trump signs permitting law reshaping data centers",
+   "dek": "The new law bars data centers from shifting grid connection costs to other ratepayers and shortens federal reviews for projects.",
+   "category": "industry",
+   "date": "2026-12-05",
+   "published": "2026-12-05T09:22:47-08:00",
+   "modified": "2026-12-05T09:22:47-08:00",
+   "read_time": "1 min read",
+   "image": "/images/permitting-law-reshapes-data-centers.webp",
+   "image_alt": "A bright landscape with a large data center building, transmission towers and solar panels under a blue sky",
+   "og_image": "https://wirewillow.com/images/og-permitting-law-reshapes-data-centers.jpg",
+   "caption": "Illustration: Wire Willow. A new federal permitting law bars data centers from shifting grid connection costs onto other ratepayers.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+    ],
+    [
+     "USA Today",
+     "https://www.usatoday.com/story/news/politics/2026/12/03/trump-permitting-bill-data-centers-electricity-costs/93071098007/"
+    ]
+   ],
+   "body_file": "content/articles/permitting-law-reshapes-data-centers.html",
+   "head_title": "Trump signs permitting law reshaping data centers | Wire Willow"
+  },
+  {
+   "id": "ai-stocks-fall",
+   "slug": "ai-stocks-fall-openai-nvidia",
+   "edition": "2026-12-05",
+   "url": "/2026/12/05/ai-stocks-fall-openai-nvidia/",
+   "title": "AI stocks fall as OpenAI and Nvidia weigh",
+   "dek": "Nasdaq fell 2.37% on Dec. 4 as Nvidia dropped 7.8% to $138.81 and Oracle fell 9.4%, after reports on OpenAI revenue and Nvidia's filing.",
+   "category": "finance",
+   "date": "2026-12-05",
+   "published": "2026-12-05T09:22:47-08:00",
+   "modified": "2026-12-05T09:22:47-08:00",
+   "read_time": "1 min read",
+   "image": "/images/ai-stocks-fall-openai-nvidia.webp",
+   "image_alt": "A bright stock trading floor with large screens showing falling red and green market charts",
+   "og_image": "https://wirewillow.com/images/og-ai-stocks-fall-openai-nvidia.jpg",
+   "caption": "Illustration: Wire Willow. AI stocks fell sharply on Dec. 4, with the Nasdaq down 2.37% and Nvidia down 7.8% to $138.81.",
+   "sources": [
+    [
+     "WSJ",
+     "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6"
+    ],
+    [
+     "Xinhua",
+     "http://chinaview.cn/20261205/7738c73261a34040a4df6ad31e876692/c.html"
+    ],
+    [
+     "AP via Europe Says",
+     "https://www.europesays.com/3422369/"
+    ]
+   ],
+   "body_file": "content/articles/ai-stocks-fall-openai-nvidia.html",
+   "head_title": "AI stocks fall as OpenAI and Nvidia weigh | Wire Willow"
+  },
+  {
+   "id": "trowe-880m-fund",
+   "slug": "t-rowe-price-880m-fund",
+   "edition": "2026-12-05",
+   "url": "/2026/12/05/t-rowe-price-880m-fund/",
+   "title": "T. Rowe Price closes $880M late-stage fund",
+   "dek": "The fund is T. Rowe Price's first dedicated late-stage vehicle; its biggest holdings include Anthropic, Databricks, Revolut and K2 Space.",
+   "category": "finance",
+   "date": "2026-12-05",
+   "published": "2026-12-05T09:22:47-08:00",
+   "modified": "2026-12-05T09:22:47-08:00",
+   "read_time": "1 min read",
+   "image": "/images/t-rowe-price-880m-fund.webp",
+   "image_alt": "A bright modern investment office with a glass wall, a rising growth chart display and a city skyline",
+   "og_image": "https://wirewillow.com/images/og-t-rowe-price-880m-fund.jpg",
+   "caption": "Illustration: Wire Willow. T. Rowe Price closed its first dedicated late-stage fund at about $880 million, with Anthropic and Databricks among its largest holdings.",
+   "sources": [
+    [
+     "T. Rowe Price release via PR Newswire",
+     "https://www.prnewswire.com/news-releases/t-rowe-price-closes-late-stage-venture-and-growth-fund-at-approximately-880-million-302957055.html"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+    ]
+   ],
+   "body_file": "content/articles/t-rowe-price-880m-fund.html",
+   "head_title": "T. Rowe Price closes $880M late-stage fund | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -7227,6 +7442,85 @@
       [
        "WSJ",
        "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-05": {
+   "briefs": [
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Flock Safety cuts 28% of its workforce",
+     "body": "Flock Safety, the Atlanta company behind a large network of automated license plate readers, said on Wednesday, December 2, that it is cutting 28% of its workforce. A notice filed with Georgia labor officials listed 391 of 1,409 employees, effective December 2. Co-founders Garrett Langley and Paige Todd told staff the company needed to cut costs amid slower growth this year. The cuts follow a September voluntary separation program that reduced staff by about 18%. According to data from the civil rights organization Secure Justice cited by Wired and Engadget, around 300 state and local governments have canceled or declined to renew Flock contracts in 2026, amid privacy and misuse concerns raised by groups including the ACLU and the Electronic Frontier Foundation. Flock said in August it had more than 120,000 cameras in more than 6,000 communities, scanning plates more than 20 billion times a month.",
+     "sources": [
+      [
+       "Engadget",
+       "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/"
+      ],
+      [
+       "NY Post",
+       "https://nypost.com/2026/12/03/us-news/flock-safety-cuts-28-of-workforce-amid-california-backlash/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Waymo in talks on $140B share sale, reports say",
+     "body": "Waymo is in early talks about an employee share sale that would value Alphabet's self-driving unit at about $140 billion, Bloomberg reported on Thursday, December 3, citing people familiar with the matter. The company is considering raising about $500 million for the offer, with Blackstone and Sequoia Capital in talks to co-lead. This is a report of early talks, not a launched tender or an agreed deal, and the size and valuation could change. Waymo, Blackstone and Sequoia declined to comment to Bloomberg. A $140 billion value would be about 11% above the $126 billion post-money value set in February, when Waymo raised $16 billion.",
+     "sources": [
+      [
+       "Bloomberg via TechOrCoffee summary",
+       "https://techorcoffee.com/blog/waymo-eyes-140b-value-in-employee-share-sale-talks"
+      ],
+      [
+       "Bloomberg via TradingView",
+       "https://www.tradingview.com/news/seekingalpha:ef4046b91094b:0-waymo-in-talks-for-140b-valuation-in-tender-offer-bloomberg/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "OpenAI offers California agencies half-price use",
+     "body": "OpenAI announced on Friday, December 4, a statewide agreement under which eligible California state and local agencies can use ChatGPT Enterprise with no monthly per-user platform fee and a 50% discount on usage, with no minimum seat count or spending commitment. The agreement, which sits in California's Statewide Information Technology Shared Services framework, also gives agencies access to OpenAI's API platform for building AI into their own services, the California Department of Technology said. The state's department said it finalized the underlying contract on December 1. OpenAI scheduled an informational webinar for agencies on December 10.",
+     "sources": [
+      [
+       "OpenAI announcement via StateScoop",
+       "https://statescoop.com/california-expands-ai-access-statewide-through-new-agreement-with-openai/"
+      ],
+      [
+       "Unite.AI",
+       "https://www.unite.ai/openai-announces-chatgpt-enterprise-discounts-for-california-agencies/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Chamberlain myQ terms claim data for AI training",
+     "body": "Chamberlain Group, maker of LiftMaster, myQ and Chamberlain garage door openers, has posted revised myQ terms of service taking effect Wednesday, January 6, 2027. As written, the terms grant Chamberlain a worldwide, perpetual, irrevocable and freely sublicensable license to content captured by or through a myQ product, video and audio included, for any purpose, plus a separate license to use content for training AI features and models. The terms say turning AI features off does not revoke the licenses already granted. Chamberlain told The Verge, which first reported the change on December 4, that customers who want to help improve its AI features can opt in and can opt out at any time; the written terms say only that the company may offer a choice, from time to time. That gap between the statement and the text is the story, and it is unresolved.",
+     "sources": [
+      [
+       "The Verge via Martin Cid Magazine",
+       "https://www.martincid.com/technology-sv/chamberlain-myq-terms-perpetual-license-video-ai-training/"
+      ],
+      [
+       "SkimWire reading of the myQ terms",
+       "https://www.skimwire.com/myq-terms-of-service-change-january-2027-ai-video-license/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Eight firms back faster post-quantum switch",
+     "body": "Eight companies \u2014 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle \u2014 issued a joint statement on Wednesday, December 3, backing U.S. government guidance on post-quantum cryptography. \"We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible,\" the companies said. U.S. agencies said their current assessment is that recent AI advances do not present an immediate and widespread threat to that cryptography. Cloudflare chief executive Matthew Prince wrote on X on December 3: \"Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal.\" What the companies were briefed on has not been disclosed.",
+     "sources": [
+      [
+       "Reuters",
+       "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/"
+      ],
+      [
+       "Joint statement via Anthropic, as quoted by Reuters and MacObserver",
+       "https://www.macobserver.com/news/apple-openai-google-and-other-tech-giants-urge-faster-shift-to-post-quantum-cryptography/"
       ]
      ]
     }
@@ -9877,12 +10171,142 @@
    "archive_summary": "7 stories and 7 briefs: Cognition's $78B valuation, Baseten's $30B round, Huang's Senate testimony, the Tesla-SpaceX merger talks, Google's Pillowfort, Ford's Fathom hands-free system, and Aikido's $4B round.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 24
+  },
+  {
+   "id": "2026-12-05",
+   "kind": "edition",
+   "date": "2026-12-05",
+   "url": "/2026/12/05/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 025 \u2014 Saturday, December 5, 2026",
+    "description": "Edition No. 025: Nvidia delays its 10-Q and faults senior management \u2014 plus TSMC's $265B Arizona clarification, the Apollo-OpenAI evaluator dispute, DoorDash's AI-aided breach, the new permitting law, the Dec. 4 AI stock selloff, and T. Rowe Price's $880M fund."
+   },
+   "lead_slug": "nvidia-delays-10q-faults-management",
+   "article_slugs": [
+    "nvidia-delays-10q-faults-management",
+    "tsmc-arizona-total-265b",
+    "openai-apollo-evaluator-access-dispute",
+    "doordash-ai-tools-november-breach",
+    "permitting-law-reshapes-data-centers",
+    "ai-stocks-fall-openai-nvidia",
+    "t-rowe-price-880m-fund"
+   ],
+   "briefs": "2026-12-05",
+   "briefs_label": "Five more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "TECH FINANCE",
+     "Nvidia delays 10-Q, faults senior management",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "TSMC says Arizona total stays at $265B",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI evaluator Apollo disputes access limits",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "DoorDash says AI tools aided November breach",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Trump signs permitting law reshaping data centers",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "AI stocks fall as OpenAI and Nvidia weigh",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "T. Rowe Price closes $880M late-stage fund",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Flock Safety cuts 28% of its workforce",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Waymo in talks on $140B share sale, reports say",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI offers California agencies half-price use",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Chamberlain myQ terms claim data for AI training",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Eight firms back faster post-quantum switch",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$265B",
+     "TSMC's Arizona investment total, unchanged per the company"
+    ],
+    [
+     "$880M",
+     "T. Rowe Price's first dedicated late-stage fund"
+    ],
+    [
+     "-2.37%",
+     "Nasdaq's fall on Dec. 4 as AI stocks sold off"
+    ],
+    [
+     "Dec. 9",
+     "Nvidia's new deadline to file its delayed 10-Q"
+    ]
+   ],
+   "watchbox": [
+    "Whether Nvidia files its 10-Q by Wednesday, December 9, and what its revised risk factors say",
+    "Whether TSMC or the White House moves off the conflicting $265B and $365B Arizona totals",
+    "Whether OpenAI widens Apollo's access, or the evaluator dispute resurfaces",
+    "Whether DoorDash discloses how many people the November breach affected",
+    "How data center operators respond to the new bar on shifting grid costs to ratepayers",
+    "Whether Waymo's reported $140B employee share sale launches, and at what terms",
+    "Whether Chamberlain softens the myQ terms before they take effect January 6, 2027",
+    "Whether AI stocks stabilize after the Dec. 4 selloff or fall further on Monday"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Nvidia delays 10-Q, faults senior management",
+   "archive_summary": "7 stories and 5 briefs: Nvidia's delayed 10-Q, TSMC's $265B Arizona total, the Apollo-OpenAI dispute, DoorDash's breach, the permitting law, the AI stock selloff, and T. Rowe Price's $880M fund.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 25
   }
  ],
  "homepage": {
-  "edition": "2026-12-04",
-  "briefs": "2026-12-04",
-  "briefs_label": "Seven more things",
+  "edition": "2026-12-05",
+  "briefs": "2026-12-05",
+  "briefs_label": "Five more things",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
