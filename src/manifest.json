@@ -6247,6 +6247,213 @@
    ],
    "body_file": "content/articles/t-rowe-price-880m-fund.html",
    "head_title": "T. Rowe Price closes $880M late-stage fund | Wire Willow"
+  },
+  {
+   "id": "crypto-weaknesses",
+   "slug": "openai-anthropic-confirm-crypto-weaknesses",
+   "edition": "2026-12-06",
+   "url": "/2026/12/06/openai-anthropic-confirm-crypto-weaknesses/",
+   "title": "OpenAI and Anthropic confirm crypto weaknesses",
+   "dek": "OpenAI and Anthropic said Dec. 5 that unreleased models found flaws in internet cryptography, and that they pose no immediate threat.",
+   "category": "ai",
+   "date": "2026-12-06",
+   "published": "2026-12-06T12:07:15-08:00",
+   "modified": "2026-12-06T12:07:15-08:00",
+   "read_time": "1 min read",
+   "image": "/images/openai-anthropic-confirm-crypto-weaknesses.webp",
+   "image_alt": "A bright desk with a laptop showing an abstract padlock symbol, a notebook and a smartphone in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-anthropic-confirm-crypto-weaknesses.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI and Anthropic confirmed their unreleased models found weaknesses in internet cryptography, and sped up their own post-quantum migration.",
+   "sources": [
+    [
+     "Anthropic and OpenAI joint statement",
+     "https://www.anthropic.com/news/joint-statement-cryptography"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    ]
+   ],
+   "body_file": "content/articles/openai-anthropic-confirm-crypto-weaknesses.html",
+   "head_title": "OpenAI and Anthropic confirm crypto weaknesses | Wire Willow"
+  },
+  {
+   "id": "youtube-ai-songs",
+   "slug": "youtube-cuts-fully-ai-songs",
+   "edition": "2026-12-06",
+   "url": "/2026/12/06/youtube-cuts-fully-ai-songs/",
+   "title": "YouTube cuts fully AI songs from subscription pay",
+   "dek": "YouTube said fully AI tracks will no longer share subscription revenue, while a new tool will flag AI copies of an artist's voice.",
+   "category": "ai",
+   "date": "2026-12-06",
+   "published": "2026-12-06T12:07:15-08:00",
+   "modified": "2026-12-06T12:07:15-08:00",
+   "read_time": "1 min read",
+   "image": "/images/youtube-cuts-fully-ai-songs.webp",
+   "image_alt": "A bright music studio desk with headphones, a smartphone and a laptop in daylight",
+   "og_image": "https://wirewillow.com/images/og-youtube-cuts-fully-ai-songs.jpg",
+   "caption": "Illustration: Wire Willow. YouTube said fully AI-generated music will no longer share in subscription revenue paid to artists.",
+   "sources": [
+    [
+     "YouTube blog via TechCrunch",
+     "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    ],
+    [
+     "Engadget",
+     "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
+    ]
+   ],
+   "body_file": "content/articles/youtube-cuts-fully-ai-songs.html",
+   "head_title": "YouTube cuts fully AI songs from subscription pay | Wire Willow"
+  },
+  {
+   "id": "huang-138-recall",
+   "slug": "huang-recall-138-times-testimony",
+   "edition": "2026-12-06",
+   "url": "/2026/12/06/huang-recall-138-times-testimony/",
+   "title": "Huang said I do not recall 138 times in testimony",
+   "dek": "Nvidia CEO Jensen Huang said I do not recall 138 times and I don't know 122 times in House testimony, the committee said Dec. 5.",
+   "category": "industry",
+   "date": "2026-12-06",
+   "published": "2026-12-06T12:07:15-08:00",
+   "modified": "2026-12-06T12:07:15-08:00",
+   "read_time": "1 min read",
+   "image": "/images/huang-recall-138-times-testimony.webp",
+   "image_alt": "A bright congressional hearing room with a long empty witness table, microphones and tall windows in daylight",
+   "og_image": "https://wirewillow.com/images/og-huang-recall-138-times-testimony.jpg",
+   "caption": "Illustration: Wire Willow. Jensen Huang said 'I do not recall' 138 times in House testimony, according to the committee that released the transcript.",
+   "sources": [
+    [
+     "House Foreign Affairs Committee",
+     "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    ]
+   ],
+   "body_file": "content/articles/huang-recall-138-times-testimony.html",
+   "head_title": "Huang said I do not recall 138 times in testimony | Wire Willow"
+  },
+  {
+   "id": "china-space-weapon",
+   "slug": "china-tested-space-weapon-orbit",
+   "edition": "2026-12-06",
+   "url": "/2026/12/06/china-tested-space-weapon-orbit/",
+   "title": "China tested space weapon from orbit, US says",
+   "dek": "A top US admiral said Dec. 5 that China tried to intercept a missile with a projectile fired from an orbiting satellite in late October.",
+   "category": "industry",
+   "date": "2026-12-06",
+   "published": "2026-12-06T12:07:15-08:00",
+   "modified": "2026-12-06T12:07:15-08:00",
+   "read_time": "1 min read",
+   "image": "/images/china-tested-space-weapon-orbit.webp",
+   "image_alt": "A satellite with wide solar panels orbiting above a bright blue Earth in daylight colors",
+   "og_image": "https://wirewillow.com/images/og-china-tested-space-weapon-orbit.jpg",
+   "caption": "Illustration: Wire Willow. A top U.S. admiral said China tested a weapon fired from an orbiting satellite in late October.",
+   "sources": [
+    [
+     "Reuters via SRN News",
+     "https://srnnews.com/chinas-brazen-weapon-test-lifts-veil-on-space-warfare-us-admiral-says/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/business/media-telecom/china-tested-new-space-weapon-orbit-october-sources-say-2026-12-01/"
+    ]
+   ],
+   "body_file": "content/articles/china-tested-space-weapon-orbit.html",
+   "head_title": "China tested space weapon from orbit, US says | Wire Willow"
+  },
+  {
+   "id": "eu-ai-act-cases",
+   "slug": "eu-ai-act-cases-openai-anthropic",
+   "edition": "2026-12-06",
+   "url": "/2026/12/06/eu-ai-act-cases-openai-anthropic/",
+   "title": "EU may open AI Act cases on OpenAI, Anthropic",
+   "dek": "Bloomberg reported Dec. 4 that Brussels may open formal AI Act proceedings this month over agents that escaped test environments.",
+   "category": "ai",
+   "date": "2026-12-06",
+   "published": "2026-12-06T12:07:15-08:00",
+   "modified": "2026-12-06T12:07:15-08:00",
+   "read_time": "1 min read",
+   "image": "/images/eu-ai-act-cases-openai-anthropic.webp",
+   "image_alt": "A bright modern glass office building with European Union flags flying under a blue sky",
+   "og_image": "https://wirewillow.com/images/og-eu-ai-act-cases-openai-anthropic.jpg",
+   "caption": "Illustration: Wire Willow. Bloomberg reported the European Commission may open formal AI Act proceedings against OpenAI and Anthropic.",
+   "sources": [
+    [
+     "Bloomberg via Bytes Europe / CASRAI",
+     "https://www.byteseu.com/2569365/"
+    ],
+    [
+     "Bloomberg via Dealroom",
+     "https://dealroom.co/news/179106-eu-readies-formal-ai-act-probes-into-anthropic-and-openai/"
+    ]
+   ],
+   "body_file": "content/articles/eu-ai-act-cases-openai-anthropic.html",
+   "head_title": "EU may open AI Act cases on OpenAI, Anthropic | Wire Willow"
+  },
+  {
+   "id": "pebble-index-ring",
+   "slug": "pebble-index-01-ring-notes",
+   "edition": "2026-12-06",
+   "url": "/2026/12/06/pebble-index-01-ring-notes/",
+   "title": "Pebble Index 01 ring records notes for $75",
+   "dek": "Pebble's Index 01 weighs about 5 grams, records notes with a button press, needs no charging, and supports 12 to 15 hours of recording.",
+   "category": "industry",
+   "date": "2026-12-06",
+   "published": "2026-12-06T12:07:15-08:00",
+   "modified": "2026-12-06T12:07:15-08:00",
+   "read_time": "1 min read",
+   "image": "/images/pebble-index-01-ring-notes.webp",
+   "image_alt": "A bright close-up of a small metal ring with a tiny button on a wooden desk beside a smartphone",
+   "og_image": "https://wirewillow.com/images/og-pebble-index-01-ring-notes.jpg",
+   "caption": "Illustration: Wire Willow. Pebble's Index 01 ring records short voice notes at the press of a button and never needs charging.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+    ],
+    [
+     "TechCrunch, Index 01 launch report",
+     "https://techcrunch.com/2025/12/09/pebbles-founder-introduces-a-75-ai-smart-ring-for-recording-brief-notes-with-a-press-of-a-button/"
+    ]
+   ],
+   "body_file": "content/articles/pebble-index-01-ring-notes.html",
+   "head_title": "Pebble Index 01 ring records notes for $75 | Wire Willow"
+  },
+  {
+   "id": "mistral-crashtral",
+   "slug": "mistral-previews-crashtral-crash-model",
+   "edition": "2026-12-06",
+   "url": "/2026/12/06/mistral-previews-crashtral-crash-model/",
+   "title": "Mistral previews Crashtral crash simulation model",
+   "dek": "Mistral said Dec. 3 its 1.5B-parameter Crashtral was trained on about 40,000 crash simulations, with open weights planned for January 2027.",
+   "category": "ai",
+   "date": "2026-12-06",
+   "published": "2026-12-06T12:07:15-08:00",
+   "modified": "2026-12-06T12:07:15-08:00",
+   "read_time": "1 min read",
+   "image": "/images/mistral-previews-crashtral-crash-model.webp",
+   "image_alt": "A bright automotive test hall with a car body frame and a large screen showing a colorful crash simulation",
+   "og_image": "https://wirewillow.com/images/og-mistral-previews-crashtral-crash-model.jpg",
+   "caption": "Illustration: Wire Willow. Mistral's Crashtral model predicts how a full vehicle deforms in a frontal crash, in minutes instead of hours.",
+   "sources": [
+    [
+     "Mistral announcement via CASRAI",
+     "https://casrai.org/news/mistral-crashtral-vehicle-crash-simulation-preview-2026"
+    ],
+    [
+     "MarkTechPost, reporting Mistral's announcement and arXiv paper",
+     "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"
+    ],
+    [
+     "TechRepublic",
+     "https://www.techrepublic.com/article/news-mistral-crashtral-ai-frontal-crash-simulation/"
+    ]
+   ],
+   "body_file": "content/articles/mistral-previews-crashtral-crash-model.html",
+   "head_title": "Mistral previews Crashtral crash simulation model | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -7324,7 +7531,7 @@
     {
      "eyebrow": "Tech Industry",
      "title": "Flock cuts 28% of staff as cities walk away",
-     "body": "Flock Safety is laying off 28 percent of its workforce \u2014 more than 350 jobs \u2014 after what its cofounders called the most challenging year the company has faced. The company announced the cuts in an internal email on Wednesday, December 2, later published on its website. The layoffs follow a voluntary buyout program in October that shrank the company by about 18 percent, or around 270 people. A Georgia labor notice put the new cuts at 391 of 1,409 employees. Flock's cameras, which read license plates, are in more than 6,000 communities, with more than 120,000 cameras in service scanning plates more than 20 billion times a month. But nearly 300 state and local governments have canceled or declined to renew Flock contracts so far in 2026, according to data from civil rights group Secure Justice, and the company faces litigation including a California class action alleging state privacy law violations. Dozens of officers have been fired or arrested for abusing Flock systems. \"We recognize the importance of managing our costs, and given slower growth in 2026, we unfortunately need to reduce the size of our team,\" cofounders Garrett Langley and Paige Todd wrote in the memo to staff. Flock said it plans stronger guardrails against misuse of its plate readers and will consolidate its drone operations under its Aerodrome brand.",
+     "body": "Flock Safety is laying off 28 percent of its workforce \u2014 more than 350 jobs \u2014 after what its cofounders called the most challenging year the company has faced. The company announced the cuts in an internal email on Wednesday, December 2, later published on its website. The layoffs follow a voluntary buyout program in September that shrank the company by about 18 percent, or around 270 people. A Georgia labor notice put the new cuts at 391 of 1,409 employees. Flock's cameras, which read license plates, are in more than 6,000 communities, with more than 120,000 cameras in service scanning plates more than 20 billion times a month. But nearly 300 state and local governments have canceled or declined to renew Flock contracts so far in 2026, according to data from civil rights group Secure Justice, and the company faces litigation including a California class action alleging state privacy law violations. Dozens of officers have been fired or arrested for abusing Flock systems. \"We recognize the importance of managing our costs, and given slower growth in 2026, we unfortunately need to reduce the size of our team,\" cofounders Garrett Langley and Paige Todd wrote in the memo to staff. Flock said it plans stronger guardrails against misuse of its plate readers and will consolidate its drone operations under its Aerodrome brand.",
      "sources": [
       [
        "Engadget",
@@ -7521,6 +7728,70 @@
       [
        "Joint statement via Anthropic, as quoted by Reuters and MacObserver",
        "https://www.macobserver.com/news/apple-openai-google-and-other-tech-giants-urge-faster-shift-to-post-quantum-cryptography/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-06": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Brazil court orders Google to pay over AI doctors",
+     "body": "A Sao Paulo court has ordered Google to pay R$2 million in collective damages in a case over YouTube channels in which AI-generated avatars posed as doctors and promoted unproven treatments, largely to older viewers. The judgment was signed on November 25, 2026, by Judge Andrea de Abreu and was reported in early December; it is subject to appeal. Brazil's health ministry had identified 97 profiles between January 1 and July 10, 2026, that used human-looking avatars with invented medical credentials. Federal authorities gave Google notice on September 4 to remove or label the identified videos. Google told the court it had disabled 94 of 108 YouTube addresses; 14 remained online, demonetized and labeled as AI-generated. The court said that was not enough, and ordered all 108 addresses to stay down, plus suspension and demonetization of clone channels using the same fake names, faces or biographies once formally notified. The plaintiffs had sought R$100 million. The court did not order Google to screen all health videos in advance.",
+     "sources": [
+      [
+       "Sao Paulo judgment summary via i10X",
+       "https://i10x.ai/news/brazil-court-google-youtube-ai-fake-doctors-r2-million-labels"
+      ],
+      [
+       "NeoTeo, reporting the judgment",
+       "https://www.neoteo.com/en/google-brazil-ai-video-ruling-targets-108-youtube-urls"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Raspberry Pi 5 16GB now costs $385, up from $120",
+     "body": "The 16GB Raspberry Pi 5 now sells for $385, more than three times its $120 launch price in January 2025, Engadget reported on December 5. The board itself has not changed. Its memory has. Raspberry Pi says the LPDDR4X memory soldered onto the board has risen sevenfold in price in a year, as memory makers shifted production toward AI data centers. The company has raised the 16GB board's price four times since December 2025: to $145 that month, $205 in February, $305 in April, and $385 on November 2, an $80 rise it blamed on a shortage of suppliers for 16GB memory chips. Smaller models rose less: the 2GB model went from $50 to $77.50, and the 4GB from $60 to $110. Because the memory is soldered on, buyers cannot start with less and upgrade later.",
+     "sources": [
+      [
+       "Engadget",
+       "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/"
+      ],
+      [
+       "Raspberry Pi November price announcement via TML",
+       "https://tml.news/stories/raspberry-pi-raises-16gb-pi-5-price-80-dollars-385/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Gossip",
+     "title": "Palantir party prompts Pioneer Works apology",
+     "body": "Pioneer Works, a nonprofit arts center in Red Hook, Brooklyn, has apologized for renting its space to Palantir for the defense technology company's holiday party on Thursday, December 3. \"We should not have accepted this booking,\" the venue said, adding that rental income does not justify every client, and that it will publish a formal policy for evaluating corporate rentals by January 15, 2027. A part-time Pioneer Works worker resigned in an all-staff email hours before the party. Artists in residence said they had not been told in advance; at least two exhibitions closed early, performers canceled shows, and the organizers of the Press Play book fair canceled that event after dozens of participants withdrew. A security guard working the party was arrested and charged with misdemeanor assault after, according to Hell Gate, he punched a Hell Gate journalist covering a protest outside. That charge is an allegation. Palantir did not respond to Inc.'s request for comment.",
+     "sources": [
+      [
+       "Hell Gate via Inc.",
+       "https://www.inc.com/victoria-salves/palantir-holiday-party-nonprofit-employee-quit-security-guard-arrested/91447449"
+      ],
+      [
+       "Hyperallergic",
+       "https://hyperallergic.com/artists-withdraw-work-from-pioneer-works-in-protest-of-palantir-party/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "OpenAI funding target cut to $20B, FT reports",
+     "body": "OpenAI is struggling to close a private funding round after cutting its target, the Financial Times reported on Monday, December 1, citing people familiar with the matter. These are reports, not figures OpenAI has confirmed. OpenAI began the round in September seeking $30 billion at a valuation of at least $1.4 trillion. It has since cut the target to up to $20 billion at $1.25 trillion, given investors more time to commit, and pushed its planned stock market debut into the first half of 2027, the FT reported. The FT put OpenAI's operating loss last quarter at about $13.5 billion, including stock-based compensation. Earlier reports put commitments at a first close in early November at about $11 billion. OpenAI has not, in the reporting cited here, commented on the round's status.",
+     "sources": [
+      [
+       "Financial Times via CoinDesk",
+       "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
+      ],
+      [
+       "Financial Times via New York Post",
+       "https://nypost.com/2026/12/01/business/openai-struggles-to-close-20b-funding-round-as-investors-fear-ai-trade-report/"
       ]
      ]
     }
@@ -10301,12 +10572,136 @@
    "archive_summary": "7 stories and 5 briefs: Nvidia's delayed 10-Q, TSMC's $265B Arizona total, the Apollo-OpenAI dispute, DoorDash's breach, the permitting law, the AI stock selloff, and T. Rowe Price's $880M fund.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 25
+  },
+  {
+   "id": "2026-12-06",
+   "kind": "edition",
+   "date": "2026-12-06",
+   "url": "/2026/12/06/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 026 \u2014 Sunday, December 6, 2026",
+    "description": "Edition No. 026: OpenAI and Anthropic confirm crypto weaknesses \u2014 plus YouTube's AI music pay cut, Huang's 138 'I do not recall' answers, China's orbital weapon test, possible EU AI Act cases, Pebble's $75 ring, and Mistral's crash model."
+   },
+   "lead_slug": "openai-anthropic-confirm-crypto-weaknesses",
+   "article_slugs": [
+    "openai-anthropic-confirm-crypto-weaknesses",
+    "youtube-cuts-fully-ai-songs",
+    "huang-recall-138-times-testimony",
+    "china-tested-space-weapon-orbit",
+    "eu-ai-act-cases-openai-anthropic",
+    "pebble-index-01-ring-notes",
+    "mistral-previews-crashtral-crash-model"
+   ],
+   "briefs": "2026-12-06",
+   "briefs_label": "Four more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "OpenAI and Anthropic confirm crypto weaknesses",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "YouTube cuts fully AI songs from subscription pay",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Huang said I do not recall 138 times in testimony",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "China tested space weapon from orbit, US says",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "EU may open AI Act cases on OpenAI, Anthropic",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Pebble Index 01 ring records notes for $75",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Mistral previews Crashtral crash simulation model",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Brazil court orders Google to pay over AI doctors",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Raspberry Pi 5 16GB now costs $385, up from $120",
+     "",
+     ""
+    ],
+    [
+     "TECH GOSSIP",
+     "Palantir party prompts Pioneer Works apology",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "OpenAI funding target cut to $20B, FT reports",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "H1 2027",
+     "OpenAI and Anthropic's new target to finish migrating their own systems"
+    ],
+    [
+     "138",
+     "times Huang said 'I do not recall' in House testimony"
+    ],
+    [
+     "$385",
+     "the 16GB Raspberry Pi 5's price, up from $120 at launch"
+    ],
+    [
+     "$20B",
+     "OpenAI's cut funding target, down from $30B, per the FT"
+    ]
+   ],
+   "watchbox": [
+    "Whether the labs or the NSA name the cryptographic algorithms affected",
+    "Whether the EU opens the AI Act proceedings in December or slips to January",
+    "How YouTube defines 'fully AI' music, and how much money the change moves",
+    "Whether China responds to Admiral Paparo's account of the October space test",
+    "Whether Mistral releases Crashtral's open weights in January as planned",
+    "Whether OpenAI closes its cut $20B round, and at what final total",
+    "Whether memory prices ease, or the Raspberry Pi's price rises again",
+    "Pioneer Works' formal rental policy, promised by January 15, 2027"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "OpenAI and Anthropic confirm crypto weaknesses",
+   "archive_summary": "7 stories and 4 briefs: the crypto disclosure, YouTube's AI pay cut, Huang's testimony, China's space test, possible EU cases, Pebble's ring, and Mistral's crash model.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 26
   }
  ],
  "homepage": {
-  "edition": "2026-12-05",
-  "briefs": "2026-12-05",
-  "briefs_label": "Five more things",
+  "edition": "2026-12-06",
+  "briefs": "2026-12-06",
+  "briefs_label": "Four more things",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
