@@ -6454,6 +6454,209 @@
    ],
    "body_file": "content/articles/mistral-previews-crashtral-crash-model.html",
    "head_title": "Mistral previews Crashtral crash simulation model | Wire Willow"
+  },
+  {
+   "id": "nsa-crypto-limits",
+   "slug": "nsa-weighs-limits-ai-cryptography",
+   "edition": "2026-12-07",
+   "url": "/2026/12/07/nsa-weighs-limits-ai-cryptography/",
+   "title": "NSA weighs limits on AI cryptography research",
+   "dek": "Reuters reported Dec. 6 that the NSA may require clearances for AI cryptography work and a first look at major code-breaking findings.",
+   "category": "ai",
+   "date": "2026-12-07",
+   "published": "2026-12-07T08:13:50-08:00",
+   "modified": "2026-12-07T08:13:50-08:00",
+   "read_time": "2 min read",
+   "image": "/images/nsa-weighs-limits-ai-cryptography.webp",
+   "image_alt": "A bright office desk with a laptop showing an abstract padlock symbol, documents and a smartphone in daylight",
+   "og_image": "https://wirewillow.com/images/og-nsa-weighs-limits-ai-cryptography.jpg",
+   "caption": "Illustration: Wire Willow. The NSA is weighing clearances and a first look at findings for AI-powered cryptography research, Reuters reported.",
+   "sources": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    ],
+    [
+     "OpenAI and Anthropic joint statement (Dec. 5), covered in Edition No. 026, Story 1",
+     "https://www.anthropic.com/news/joint-statement-cryptography"
+    ]
+   ],
+   "body_file": "content/articles/nsa-weighs-limits-ai-cryptography.html",
+   "head_title": "NSA weighs limits on AI cryptography research | Wire Willow"
+  },
+  {
+   "id": "anything-shutdown",
+   "slug": "anything-shuts-down-app-builder",
+   "edition": "2026-12-07",
+   "url": "/2026/12/07/anything-shuts-down-app-builder/",
+   "title": "Anything shuts down its AI app builder",
+   "dek": "Anything will disable its editor on Dec. 11 and end hosting on Jan. 4, 2027, a year after raising $11 million at a $100 million valuation.",
+   "category": "ai",
+   "date": "2026-12-07",
+   "published": "2026-12-07T08:13:50-08:00",
+   "modified": "2026-12-07T08:13:50-08:00",
+   "read_time": "2 min read",
+   "image": "/images/anything-shuts-down-app-builder.webp",
+   "image_alt": "A bright empty startup office with desks, laptops and cardboard moving boxes in daylight",
+   "og_image": "https://wirewillow.com/images/og-anything-shuts-down-app-builder.jpg",
+   "caption": "Illustration: Wire Willow. Anything is shutting down its AI app builder a year after raising $11 million at a $100 million valuation.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    ],
+    [
+     "Anything closure notice, via i10X",
+     "https://i10x.ai/news/anything-ai-app-builder-shutting-down-editor-december-11-hosting-january-4"
+    ]
+   ],
+   "body_file": "content/articles/anything-shuts-down-app-builder.html",
+   "head_title": "Anything shuts down its AI app builder | Wire Willow"
+  },
+  {
+   "id": "pangram-detector",
+   "slug": "pangram-ceo-detector-not-infallible",
+   "edition": "2026-12-07",
+   "url": "/2026/12/07/pangram-ceo-detector-not-infallible/",
+   "title": "Pangram CEO says AI detector is not infallible",
+   "dek": "Pangram CEO Max Spero said Dec. 6 that its detector correctly labeled only 65.17% of mixed human and AI texts in the company's own test.",
+   "category": "ai",
+   "date": "2026-12-07",
+   "published": "2026-12-07T08:13:50-08:00",
+   "modified": "2026-12-07T08:13:50-08:00",
+   "read_time": "2 min read",
+   "image": "/images/pangram-ceo-detector-not-infallible.webp",
+   "image_alt": "A bright desk with a laptop showing a document page and a magnifying glass resting beside it in daylight",
+   "og_image": "https://wirewillow.com/images/og-pangram-ceo-detector-not-infallible.jpg",
+   "caption": "Illustration: Wire Willow. Pangram's chief executive said its AI detector should not be treated as infallible, especially on mixed text.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    ],
+    [
+     "The Decoder, via Most Asked AI summary of Pangram's figures",
+     "https://mostaskedai.com/2026/12/06/is-pangram-ai-detector-accurate/"
+    ]
+   ],
+   "body_file": "content/articles/pangram-ceo-detector-not-infallible.html",
+   "head_title": "Pangram CEO says AI detector is not infallible | Wire Willow"
+  },
+  {
+   "id": "blanche-nvidia",
+   "slug": "blanche-no-evidence-nvidia-crimes",
+   "edition": "2026-12-07",
+   "url": "/2026/12/07/blanche-no-evidence-nvidia-crimes/",
+   "title": "Blanche says no evidence Nvidia committed crimes",
+   "dek": "Attorney General Todd Blanche said Dec. 6 he has seen no evidence Nvidia broke criminal laws, as the Justice Department probes chip diversions.",
+   "category": "industry",
+   "date": "2026-12-07",
+   "published": "2026-12-07T08:13:50-08:00",
+   "modified": "2026-12-07T08:13:50-08:00",
+   "read_time": "1 min read",
+   "image": "/images/blanche-no-evidence-nvidia-crimes.webp",
+   "image_alt": "A bright television news studio set with two empty chairs and studio cameras in daylight",
+   "og_image": "https://wirewillow.com/images/og-blanche-no-evidence-nvidia-crimes.jpg",
+   "caption": "Illustration: Wire Willow. Attorney General Todd Blanche said he has seen no evidence Nvidia committed crimes.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    ],
+    [
+     "NBC's Meet the Press, via TechCrunch",
+     "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    ]
+   ],
+   "body_file": "content/articles/blanche-no-evidence-nvidia-crimes.html",
+   "head_title": "Blanche says no evidence Nvidia committed crimes | Wire Willow"
+  },
+  {
+   "id": "apple-agent-store",
+   "slug": "apple-weighs-app-store-agents",
+   "edition": "2026-12-07",
+   "url": "/2026/12/07/apple-weighs-app-store-agents/",
+   "title": "Apple weighs an App Store for AI agents",
+   "dek": "Bloomberg reported Dec. 6 that Apple has discussed installing an app's AI agent with the app itself, in talks Apple has not announced.",
+   "category": "ai",
+   "date": "2026-12-07",
+   "published": "2026-12-07T08:13:50-08:00",
+   "modified": "2026-12-07T08:13:50-08:00",
+   "read_time": "1 min read",
+   "image": "/images/apple-weighs-app-store-agents.webp",
+   "image_alt": "A bright smartphone on a desk surrounded by colorful app tiles and a small robot assistant figure in daylight",
+   "og_image": "https://wirewillow.com/images/og-apple-weighs-app-store-agents.jpg",
+   "caption": "Illustration: Wire Willow. Bloomberg reported Apple has discussed an App Store for AI agents that install alongside apps.",
+   "sources": [
+    [
+     "Bloomberg Power On, via Digital Trends",
+     "https://www.digitaltrends.com/phones/apples-next-app-store-idea-is-ai-that-uses-apps-so-you-dont-have-to/"
+    ],
+    [
+     "Digital Trends",
+     "https://www.digitaltrends.com/phones/apples-next-app-store-idea-is-ai-that-uses-apps-so-you-dont-have-to/"
+    ]
+   ],
+   "body_file": "content/articles/apple-weighs-app-store-agents.html",
+   "head_title": "Apple weighs an App Store for AI agents | Wire Willow"
+  },
+  {
+   "id": "tidal-ai-purge",
+   "slug": "tidal-remove-29-million-ai-tracks",
+   "edition": "2026-12-07",
+   "url": "/2026/12/07/tidal-remove-29-million-ai-tracks/",
+   "title": "Tidal will remove 29 million fully AI tracks",
+   "dek": "Tidal starts removing tracks it judges fully AI-generated on Dec. 9, using Ircam Amplify detection, with an appeal route for artists.",
+   "category": "ai",
+   "date": "2026-12-07",
+   "published": "2026-12-07T08:13:50-08:00",
+   "modified": "2026-12-07T08:13:50-08:00",
+   "read_time": "2 min read",
+   "image": "/images/tidal-remove-29-million-ai-tracks.webp",
+   "image_alt": "A bright record store shelf with vinyl records, headphones and a smartphone in daylight",
+   "og_image": "https://wirewillow.com/images/og-tidal-remove-29-million-ai-tracks.jpg",
+   "caption": "Illustration: Wire Willow. Tidal will remove about 29 million tracks it judges fully AI-generated, starting December 9.",
+   "sources": [
+    [
+     "Wired",
+     "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop"
+    ],
+    [
+     "Tidal policy summaries, via Session Sheet",
+     "https://sessionsheet.com/blog/suno-songs-tidal-ai-ban"
+    ]
+   ],
+   "body_file": "content/articles/tidal-remove-29-million-ai-tracks.html",
+   "head_title": "Tidal will remove 29 million fully AI tracks | Wire Willow"
+  },
+  {
+   "id": "steam-next-fest",
+   "slug": "steam-next-fest-cut-indies",
+   "edition": "2026-12-07",
+   "url": "/2026/12/07/steam-next-fest-cut-indies/",
+   "title": "Steam Next Fest cut leaves indie studios scrambling",
+   "dek": "Ars Technica reported Dec. 6 that indie studios built launches around February's canceled Next Fest, and some say waiting until June is impossible.",
+   "category": "industry",
+   "date": "2026-12-07",
+   "published": "2026-12-07T08:13:50-08:00",
+   "modified": "2026-12-07T08:13:50-08:00",
+   "read_time": "2 min read",
+   "image": "/images/steam-next-fest-cut-indies.webp",
+   "image_alt": "A bright indie game studio desk with a monitor showing a colorful game scene and sticky notes in daylight",
+   "og_image": "https://wirewillow.com/images/og-steam-next-fest-cut-indies.jpg",
+   "caption": "Illustration: Wire Willow. Indie studios built launches around February's Steam Next Fest, which Valve has canceled.",
+   "sources": [
+    [
+     "Ars Technica, via Briefly",
+     "https://briefly.co/anchor/Video_games/story/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive"
+    ],
+    [
+     "Polygon",
+     "https://www.polygon.com/valve-cancels-steam-next-fest/"
+    ]
+   ],
+   "body_file": "content/articles/steam-next-fest-cut-indies.html",
+   "head_title": "Steam Next Fest cut leaves indie studios scrambling | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -7792,6 +7995,70 @@
       [
        "Financial Times via New York Post",
        "https://nypost.com/2026/12/01/business/openai-struggles-to-close-20b-funding-round-as-investors-fear-ai-trade-report/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-07": {
+   "briefs": [
+    {
+     "eyebrow": "Tech Gossip",
+     "title": "SNL mocks Huang Senate hearing in cold open",
+     "body": "Saturday Night Live opened its Saturday, December 5 episode with a sketch about Nvidia chief executive Jensen Huang's Senate hearing. Bowen Yang returned to play Huang, whose opening statement in the sketch declares: \"Throughout my entire testimony today I will be making two points very clear: One, I am the only person who can run my company. And two, I have no idea how that company works.\" Kate McKinnon returned as Senator Elizabeth Warren, and Kenan Thompson played committee chairman Tim Scott, who framed the hearing as a rare chance for a bipartisan whoopass. The sketch ended as a musical number, with Yang's Huang tearing off his suit to reveal a leather jacket and singing a version of Shaggy's \"It Wasn't Me\" built around the affair and the alleged chip smuggling. The real hearing, before the Senate Banking Committee on December 3, was covered in <a href=\"/2026/12/06/huang-recall-138-times-testimony/\">Huang said I do not recall 138 times in testimony</a>. The episode was hosted by Amanda Seyfried.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+      ],
+      [
+       "LateNighter",
+       "https://latenighter.com/news/kate-mckinnon-snl-elizabeth-warren-bowen-yang-jensen-huang/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Motional CEO talks Zoox rivalry, Las Vegas launch",
+     "body": "Motional president and chief executive Laura Major explained the company's Las Vegas robotaxi launch in an interview published by TechCrunch on Sunday, December 6. Motional, majority-owned by Hyundai Motor Group, launched a fully driverless service in Las Vegas through Uber earlier in the week, after pausing a planned deployment more than two years ago to rebuild its self-driving system around an AI-first approach. It is the first time two competing robotaxi companies, Motional and Zoox, are on the Uber app in the same city. Major said Motional will not use curated pickup points: its cars will meet riders at the normal Uber pickup points, including casino rideshare areas, and offer curbside drop-off. On the technology shift, she said moving the car's prediction system from convolutional neural networks to Transformer architecture dramatically improved prediction. On scale, she said the company is not car-limited and can scale faster, with Hyundai as its partner for a next-generation platform. The same TechCrunch newsletter reported, citing its own sources, that a secondary offering is circulating for exposure to Waymo through investment vehicles rather than direct shares, and that Waymo is in talks on an employee share sale that would value it at about $140 billion, as Bloomberg reported. Those are reports of talks, not a completed deal.",
+     "sources": [
+      [
+       "TechCrunch Mobility",
+       "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+      ],
+      [
+       "Bloomberg, via TechCrunch Mobility",
+       "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "ARC Prize grand prize won with 91.25% score",
+     "body": "The ARC Prize has awarded its ARC-AGI-2 grand prize for the first time. The foundation announced on Friday, December 4 \u2014 a result not covered in Editions 025 or 026 \u2014 that four teams crossed 85% on the private ARC-AGI-2 evaluation under Kaggle compute limits with no internet access. Yi-Chia Chen, competing as Fields Model, scored 91.25%, up from last year's winning private score of 24.03%, and won the $275,000 grand prize. Tufa Labs scored 90.00%, a team named \"I have an overfitting problem\" scored 87.22%, and okiek scored 85.56%; the four shared a $150,000 bonus pool. ARC Prize said it will award nearly $1 million across this year's competitions, including roughly $450,000 to Chen across the top-score and paper tracks. On the newer ARC-AGI-3 test, Tufa Labs took first place at 72.56%, and its $700,000 grand prize remains unclaimed. All winning solutions are open source. ARC Prize said this was the last year for the ARC-AGI-1 and ARC-AGI-2 format on Kaggle, and that it aims to launch ARC-AGI-4 in the first quarter of 2027.",
+     "sources": [
+      [
+       "ARC Prize",
+       "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+      ],
+      [
+       "ARC Prize 2026 competition page",
+       "https://arcprize.org/competitions/2026"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "OpenAI claims AI disproved Poincar\u00e9 conjecture",
+     "body": "OpenAI announced on Friday, December 4 that an unreleased AI model had disproved the smooth four-dimensional Poincar\u00e9 conjecture, a long-open problem in topology. This is a claim, not a verified result: the findings were posted as six manuscripts, with a lead preprint on alphaXiv, and have not been independently verified or peer reviewed, Nature reported. OpenAI says the model constructed infinitely many four-dimensional spaces that are topologically the same as the standard sphere but cannot be mapped onto it smoothly, known as exotic spheres. One paper's calculation, using a method invented in the 1990s by Mikhail Khovanov of Johns Hopkins University, is presented as showing that these spaces have different Khovanov homology from the standard sphere, which would be impossible if they were smoothly equivalent to it. If confirmed, the result would close the last open smooth case of the conjecture family. The manuscripts are signed only \"OpenAI,\" with no human author named.",
+     "sources": [
+      [
+       "Nature",
+       "https://www.nature.com/articles/d41586-026-03994-0"
+      ],
+      [
+       "OpenAI math repository, via i10X",
+       "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean"
       ]
      ]
     }
@@ -10696,11 +10963,135 @@
    "archive_summary": "7 stories and 4 briefs: the crypto disclosure, YouTube's AI pay cut, Huang's testimony, China's space test, possible EU cases, Pebble's ring, and Mistral's crash model.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 26
+  },
+  {
+   "id": "2026-12-07",
+   "kind": "edition",
+   "date": "2026-12-07",
+   "url": "/2026/12/07/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 027 \u2014 Monday, December 7, 2026",
+    "description": "Edition No. 027: NSA weighs limits on AI cryptography research \u2014 plus Anything's shutdown, Pangram's detector limits, Blanche on Nvidia, Apple's agent store talks, Tidal's 29 million-track purge, and the Next Fest fallout."
+   },
+   "lead_slug": "nsa-weighs-limits-ai-cryptography",
+   "article_slugs": [
+    "nsa-weighs-limits-ai-cryptography",
+    "anything-shuts-down-app-builder",
+    "pangram-ceo-detector-not-infallible",
+    "blanche-no-evidence-nvidia-crimes",
+    "apple-weighs-app-store-agents",
+    "tidal-remove-29-million-ai-tracks",
+    "steam-next-fest-cut-indies"
+   ],
+   "briefs": "2026-12-07",
+   "briefs_label": "Four more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "NSA weighs limits on AI cryptography research",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Anything shuts down its AI app builder",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Pangram CEO says AI detector is not infallible",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Blanche says no evidence Nvidia committed crimes",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Apple weighs an App Store for AI agents",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Tidal will remove 29 million fully AI tracks",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Steam Next Fest cut leaves indie studios scrambling",
+     "",
+     ""
+    ],
+    [
+     "TECH GOSSIP",
+     "SNL mocks Huang Senate hearing in cold open",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Motional CEO talks Zoox rivalry, Las Vegas launch",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "ARC Prize grand prize won with 91.25% score",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI claims AI disproved Poincar\u00e9 conjecture",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "90 days",
+     "how far some estimates put China's AI models behind American ones"
+    ],
+    [
+     "29M",
+     "tracks Tidal expects to remove as fully AI-generated"
+    ],
+    [
+     "65.17%",
+     "of mixed texts Pangram's detector classified correctly in its own test"
+    ],
+    [
+     "91.25%",
+     "Yi-Chia Chen's winning ARC-AGI-2 score"
+    ]
+   ],
+   "watchbox": [
+    "Whether the NSA's cryptography proposals become formal requirements, and who polices them",
+    "What Anything's 'new direction' turns out to be",
+    "Whether Pangram improves its mixed-text accuracy",
+    "Whether Apple opens agent integrations for App Store review in spring 2027",
+    "How Tidal's removals go when they start December 9, and how many appeals succeed",
+    "Whether Valve's reworked Next Fest returns in June 2027 as planned",
+    "Whether independent mathematicians verify OpenAI's Poincar\u00e9 claim",
+    "What the Justice Department's chip-diversion investigations find"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "NSA weighs limits on AI cryptography research",
+   "archive_summary": "7 stories and 4 briefs: the NSA proposals, Anything's shutdown, Pangram's limits, Blanche on Nvidia, Apple's agent talks, Tidal's purge, and Next Fest.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 27
   }
  ],
  "homepage": {
-  "edition": "2026-12-06",
-  "briefs": "2026-12-06",
+  "edition": "2026-12-07",
+  "briefs": "2026-12-07",
   "briefs_label": "Four more things",
   "briefs_links": false,
   "head": {
