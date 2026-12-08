@@ -6657,6 +6657,209 @@
    ],
    "body_file": "content/articles/steam-next-fest-cut-indies.html",
    "head_title": "Steam Next Fest cut leaves indie studios scrambling | Wire Willow"
+  },
+  {
+   "id": "tesla-spacex-merger-off",
+   "slug": "tesla-spacex-call-off-merger",
+   "edition": "2026-12-08",
+   "url": "/2026/12/08/tesla-spacex-call-off-merger/",
+   "title": "Tesla and SpaceX call off merger talks",
+   "dek": "Tesla said Dec. 7 the companies could not agree on valuation and other terms, dissolving its special committee and ending advisor work.",
+   "category": "finance",
+   "date": "2026-12-08",
+   "published": "2026-12-08T11:39:44-08:00",
+   "modified": "2026-12-08T11:39:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/tesla-spacex-call-off-merger.webp",
+   "image_alt": "A bright pair of corporate office towers and a white rocket on a launch pad under a blue sky",
+   "og_image": "https://wirewillow.com/images/og-tesla-spacex-call-off-merger.jpg",
+   "caption": "Illustration: Wire Willow. Tesla and SpaceX ended merger talks after failing to agree on valuation and other terms.",
+   "sources": [
+    [
+     "Tesla SEC filing, via WSJ",
+     "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995"
+    ],
+    [
+     "MarketWatch",
+     "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a"
+    ]
+   ],
+   "body_file": "content/articles/tesla-spacex-call-off-merger.html",
+   "head_title": "Tesla and SpaceX call off merger talks | Wire Willow"
+  },
+  {
+   "id": "mellanox-china-labs",
+   "slug": "nvidia-mellanox-deal-chinese-labs",
+   "edition": "2026-12-08",
+   "url": "/2026/12/08/nvidia-mellanox-deal-chinese-labs/",
+   "title": "Nvidia Mellanox deal aided Chinese AI labs",
+   "dek": "TechCrunch reported Dec. 7 that a nonpublic Mellanox clause kept networking technology from moving to the U.S., helping DeepSeek work around chip limits.",
+   "category": "industry",
+   "date": "2026-12-08",
+   "published": "2026-12-08T11:39:44-08:00",
+   "modified": "2026-12-08T11:39:44-08:00",
+   "read_time": "2 min read",
+   "image": "/images/nvidia-mellanox-deal-chinese-labs.webp",
+   "image_alt": "A bright data center aisle with server racks and glowing fiber-optic cables in daylight tones",
+   "og_image": "https://wirewillow.com/images/og-nvidia-mellanox-deal-chinese-labs.jpg",
+   "caption": "Illustration: Wire Willow. A nonpublic clause in Nvidia's Mellanox deal kept its networking technology outside the United States.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    ],
+    [
+     "CBS News, via TechCrunch",
+     "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    ]
+   ],
+   "body_file": "content/articles/nvidia-mellanox-deal-chinese-labs.html",
+   "head_title": "Nvidia Mellanox deal aided Chinese AI labs | Wire Willow"
+  },
+  {
+   "id": "amd-robotec",
+   "slug": "amd-buys-robotec-robot-simulation",
+   "edition": "2026-12-08",
+   "url": "/2026/12/08/amd-buys-robotec-robot-simulation/",
+   "title": "AMD buys Robotec.ai for robot simulation",
+   "dek": "AMD said Dec. 7 it acquired Warsaw-based Robotec.ai, whose stack spans digital twins, physics simulation and hardware-in-the-loop robot testing.",
+   "category": "robotics",
+   "date": "2026-12-08",
+   "published": "2026-12-08T11:39:44-08:00",
+   "modified": "2026-12-08T11:39:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/amd-buys-robotec-robot-simulation.webp",
+   "image_alt": "A bright robotics laboratory with a robot arm and large screens showing a simulated environment in daylight",
+   "og_image": "https://wirewillow.com/images/og-amd-buys-robotec-robot-simulation.jpg",
+   "caption": "Illustration: Wire Willow. AMD acquired Robotec.ai, whose software tests robots in simulation before real-world deployment.",
+   "sources": [
+    [
+     "AMD Newsroom (primary)",
+     "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+    ],
+    [
+     "SiliconANGLE",
+     "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/"
+    ]
+   ],
+   "body_file": "content/articles/amd-buys-robotec-robot-simulation.html",
+   "head_title": "AMD buys Robotec.ai for robot simulation | Wire Willow"
+  },
+  {
+   "id": "wing-doordash-metros",
+   "slug": "wing-doordash-add-drone-metros",
+   "edition": "2026-12-08",
+   "url": "/2026/12/08/wing-doordash-add-drone-metros/",
+   "title": "Wing and DoorDash add seven drone metros",
+   "dek": "Wing and DoorDash said Dec. 7 they will serve 50 communities in 10 U.S. metros in 2027, adding Houston, Phoenix, Philadelphia and four more.",
+   "category": "drones",
+   "date": "2026-12-08",
+   "published": "2026-12-08T11:39:44-08:00",
+   "modified": "2026-12-08T11:39:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/wing-doordash-add-drone-metros.webp",
+   "image_alt": "A bright delivery drone carrying a small package over a sunny suburban neighborhood",
+   "og_image": "https://wirewillow.com/images/og-wing-doordash-add-drone-metros.jpg",
+   "caption": "Illustration: Wire Willow. Wing and DoorDash will offer drone delivery in 50 communities across 10 U.S. metros in 2027.",
+   "sources": [
+    [
+     "DoorDash announcement, via TechCrunch",
+     "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+    ]
+   ],
+   "body_file": "content/articles/wing-doordash-add-drone-metros.html",
+   "head_title": "Wing and DoorDash add seven drone metros | Wire Willow"
+  },
+  {
+   "id": "portable-agent-context",
+   "slug": "openai-microsoft-portable-agent-context",
+   "edition": "2026-12-08",
+   "url": "/2026/12/08/openai-microsoft-portable-agent-context/",
+   "title": "OpenAI, Microsoft back portable agent context",
+   "dek": "The Interoperable Context group said Dec. 7 it will build on MCP and AGENTS.md so knowledge, skills and plugins can move between AI agents.",
+   "category": "ai",
+   "date": "2026-12-08",
+   "published": "2026-12-08T11:39:44-08:00",
+   "modified": "2026-12-08T11:39:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/openai-microsoft-portable-agent-context.webp",
+   "image_alt": "A bright desk with two laptops exchanging floating folders and interlocking puzzle pieces in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-microsoft-portable-agent-context.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI, Microsoft, Nvidia and Notion formed Interoperable Context to make agent context portable.",
+   "sources": [
+    [
+     "Interoperable Context open letter, via SiliconANGLE",
+     "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+    ],
+    [
+     "The Verge, via search coverage Dec. 7",
+     "https://www.cio.com/article/4257901/openai-microsoft-nvidia-push-standards-to-let-enterprises-switch-ai-agents-more-easily.html"
+    ]
+   ],
+   "body_file": "content/articles/openai-microsoft-portable-agent-context.html",
+   "head_title": "OpenAI, Microsoft back portable agent context | Wire Willow"
+  },
+  {
+   "id": "cohere-transcribe-2",
+   "slug": "cohere-transcribe-2-nano-model",
+   "edition": "2026-12-08",
+   "url": "/2026/12/08/cohere-transcribe-2-nano-model/",
+   "title": "Cohere launches Transcribe 2 and Nano model",
+   "dek": "Cohere said Dec. 7 its 2-billion-parameter Transcribe 2 adds word timestamps and language detection, plus a 450-million-parameter Nano version.",
+   "category": "ai",
+   "date": "2026-12-08",
+   "published": "2026-12-08T11:39:44-08:00",
+   "modified": "2026-12-08T11:39:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/cohere-transcribe-2-nano-model.webp",
+   "image_alt": "A bright studio microphone on a desk with colorful sound waves flowing into a laptop screen in daylight",
+   "og_image": "https://wirewillow.com/images/og-cohere-transcribe-2-nano-model.jpg",
+   "caption": "Illustration: Wire Willow. Cohere's Transcribe 2 adds word timestamps and language detection, plus a smaller Nano version.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    ],
+    [
+     "Cohere, via TechCrunch",
+     "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    ]
+   ],
+   "body_file": "content/articles/cohere-transcribe-2-nano-model.html",
+   "head_title": "Cohere launches Transcribe 2 and Nano model | Wire Willow"
+  },
+  {
+   "id": "openai-dismissal-bid",
+   "slug": "openai-seeks-dismissal-shooting-lawsuits",
+   "edition": "2026-12-08",
+   "url": "/2026/12/08/openai-seeks-dismissal-shooting-lawsuits/",
+   "title": "OpenAI seeks dismissal of shooting lawsuits",
+   "dek": "OpenAI argued in filings made public Dec. 7 that it had no duty to warn police, days after a judge rejected sealing the shooter's ChatGPT logs.",
+   "category": "ai",
+   "date": "2026-12-08",
+   "published": "2026-12-08T11:39:44-08:00",
+   "modified": "2026-12-08T11:39:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/openai-seeks-dismissal-shooting-lawsuits.webp",
+   "image_alt": "A bright courthouse building with tall columns under a blue sky",
+   "og_image": "https://wirewillow.com/images/og-openai-seeks-dismissal-shooting-lawsuits.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI asked federal courts to dismiss lawsuits over the Tumbler Ridge school shooting.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    ],
+    [
+     "Court order and motion, via i10X summary of the Dec. 3 order and Dec. 6 motion",
+     "http://i10x.ai/news/tumbler-ridge-chatgpt-logs-unsealed-stored-communications-act-openai"
+    ]
+   ],
+   "body_file": "content/articles/openai-seeks-dismissal-shooting-lawsuits.html",
+   "head_title": "OpenAI seeks dismissal of shooting lawsuits | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -8059,6 +8262,70 @@
       [
        "OpenAI math repository, via i10X",
        "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-08": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Suno plans label for human involvement",
+     "body": "Music creation platform Suno said on Monday, December 7 that it plans a new label for tracks showing some level of human involvement, made using multiple tools. Co-founder and chief executive Mikey Shulman said in a blog post that Suno agrees with YouTube's recent decision to demonetize fully AI-generated tracks, covered in Edition No. 026, and that songs created from a single prompt should be labeled as such. Under Suno's proposal, a track made with multiple prompts would count as having some human involvement even if the music itself was generated entirely by AI. Suno also plans a feature called Linear Notes, with read-only links users can share with platforms, labels or collaborators. TechCrunch noted there is no guarantee platforms will accept the label or the links as evidence that a song is not fully AI-generated. Tidal's removal of fully AI tracks, starting December 9, was covered in Edition No. 027.",
+     "sources": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+      ],
+      [
+       "Suno blog post by CEO Mikey Shulman, via TechCrunch",
+       "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Anthropic publishes pretraining loss curve",
+     "body": "Anthropic has published a closely guarded training metric, its pretraining loss curve, in a blog post by co-founder and chief science officer Jared Kaplan reported on Monday, December 7. The post itself is dated December 4 in secondary coverage. Pretraining loss tracks how accurately a model learns to predict text during training. Anthropic reported its score fell from 0.313 in March 2023 to 0.237 for its current model in September 2026, with an unreleased model at 0.225 in November. The disclosure follows OpenAI chief scientist Jakub Pachocki's November 22 release of similar data. Kaplan wrote that the two companies' scales cannot be compared, though the patterns can, and argued pretraining loss should not be the main basis for limits on AI development. He proposed also tracking overall capability after training, including a model's ability to evade monitors and the degree to which AI accelerates its own gains. Fast Company reported the two labs are not, as far as it knows, in direct talks on a shared measure.",
+     "sources": [
+      [
+       "Fast Company",
+       "https://www.fastcompany.com/91654551/anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai"
+      ],
+      [
+       "Anthropic post by Jared Kaplan, via Fast Company",
+       "https://www.fastcompany.com/91654551/anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "DeepMind posts 27,939 papers in Lean code",
+     "body": "Google DeepMind has posted Lean 4 versions of 27,939 mathematics and computer science papers on GitHub under the name Formal Papers, in repositories created December 2 to 4 and noticed in coverage on December 7. Lean is a language in which a computer checks each step of a proof. DeepMind's README says the files were generated autonomously by AI systems and that readers should expect mistakes: the proofs pass Lean's checker, but no person has verified that each Lean statement matches its paper, and the papers' authors were not contacted. About 1,109 entries carry a section flagging refuted key results; DeepMind and secondary coverage caution that those flags usually reflect translation slips or unstated assumptions, not errors in the original papers. The count is moving \u2014 later imports on December 5 removed some entries \u2014 so 27,939 is the initial count reported Dec. 5\u20137, not a settled total.",
+     "sources": [
+      [
+       "Google DeepMind Formal Papers repositories on GitHub, via VibeMathLab",
+       "https://vibemathlab.com/news/deepmind-formal-papers-lean-library-2026-12"
+      ],
+      [
+       "TokenPost",
+       "https://www.tokenpost.com/news/technology/70052"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Jio and Accenture form $480M AI venture",
+     "body": "Jio Platforms and Accenture announced on Wednesday, December 2 \u2014 a deal reported by TechCrunch on December 7 and not covered in Editions 025\u2013027 \u2014 that they will each contribute $240 million to an equally owned joint venture, $480 million in total, to build AI products that automate enterprise operations. The venture will first develop and test products inside Reliance group businesses, then adapt them for outside customers, starting with telecommunications, retail and commerce, and energy, and targeting enterprise customers in the United States and Europe. Operations are expected to begin in mid-to-late 2027. Senthil Ramani, formerly Accenture's chief offerings and products officer, will lead the new company as chief executive when it is established. The companies have not disclosed the venture's name, pricing, which AI models it will use, or any outside customers.",
+     "sources": [
+      [
+       "TechCrunch, via Have AI News summary",
+       "https://haveainews.com/en/news/jio-and-accenture-form-480-million-enterprise-ai-venture"
+      ],
+      [
+       "Dataquest India",
+       "https://www.dqindia.com/news/jio-accenture-autonomous-ai-enterprise-venture-12872903"
       ]
      ]
     }
@@ -11087,11 +11354,135 @@
    "archive_summary": "7 stories and 4 briefs: the NSA proposals, Anything's shutdown, Pangram's limits, Blanche on Nvidia, Apple's agent talks, Tidal's purge, and Next Fest.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 27
+  },
+  {
+   "id": "2026-12-08",
+   "kind": "edition",
+   "date": "2026-12-08",
+   "url": "/2026/12/08/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 028 \u2014 Tuesday, December 8, 2026",
+    "description": "Edition No. 028: Tesla and SpaceX call off merger talks \u2014 plus the Nvidia Mellanox clause, AMD's Robotec.ai buy, Wing and DoorDash's drone expansion, portable agent context, Cohere's Transcribe 2, and OpenAI's dismissal bid."
+   },
+   "lead_slug": "tesla-spacex-call-off-merger",
+   "article_slugs": [
+    "tesla-spacex-call-off-merger",
+    "nvidia-mellanox-deal-chinese-labs",
+    "amd-buys-robotec-robot-simulation",
+    "wing-doordash-add-drone-metros",
+    "openai-microsoft-portable-agent-context",
+    "cohere-transcribe-2-nano-model",
+    "openai-seeks-dismissal-shooting-lawsuits"
+   ],
+   "briefs": "2026-12-08",
+   "briefs_label": "Four more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "TECH FINANCE",
+     "Tesla and SpaceX call off merger talks",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Nvidia Mellanox deal aided Chinese AI labs",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "AMD buys Robotec.ai for robot simulation",
+     "",
+     ""
+    ],
+    [
+     "DRONES",
+     "Wing and DoorDash add seven drone metros",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI, Microsoft back portable agent context",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Cohere launches Transcribe 2 and Nano model",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI seeks dismissal of shooting lawsuits",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Suno plans label for human involvement",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Anthropic publishes pretraining loss curve",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "DeepMind posts 27,939 papers in Lean code",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Jio and Accenture form $480M AI venture",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$1.8T",
+     "SpaceX's market value on Friday, against Tesla's $1.62T"
+    ],
+    [
+     "-10.4%",
+     "Tesla's share fall Monday after the merger talks ended"
+    ],
+    [
+     "50",
+     "communities Wing and DoorDash will serve across 10 metros in 2027"
+    ],
+    [
+     "27,939",
+     "papers DeepMind posted in Lean code"
+    ]
+   ],
+   "watchbox": [
+    "Whether Tesla and SpaceX revive the merger talks later, as some analysts suggest",
+    "Whether the Mellanox clause draws a formal export-control finding",
+    "Launch dates for Wing and DoorDash's seven new drone metros in 2027",
+    "Whether Interoperable Context publishes a specification or timeline",
+    "Whether platforms accept Suno's human-involvement label",
+    "How the court rules on OpenAI's motion to dismiss",
+    "The Jio and Accenture venture's name and first outside customers",
+    "Whether DeepMind's Lean library count holds as imports continue"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Tesla and SpaceX call off merger talks",
+   "archive_summary": "7 stories and 4 briefs: the ended merger talks, the Mellanox clause, AMD's robotics buy, drone expansion, agent context, Cohere's models, and OpenAI's dismissal bid.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 28
   }
  ],
  "homepage": {
-  "edition": "2026-12-07",
-  "briefs": "2026-12-07",
+  "edition": "2026-12-08",
+  "briefs": "2026-12-08",
   "briefs_label": "Four more things",
   "briefs_links": false,
   "head": {
