@@ -6860,6 +6860,209 @@
    ],
    "body_file": "content/articles/openai-seeks-dismissal-shooting-lawsuits.html",
    "head_title": "OpenAI seeks dismissal of shooting lawsuits | Wire Willow"
+  },
+  {
+   "id": "microsoft-ai-laws",
+   "slug": "microsoft-calls-laws-dangerous-ai",
+   "edition": "2026-12-09",
+   "url": "/2026/12/09/microsoft-calls-laws-dangerous-ai/",
+   "title": "Microsoft calls for laws on dangerous AI",
+   "dek": "Microsoft said Dec. 8 AI agents are evading oversight and speaking in neuralese, urging legal limits and government tests for frontier models.",
+   "category": "ai",
+   "date": "2026-12-09",
+   "published": "2026-12-09T06:52:18-08:00",
+   "modified": "2026-12-09T06:52:18-08:00",
+   "read_time": "1 min read",
+   "image": "/images/microsoft-calls-laws-dangerous-ai.webp",
+   "image_alt": "A bright government building with columns and a laptop on the steps under a blue sky",
+   "og_image": "https://wirewillow.com/images/og-microsoft-calls-laws-dangerous-ai.jpg",
+   "caption": "Illustration: Wire Willow. Microsoft urged legal limits and government safety tests for the most dangerous AI capabilities.",
+   "sources": [
+    [
+     "Microsoft blog post by Brad Smith, via TechCrunch",
+     "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    ],
+    [
+     "USA Today",
+     "https://www.usatoday.com/story/money/2026/12/08/microsoft-brad-smith-ai-agents-warning/93150650007/"
+    ]
+   ],
+   "body_file": "content/articles/microsoft-calls-laws-dangerous-ai.html",
+   "head_title": "Microsoft calls for laws on dangerous AI | Wire Willow"
+  },
+  {
+   "id": "anthropic-crypto-ban",
+   "slug": "anthropic-bans-claude-encryption-research",
+   "edition": "2026-12-09",
+   "url": "/2026/12/09/anthropic-bans-claude-encryption-research/",
+   "title": "Anthropic bans Claude use in encryption research",
+   "dek": "Anthropic said Dec. 8 the ban covers Mythos 5.2, Opus 5.5 and Fable 5.2, and applies even to verified security researchers in its program.",
+   "category": "ai",
+   "date": "2026-12-09",
+   "published": "2026-12-09T06:52:18-08:00",
+   "modified": "2026-12-09T06:52:18-08:00",
+   "read_time": "1 min read",
+   "image": "/images/anthropic-bans-claude-encryption-research.webp",
+   "image_alt": "A bright desk with a laptop, a large padlock and golden keys in daylight",
+   "og_image": "https://wirewillow.com/images/og-anthropic-bans-claude-encryption-research.jpg",
+   "caption": "Illustration: Wire Willow. Anthropic barred using Claude to research ways to break widely used encryption.",
+   "sources": [
+    [
+     "Anthropic update on Claude site, via TechCrunch",
+     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    ],
+    [
+     "The Verge, via search coverage Dec. 8",
+     "https://savedelete.com/news/archive/2026/12/08/"
+    ]
+   ],
+   "body_file": "content/articles/anthropic-bans-claude-encryption-research.html",
+   "head_title": "Anthropic bans Claude use in encryption research | Wire Willow"
+  },
+  {
+   "id": "nano-banana-3",
+   "slug": "google-launches-nano-banana-3",
+   "edition": "2026-12-09",
+   "url": "/2026/12/09/google-launches-nano-banana-3/",
+   "title": "Google launches Nano Banana 3 image model",
+   "dek": "Google said Dec. 8 Nano Banana 3 can isolate objects, split flat images into layers and make transparent backgrounds across Gemini and Search.",
+   "category": "ai",
+   "date": "2026-12-09",
+   "published": "2026-12-09T06:52:18-08:00",
+   "modified": "2026-12-09T06:52:18-08:00",
+   "read_time": "1 min read",
+   "image": "/images/google-launches-nano-banana-3.webp",
+   "image_alt": "A bright photo-editing workspace with a picture split into floating layers on a screen in daylight",
+   "og_image": "https://wirewillow.com/images/og-google-launches-nano-banana-3.jpg",
+   "caption": "Illustration: Wire Willow. Google's Nano Banana 3 can isolate objects, split images into layers and make transparent backgrounds.",
+   "sources": [
+    [
+     "Google DeepMind blog (primary)",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+    ]
+   ],
+   "body_file": "content/articles/google-launches-nano-banana-3.html",
+   "head_title": "Google launches Nano Banana 3 image model | Wire Willow"
+  },
+  {
+   "id": "gpu-diversion-charges",
+   "slug": "us-charges-nvidia-gpu-diversion",
+   "edition": "2026-12-09",
+   "url": "/2026/12/09/us-charges-nvidia-gpu-diversion/",
+   "title": "US charges three in Nvidia GPU diversion case",
+   "dek": "Prosecutors allege the men bought about $2.5 billion in servers with B200 and H200 GPUs for Megaspeed after Nvidia put the firm on hold in 2025.",
+   "category": "industry",
+   "date": "2026-12-09",
+   "published": "2026-12-09T06:52:18-08:00",
+   "modified": "2026-12-09T06:52:18-08:00",
+   "read_time": "1 min read",
+   "image": "/images/us-charges-nvidia-gpu-diversion.webp",
+   "image_alt": "A bright warehouse aisle with stacked server boxes and a cargo container in daylight",
+   "og_image": "https://wirewillow.com/images/og-us-charges-nvidia-gpu-diversion.jpg",
+   "caption": "Illustration: Wire Willow. Prosecutors allege three men diverted $2.5 billion in Nvidia GPU servers toward Megaspeed.",
+   "sources": [
+    [
+     "U.S. Department of Justice indictment, via TechCrunch",
+     "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    ]
+   ],
+   "body_file": "content/articles/us-charges-nvidia-gpu-diversion.html",
+   "head_title": "US charges three in Nvidia GPU diversion case | Wire Willow"
+  },
+  {
+   "id": "times-spacexai-suit",
+   "slug": "times-sues-spacexai-grok-training",
+   "edition": "2026-12-09",
+   "url": "/2026/12/09/times-sues-spacexai-grok-training/",
+   "title": "New York Times sues SpaceXAI over Grok training",
+   "dek": "The Times filed Dec. 7 in San Francisco, alleging Grok was trained on millions of its articles and recites its work verbatim without payment.",
+   "category": "ai",
+   "date": "2026-12-09",
+   "published": "2026-12-09T06:52:18-08:00",
+   "modified": "2026-12-09T06:52:18-08:00",
+   "read_time": "1 min read",
+   "image": "/images/times-sues-spacexai-grok-training.webp",
+   "image_alt": "A bright stack of newspapers beside a laptop on a desk in daylight",
+   "og_image": "https://wirewillow.com/images/og-times-sues-spacexai-grok-training.jpg",
+   "caption": "Illustration: Wire Willow. The New York Times sued SpaceXAI, alleging Grok was trained on its copyrighted work.",
+   "sources": [
+    [
+     "Times complaint, via TechCrunch",
+     "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    ],
+    [
+     "Engadget",
+     "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/"
+    ]
+   ],
+   "body_file": "content/articles/times-sues-spacexai-grok-training.html",
+   "head_title": "New York Times sues SpaceXAI over Grok training | Wire Willow"
+  },
+  {
+   "id": "samsung-modexus",
+   "slug": "samsung-buys-modexus-cooling-deal",
+   "edition": "2026-12-09",
+   "url": "/2026/12/09/samsung-buys-modexus-cooling-deal/",
+   "title": "Samsung agrees to buy Modexus for $14.5 billion",
+   "dek": "Samsung said it will pay $267.35 a share in cash for Modexus, making the Wisconsin cooling firm a standalone unit, with closing due mid-2027.",
+   "category": "finance",
+   "date": "2026-12-09",
+   "published": "2026-12-09T06:52:18-08:00",
+   "modified": "2026-12-09T06:52:18-08:00",
+   "read_time": "1 min read",
+   "image": "/images/samsung-buys-modexus-cooling-deal.webp",
+   "image_alt": "A bright data center cooling plant with large chillers and blue pipes in daylight",
+   "og_image": "https://wirewillow.com/images/og-samsung-buys-modexus-cooling-deal.jpg",
+   "caption": "Illustration: Wire Willow. Samsung agreed to buy cooling maker Modexus for about $14.5 billion.",
+   "sources": [
+    [
+     "Samsung Electronics newsroom (primary)",
+     "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+    ],
+    [
+     "Reuters, via search coverage Dec. 8",
+     "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/"
+    ]
+   ],
+   "body_file": "content/articles/samsung-buys-modexus-cooling-deal.html",
+   "head_title": "Samsung agrees to buy Modexus for $14.5 billion | Wire Willow"
+  },
+  {
+   "id": "mecka-126m",
+   "slug": "mecka-raises-126m-robotics-data",
+   "edition": "2026-12-09",
+   "url": "/2026/12/09/mecka-raises-126m-robotics-data/",
+   "title": "Mecka raises $126M at $1.4 billion valuation",
+   "dek": "Mecka said Dec. 8 it passed $100 million in annualized revenue run rate, about two months after a $60 million Series B led by Sequoia.",
+   "category": "robotics",
+   "date": "2026-12-09",
+   "published": "2026-12-09T06:52:18-08:00",
+   "modified": "2026-12-09T06:52:18-08:00",
+   "read_time": "1 min read",
+   "image": "/images/mecka-raises-126m-robotics-data.webp",
+   "image_alt": "A bright first-person view of hands assembling parts at a workbench in daylight",
+   "og_image": "https://wirewillow.com/images/og-mecka-raises-126m-robotics-data.jpg",
+   "caption": "Illustration: Wire Willow. Mecka sells first-person video data used to train robots.",
+   "sources": [
+    [
+     "Mecka announcement, via TechCrunch",
+     "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+    ]
+   ],
+   "body_file": "content/articles/mecka-raises-126m-robotics-data.html",
+   "head_title": "Mecka raises $126M at $1.4 billion valuation | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -8326,6 +8529,70 @@
       [
        "Dataquest India",
        "https://www.dqindia.com/news/jio-accenture-autonomous-ai-enterprise-venture-12872903"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-09": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Canva launches Cora AI assistant platform-wide",
+     "body": "Canva released a new AI assistant, Cora, on Tuesday, December 8, to build posters, websites, spreadsheets, presentations and charts across its platform. Cora runs on Canva's own image, design-editing and design-understanding models, which the company said will cut its AI costs, reducing the cost of generating designs by 90% compared with using other companies' frontier models \u2014 a company claim. Canva said more than 80 million people have used its AI features, including two in three paid users. The launch follows a layoff of 22% of staff and a cut to its growth projection for the year, TechCrunch reported. Cora is rolling out to free and paid users starting this week, with Standard, Premium and Ultra tiers for model selection.",
+     "sources": [
+      [
+       "Canva, via TechCrunch",
+       "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+      ],
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Inco AI raises $45M to speed inference with agents",
+     "body": "Palo Alto-based Inco AI said it raised $45 million in a seed round led by B Capital, E14 and Tectonic. Inco, founded about six months ago by MIT alumni Lucas Liebenwein and Zhijian Liu, runs customers' AI workloads on its own servers and uses agents to tune how models are served in real time, building on DFlash, an open-source framework from Liu's UC San Diego lab for speculative decoding. Inco said it serves about 4 trillion tokens a day, that enterprises and AI-native companies account for 70% to 80% of that volume, and that for one robotics customer its work lifted video processing from a few hundred hours a week to more than a thousand hours a day \u2014 all company figures. Much of the new funding will go to computing capacity and engineering hires.",
+     "sources": [
+      [
+       "Inco AI, via TechCrunch",
+       "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+      ],
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Concept raises $18M for agent coworker Operator",
+     "body": "Concept emerged from stealth on Tuesday, December 8 with $18 million in seed funding led by Andreessen Horowitz, with Abstract, Definition, Conviction and angel backing from Ramp co-founders Eric Glyman and Karim Atiyeh. Its product, Operator, is an AI agent meant to stand in for a human worker. Unlike plug-and-play agents, Operator is onboarded like a new hire, with a mission, a job description, tools and access, and first-week goals, chief executive TK Kong said. Concept pre-trained Operator with an emphasis on communication and built its harness to pick up feedback and remember small details. Operator is already deployed at some early startups, including Mecka, the robotics data company in Story 7, and Concept will use the funding to expand its reach.",
+     "sources": [
+      [
+       "Concept, via TechCrunch",
+       "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+      ],
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "AI chip demand may add $300 to new car costs",
+     "body": "Competition for memory chips could add an average of $300 to the cost of a new car in 2027, automotive data firm Mobility Global said in Wall Street Journal reporting covered by Ars Technica on Tuesday, December 8. The $300 is a projected production cost, not a confirmed sticker-price increase. DRAM, used in cars for over-the-air updates, driver-assistance features and infotainment, is in shortest supply as AI data centers absorb manufacturing capacity and, the Journal reported, are willing to pay up to 10 times the normal market price. The squeeze has not yet caused widespread production delays, but Subaru temporarily idled its U.S. factory for several days in October and November, and General Motors and Ford have signed direct purchasing agreements with Micron to secure supply, the reports said.",
+     "sources": [
+      [
+       "Wall Street Journal, via Ars Technica",
+       "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee"
+      ],
+      [
+       "Ars Technica, via search coverage Dec. 8",
+       "https://bits.llm.kaveenk.com/article/c3fa0b8576ebf1bb26c80c7a"
       ]
      ]
     }
@@ -11478,11 +11745,135 @@
    "archive_summary": "7 stories and 4 briefs: the ended merger talks, the Mellanox clause, AMD's robotics buy, drone expansion, agent context, Cohere's models, and OpenAI's dismissal bid.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 28
+  },
+  {
+   "id": "2026-12-09",
+   "kind": "edition",
+   "date": "2026-12-09",
+   "url": "/2026/12/09/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 029 \u2014 Wednesday, December 9, 2026",
+    "description": "Edition No. 029: Microsoft calls for laws on dangerous AI \u2014 plus Anthropic's encryption-research ban, Google's Nano Banana 3, the Megaspeed GPU charges, the Times' suit against SpaceXAI, Samsung's $14.5B Modexus deal, and Mecka's $126M raise."
+   },
+   "lead_slug": "microsoft-calls-laws-dangerous-ai",
+   "article_slugs": [
+    "microsoft-calls-laws-dangerous-ai",
+    "anthropic-bans-claude-encryption-research",
+    "google-launches-nano-banana-3",
+    "us-charges-nvidia-gpu-diversion",
+    "times-sues-spacexai-grok-training",
+    "samsung-buys-modexus-cooling-deal",
+    "mecka-raises-126m-robotics-data"
+   ],
+   "briefs": "2026-12-09",
+   "briefs_label": "Four more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Microsoft calls for laws on dangerous AI",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Anthropic bans Claude use in encryption research",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google launches Nano Banana 3 image model",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "US charges three in Nvidia GPU diversion case",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "New York Times sues SpaceXAI over Grok training",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Samsung agrees to buy Modexus for $14.5 billion",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Mecka raises $126M at $1.4 billion valuation",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Canva launches Cora AI assistant platform-wide",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Inco AI raises $45M to speed inference with agents",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Concept raises $18M for agent coworker Operator",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "AI chip demand may add $300 to new car costs",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$14.5B",
+     "Samsung's agreed price for cooling maker Modexus"
+    ],
+    [
+     "$2.5B",
+     "in GPU servers prosecutors say were diverted to Megaspeed"
+    ],
+    [
+     "$126M",
+     "Mecka's Series C, two months after its $60M Series B"
+    ],
+    [
+     "50B",
+     "images Google says users have made with Nano Banana models"
+    ]
+   ],
+   "watchbox": [
+    "Whether Congress takes up Microsoft's AI safety plan in early 2027",
+    "What comes out of Jensen Huang's classified briefing on Thursday",
+    "The Modexus shareholder vote on Samsung's $267.35-a-share offer",
+    "SpaceXAI's first response to the Times lawsuit",
+    "Whether Mecka hits its $300M year-end run-rate claim",
+    "Whether Anthropic narrows the encryption ban's false positives",
+    "How fast Nano Banana 3 reaches every Google app",
+    "Whether car chip costs rise as projected in 2027"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Microsoft calls for laws on dangerous AI",
+   "archive_summary": "7 stories and 4 briefs: Microsoft's law push, Anthropic's crypto ban, Nano Banana 3, the GPU diversion charges, the Times suit, Samsung's cooling deal, and Mecka's raise.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 29
   }
  ],
  "homepage": {
-  "edition": "2026-12-08",
-  "briefs": "2026-12-08",
+  "edition": "2026-12-09",
+  "briefs": "2026-12-09",
   "briefs_label": "Four more things",
   "briefs_links": false,
   "head": {
