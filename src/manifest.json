@@ -7063,6 +7063,209 @@
    ],
    "body_file": "content/articles/mecka-raises-126m-robotics-data.html",
    "head_title": "Mecka raises $126M at $1.4 billion valuation | Wire Willow"
+  },
+  {
+   "id": "nvidia-10q-huang-pay",
+   "slug": "nvidia-files-delayed-report-huang-pay",
+   "edition": "2026-12-10",
+   "url": "/2026/12/10/nvidia-files-delayed-report-huang-pay/",
+   "title": "Nvidia files delayed report, cuts Huang pay to $1",
+   "dek": "Nvidia filed its delayed 10-Q on Dec. 9, reporting $115.8 billion in revenue and cutting CEO Jensen Huang's salary to $1 through fiscal 2028.",
+   "category": "finance",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:36:44-08:00",
+   "modified": "2026-12-10T07:36:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/nvidia-files-delayed-report-huang-pay.webp",
+   "image_alt": "A bright office desk with a thick financial report and a calculator in daylight",
+   "og_image": "https://wirewillow.com/images/og-nvidia-files-delayed-report-huang-pay.jpg",
+   "caption": "Illustration: Wire Willow. Nvidia filed its delayed 10-Q and cut Jensen Huang's salary to $1 through fiscal 2028.",
+   "sources": [
+    [
+     "Nvidia SEC filings, via Reuters",
+     "https://www.reuters.com/business/finance/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-2026-12-09/"
+    ],
+    [
+     "Wall Street Journal",
+     "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899"
+    ]
+   ],
+   "body_file": "content/articles/nvidia-files-delayed-report-huang-pay.html",
+   "head_title": "Nvidia files delayed report, cuts Huang pay to $1 | Wire Willow"
+  },
+  {
+   "id": "rivian-uber-250m",
+   "slug": "rivian-point-point-uber-milestone",
+   "edition": "2026-12-10",
+   "url": "/2026/12/10/rivian-point-point-uber-milestone/",
+   "title": "Rivian driving feature unlocks $250M from Uber",
+   "dek": "Rivian said Dec. 9 its Point to Point hands-free feature met a testing milestone, unlocking $250 million from Uber in a deal worth up to $1.25 billion.",
+   "category": "industry",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:36:44-08:00",
+   "modified": "2026-12-10T07:36:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/rivian-point-point-uber-milestone.webp",
+   "image_alt": "A bright electric SUV driving on a sunny city street in daylight",
+   "og_image": "https://wirewillow.com/images/og-rivian-point-point-uber-milestone.jpg",
+   "caption": "Illustration: Wire Willow. Rivian's Point to Point hands-free feature unlocked a $250 million investment from Uber.",
+   "sources": [
+    [
+     "Rivian announcement at Autonomy &amp; AI Day, via TechCrunch",
+     "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
+    ],
+    [
+     "Dealroom",
+     "https://dealroom.co/news/180538-rivian-unlocks-250m-from-uber-with-tesla-fsd-rival/"
+    ]
+   ],
+   "body_file": "content/articles/rivian-point-point-uber-milestone.html",
+   "head_title": "Rivian driving feature unlocks $250M from Uber | Wire Willow"
+  },
+  {
+   "id": "gemini-agent-work",
+   "slug": "google-rolls-gemini-agent-work",
+   "edition": "2026-12-10",
+   "url": "/2026/12/10/google-rolls-gemini-agent-work/",
+   "title": "Google rolls out Gemini agent for work globally",
+   "dek": "Google said Dec. 9 its Gemini agent is rolling out globally in Workspace, with new Minis sub-agents that get their own email and Drive accounts.",
+   "category": "ai",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:36:44-08:00",
+   "modified": "2026-12-10T07:36:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/google-rolls-gemini-agent-work.webp",
+   "image_alt": "A bright office desk with a laptop and several small floating assistant cards in daylight",
+   "og_image": "https://wirewillow.com/images/og-google-rolls-gemini-agent-work.jpg",
+   "caption": "Illustration: Wire Willow. Google's Gemini agent for work is rolling out globally, with Minis that get their own accounts.",
+   "sources": [
+    [
+     "PYMNTS",
+     "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/"
+    ],
+    [
+     "Digital Trends",
+     "https://www.digitaltrends.com/computing/google-takes-on-muse-and-dots-with-gemini-minis-little-ai-coworkers-for-your-team/"
+    ]
+   ],
+   "body_file": "content/articles/google-rolls-gemini-agent-work.html",
+   "head_title": "Google rolls out Gemini agent for work globally | Wire Willow"
+  },
+  {
+   "id": "chatgpt-violence-warnings",
+   "slug": "openai-adds-chatgpt-violence-warnings",
+   "edition": "2026-12-10",
+   "url": "/2026/12/10/openai-adds-chatgpt-violence-warnings/",
+   "title": "OpenAI adds violence warnings to ChatGPT chats",
+   "dek": "OpenAI said Dec. 9 ChatGPT will warn users fixated on violence, end some chats and pause accounts for 24 hours, in work built with Moonshot.",
+   "category": "ai",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:36:44-08:00",
+   "modified": "2026-12-10T07:36:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/openai-adds-chatgpt-violence-warnings.webp",
+   "image_alt": "A bright phone on a desk showing a shield symbol in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-adds-chatgpt-violence-warnings.jpg",
+   "caption": "Illustration: Wire Willow. ChatGPT will warn users fixated on violence and can end chats or pause accounts.",
+   "sources": [
+    [
+     "OpenAI and Moonshot announcement, via Rocket News",
+     "https://rocketnews.com/2026/12/openai-says-chatgpt-has-new-interventions-for-conversations-involving-a-risk-of-violence-to-others/"
+    ],
+    [
+     "Engadget",
+     "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/"
+    ]
+   ],
+   "body_file": "content/articles/openai-adds-chatgpt-violence-warnings.html",
+   "head_title": "OpenAI adds violence warnings to ChatGPT chats | Wire Willow"
+  },
+  {
+   "id": "chatgpt-energy-use",
+   "slug": "openai-measures-chatgpt-energy-water",
+   "edition": "2026-12-10",
+   "url": "/2026/12/10/openai-measures-chatgpt-energy-water/",
+   "title": "OpenAI measures ChatGPT use at 0.33 watt-hours",
+   "dek": "OpenAI said Dec. 9 a median ChatGPT query used 0.33 watt-hours in July 2026, while the average was 2.9 watt-hours, pulled up by long jobs.",
+   "category": "ai",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:36:44-08:00",
+   "modified": "2026-12-10T07:36:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/openai-measures-chatgpt-energy-water.webp",
+   "image_alt": "A bright data center hall with a glowing power meter in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-measures-chatgpt-energy-water.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI measured a median ChatGPT query at 0.33 watt-hours in July 2026.",
+   "sources": [
+    [
+     "OpenAI report (primary)",
+     "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    ],
+    [
+     "Wired",
+     "https://www.wired.com/story/openai-power-users-water-and-energy-use"
+    ]
+   ],
+   "body_file": "content/articles/openai-measures-chatgpt-energy-water.html",
+   "head_title": "OpenAI measures ChatGPT use at 0.33 watt-hours | Wire Willow"
+  },
+  {
+   "id": "exa-500m",
+   "slug": "exa-raises-500m-agent-search",
+   "edition": "2026-12-10",
+   "url": "/2026/12/10/exa-raises-500m-agent-search/",
+   "title": "Exa raises $500M at $7 billion valuation",
+   "dek": "Exa said Dec. 9 it raised $500 million in a Series D led by Menlo Ventures, valuing the search service for AI agents at $7 billion.",
+   "category": "finance",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:36:44-08:00",
+   "modified": "2026-12-10T07:36:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/exa-raises-500m-agent-search.webp",
+   "image_alt": "A bright magnifying glass over a glowing network of connected nodes in daylight",
+   "og_image": "https://wirewillow.com/images/og-exa-raises-500m-agent-search.jpg",
+   "caption": "Illustration: Wire Willow. Exa, a search service built for AI agents, raised $500 million at a $7 billion valuation.",
+   "sources": [
+    [
+     "Fortune",
+     "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+    ]
+   ],
+   "body_file": "content/articles/exa-raises-500m-agent-search.html",
+   "head_title": "Exa raises $500M at $7 billion valuation | Wire Willow"
+  },
+  {
+   "id": "reflection-rm1",
+   "slug": "reflection-robotics-unveils-rm1-model",
+   "edition": "2026-12-10",
+   "url": "/2026/12/10/reflection-robotics-unveils-rm1-model/",
+   "title": "Reflection Robotics unveils RM-1 factory model",
+   "dek": "Reflection Robotics revealed RM-1 on Dec. 9, saying the model learns sorting and fastening from a brief demo for existing factory arms.",
+   "category": "robotics",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:36:44-08:00",
+   "modified": "2026-12-10T07:36:44-08:00",
+   "read_time": "1 min read",
+   "image": "/images/reflection-robotics-unveils-rm1-model.webp",
+   "image_alt": "A bright factory robot arm fastening screws into a circuit board in daylight",
+   "og_image": "https://wirewillow.com/images/og-reflection-robotics-unveils-rm1-model.jpg",
+   "caption": "Illustration: Wire Willow. Reflection Robotics' RM-1 model learns factory tasks from a brief demonstration.",
+   "sources": [
+    [
+     "Reflection Robotics, via TechCrunch",
+     "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+    ],
+    [
+     "SiliconANGLE",
+     "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/"
+    ]
+   ],
+   "body_file": "content/articles/reflection-robotics-unveils-rm1-model.html",
+   "head_title": "Reflection Robotics unveils RM-1 factory model | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -8593,6 +8796,70 @@
       [
        "Ars Technica, via search coverage Dec. 8",
        "https://bits.llm.kaveenk.com/article/c3fa0b8576ebf1bb26c80c7a"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-10": {
+   "briefs": [
+    {
+     "eyebrow": "Robotics",
+     "title": "World Mechanics launches with $30M for robot AI",
+     "body": "World Mechanics launched on Wednesday, December 9 with $30 million in pre-seed funding led by Andreessen Horowitz, with Radical Ventures, Laude Ventures, Toyota Ventures, Samsung NEXT and others taking part, the company said. The San Francisco lab, founded this year as a public benefit corporation by Sonia Joseph, Constantin Venhoff and Ananya Kachru, builds interpretability tools for AI models that operate in the physical world \u2014 inspecting a model's internal signals to debug it and check its behavior, rather than judging only its outputs. Joseph told TechCrunch that many physical features that matter have no language to describe them, so they stay inside the network. The company said it is working with design partners in security, healthcare and aerospace; that work is at an early, design-partner stage, not a shipped product claim.",
+     "sources": [
+      [
+       "World Mechanics launch release (primary)",
+       "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html"
+      ],
+      [
+       "Dealroom",
+       "https://dealroom.co/news/180490-world-mechanics-launches-with-30m-to-make-physical-ai-interpretable/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "UK probes Meta over WhatsApp AI agent blocks",
+     "body": "Britain's Competition and Markets Authority opened an investigation on Wednesday, December 9 into whether Meta broke competition law by preventing third-party AI agents from reaching users through WhatsApp, including by withdrawing access some agents previously had. The CMA said Meta brought its own agent, Muse, to WhatsApp in the UK in November and placed it prominently. The regulator said it is minded to impose interim measures that would require Meta to let rival agents operate on WhatsApp while the investigation runs, after hearing from Meta and affected third parties. No decision has been made that Meta broke the law; this is an investigation, not a finding. A Meta spokesperson told Engadget there is no reason for the CMA to intervene in the WhatsApp Business API, and that people have many other ways to reach AI services.",
+     "sources": [
+      [
+       "UK Competition and Markets Authority statement (primary), via Engadget",
+       "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
+      ],
+      [
+       "Reuters",
+       "https://www.reuters.com/world/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-2026-12-09/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Pew finds Americans more negative on AI in 2026",
+     "body": "The Pew Research Center said on Wednesday, December 9 that Americans grew more negative about AI in 2026 across every area it asked about. Pew surveyed 5,273 U.S. adults from October 12 to 18, 2026. The share expecting AI to harm the environment over the next 20 years rose from 25% in 2024 to 52%; the share expecting harm to K-12 education rose from 34% to 51%. Some 72% said AI is advancing too quickly, up from 63% in February, and only 2% said it is moving too slowly. Adults under 30 drove much of the shift: among 18- to 29-year-olds, the share expecting environmental harm rose from 27% to 74%. Medical care was the only area where more people expected AI to help than to hurt. The poll measures expectations, not measured effects of AI.",
+     "sources": [
+      [
+       "Pew Research Center (primary)",
+       "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+      ],
+      [
+       "Engadget",
+       "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Finance",
+     "title": "Polymarket sues Utah over prediction market ban",
+     "body": "Polymarket US, the federally regulated exchange run by QCX LLC, sued Utah in federal court, in a complaint filed December 8 and reported December 9. The suit is a complaint; its claims are allegations, and Utah had not answered in the coverage reviewed. Polymarket argues that the probabilities it publishes are protected speech, that it acts as a publisher compiling trades into a collective judgment, and that the trades themselves are protected because the published probabilities cannot exist without them. It also argues Utah's gambling law is unconstitutionally vague as applied to it and that federal commodities law preempts the state law. Utah has taken a hard line against prediction markets, including a suit against rival Kalshi under the state constitution's gambling ban, Wired reported. Kevin Goldberg of the Freedom Forum told Wired that because the suit centers on election markets, which get the strongest speech protection, the argument may have a path, while noting it will strike many readers as far-fetched.",
+     "sources": [
+      [
+       "Polymarket US complaint, QCX LLC v. Brown, filed Dec. 8, via Wired",
+       "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned"
+      ],
+      [
+       "Engadget",
+       "https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/"
       ]
      ]
     }
@@ -11869,11 +12136,135 @@
    "archive_summary": "7 stories and 4 briefs: Microsoft's law push, Anthropic's crypto ban, Nano Banana 3, the GPU diversion charges, the Times suit, Samsung's cooling deal, and Mecka's raise.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 29
+  },
+  {
+   "id": "2026-12-10",
+   "kind": "edition",
+   "date": "2026-12-10",
+   "url": "/2026/12/10/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 030 \u2014 Thursday, December 10, 2026",
+    "description": "Edition No. 030: Nvidia files its delayed report and cuts Huang's pay to $1 \u2014 plus Rivian's Uber milestone, Google's Gemini agent rollout, OpenAI's violence warnings and energy figures, Exa's $500M raise, and Reflection Robotics' RM-1."
+   },
+   "lead_slug": "nvidia-files-delayed-report-huang-pay",
+   "article_slugs": [
+    "nvidia-files-delayed-report-huang-pay",
+    "rivian-point-point-uber-milestone",
+    "google-rolls-gemini-agent-work",
+    "openai-adds-chatgpt-violence-warnings",
+    "openai-measures-chatgpt-energy-water",
+    "exa-raises-500m-agent-search",
+    "reflection-robotics-unveils-rm1-model"
+   ],
+   "briefs": "2026-12-10",
+   "briefs_label": "Four more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "TECH FINANCE",
+     "Nvidia files delayed report, cuts Huang pay to $1",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Rivian driving feature unlocks $250M from Uber",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google rolls out Gemini agent for work globally",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI adds violence warnings to ChatGPT chats",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI measures ChatGPT use at 0.33 watt-hours",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Exa raises $500M at $7 billion valuation",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Reflection Robotics unveils RM-1 factory model",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "World Mechanics launches with $30M for robot AI",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "UK probes Meta over WhatsApp AI agent blocks",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Pew finds Americans more negative on AI in 2026",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Polymarket sues Utah over prediction market ban",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$115.8B",
+     "Nvidia's quarterly revenue in the delayed 10-Q"
+    ],
+    [
+     "$1",
+     "Jensen Huang's salary through fiscal 2028"
+    ],
+    [
+     "0.33",
+     "watt-hours for a median ChatGPT query, per OpenAI"
+    ],
+    [
+     "$500M",
+     "Exa's Series D at a $7 billion valuation"
+    ]
+   ],
+   "watchbox": [
+    "What comes out of Jensen Huang's classified briefing today",
+    "Whether Nvidia's disclosure-control fixes hold next quarter",
+    "Rivian's early-access Point to Point launch next week",
+    "OpenAI's first Community Safety Report in early 2027",
+    "The CMA's interim-measures call on Meta and WhatsApp",
+    "Utah's answer to the Polymarket speech lawsuit",
+    "Whether Exa's agent search keeps its growth pace",
+    "RM-1's first named manufacturer deployment"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Nvidia files delayed report, cuts Huang pay to $1",
+   "archive_summary": "7 stories and 4 briefs: Nvidia's 10-Q and Huang's $1 salary, Rivian's Uber milestone, Google's agent rollout, OpenAI's warnings and energy study, Exa's raise, and RM-1.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 30
   }
  ],
  "homepage": {
-  "edition": "2026-12-09",
-  "briefs": "2026-12-09",
+  "edition": "2026-12-10",
+  "briefs": "2026-12-10",
   "briefs_label": "Four more things",
   "briefs_links": false,
   "head": {
