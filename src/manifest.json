@@ -7266,6 +7266,209 @@
    ],
    "body_file": "content/articles/reflection-robotics-unveils-rm1-model.html",
    "head_title": "Reflection Robotics unveils RM-1 factory model | Wire Willow"
+  },
+  {
+   "id": "nvidia-ownership-plan",
+   "slug": "nvidia-keeps-ownership-chip-diversion",
+   "edition": "2026-12-11",
+   "url": "/2026/12/11/nvidia-keeps-ownership-chip-diversion/",
+   "title": "Nvidia keeps ownership in plan to stop chip diversion",
+   "dek": "Jensen Huang told a House panel Dec. 10 Nvidia will supply full systems, keep ownership, inspect sites and require end-user disclosure.",
+   "category": "industry",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:29:16-08:00",
+   "modified": "2026-12-11T07:29:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/nvidia-keeps-ownership-chip-diversion.webp",
+   "image_alt": "A bright data center hall with rows of large computer systems in daylight",
+   "og_image": "https://wirewillow.com/images/og-nvidia-keeps-ownership-chip-diversion.jpg",
+   "caption": "Illustration: Wire Willow. Nvidia will keep ownership of the AI systems it supplies to regional cloud providers.",
+   "sources": [
+    [
+     "Jensen Huang's prepared remarks for a closed-door House Intelligence Committee briefing, via TechCrunch",
+     "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    ],
+    [
+     "Wall Street Journal",
+     "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/nvidia-makes-business-model-change-to-address-chip-diversion-a8VuFwgh19KiRlUc0mCK"
+    ]
+   ],
+   "body_file": "content/articles/nvidia-keeps-ownership-chip-diversion.html",
+   "head_title": "Nvidia keeps ownership in plan to stop chip diversion | Wire Willow"
+  },
+  {
+   "id": "nscale-pause",
+   "slug": "nscale-pauses-anthropic-campus-financing",
+   "edition": "2026-12-11",
+   "url": "/2026/12/11/nscale-pauses-anthropic-campus-financing/",
+   "title": "Nscale pauses Anthropic campus as financing lags",
+   "dek": "Nscale said Dec. 9 it is ramping down work at the West Virginia Monarch campus, where Anthropic agreed to spend up to $45 billion on capacity.",
+   "category": "finance",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:29:16-08:00",
+   "modified": "2026-12-11T07:29:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/nscale-pauses-anthropic-campus-financing.webp",
+   "image_alt": "A bright half-built data center campus with idle cranes in daylight",
+   "og_image": "https://wirewillow.com/images/og-nscale-pauses-anthropic-campus-financing.jpg",
+   "caption": "Illustration: Wire Willow. Nscale is pausing work at the Monarch campus in West Virginia while financing closes.",
+   "sources": [
+    [
+     "Nscale statement on the Monarch Compute Campus project page, via TechCrunch",
+     "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    ],
+    [
+     "Wall Street Journal",
+     "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c"
+    ]
+   ],
+   "body_file": "content/articles/nscale-pauses-anthropic-campus-financing.html",
+   "head_title": "Nscale pauses Anthropic campus as financing lags | Wire Willow"
+  },
+  {
+   "id": "rogo-400m",
+   "slug": "rogo-raises-400m-finance-ai",
+   "edition": "2026-12-11",
+   "url": "/2026/12/11/rogo-raises-400m-finance-ai/",
+   "title": "Rogo raises $400M at $3.75 billion valuation",
+   "dek": "Rogo said Dec. 10 it raised a $400 million Series E co-led by Bessemer and General Catalyst, and passed $100 million in annual recurring revenue.",
+   "category": "finance",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:29:16-08:00",
+   "modified": "2026-12-11T07:29:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/rogo-raises-400m-finance-ai.webp",
+   "image_alt": "A bright modern finance office with glass walls and a skyline view in daylight",
+   "og_image": "https://wirewillow.com/images/og-rogo-raises-400m-finance-ai.jpg",
+   "caption": "Illustration: Wire Willow. Rogo raised $400 million at a $3.75 billion valuation for its finance AI tools.",
+   "sources": [
+    [
+     "Rogo announcement",
+     "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    ]
+   ],
+   "body_file": "content/articles/rogo-raises-400m-finance-ai.html",
+   "head_title": "Rogo raises $400M at $3.75 billion valuation | Wire Willow"
+  },
+  {
+   "id": "conduct-100m",
+   "slug": "conduct-raises-100m-enterprise-software",
+   "edition": "2026-12-11",
+   "url": "/2026/12/11/conduct-raises-100m-enterprise-software/",
+   "title": "Conduct raises $100M at $1.35 billion valuation",
+   "dek": "Conduct said Dec. 10 it raised $100 million led by Iconiq, valuing the ex-Palantir team's enterprise software analysis startup at $1.35 billion.",
+   "category": "finance",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:29:16-08:00",
+   "modified": "2026-12-11T07:29:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/conduct-raises-100m-enterprise-software.webp",
+   "image_alt": "A bright office wall with a glowing map of connected systems in daylight",
+   "og_image": "https://wirewillow.com/images/og-conduct-raises-100m-enterprise-software.jpg",
+   "caption": "Illustration: Wire Willow. Conduct maps enterprise software systems before companies change them.",
+   "sources": [
+    [
+     "Conduct announcement, via GlobeNewswire",
+     "https://www.globenewswire.com/news-release/2026/12/10/3419401/0/en/conduct-raises-100-million-at-a-1-35-billion-valuation.html"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    ]
+   ],
+   "body_file": "content/articles/conduct-raises-100m-enterprise-software.html",
+   "head_title": "Conduct raises $100M at $1.35 billion valuation | Wire Willow"
+  },
+  {
+   "id": "runlayer-90m",
+   "slug": "runlayer-raises-90m-agent-security",
+   "edition": "2026-12-11",
+   "url": "/2026/12/11/runlayer-raises-90m-agent-security/",
+   "title": "Runlayer raises $90M for AI agent security",
+   "dek": "Runlayer said Dec. 10 it raised a $90 million Series B at an $850 million valuation, led by Iconiq, with Satya Nadella among the angel investors.",
+   "category": "ai",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:29:16-08:00",
+   "modified": "2026-12-11T07:29:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/runlayer-raises-90m-agent-security.webp",
+   "image_alt": "A bright modern office lobby with a glowing shield above a turnstile in daylight",
+   "og_image": "https://wirewillow.com/images/og-runlayer-raises-90m-agent-security.jpg",
+   "caption": "Illustration: Wire Willow. Runlayer adds security and governance to the connections companies open to AI agents.",
+   "sources": [
+    [
+     "Runlayer, via TechCrunch",
+     "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    ],
+    [
+     "SiliconANGLE",
+     "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/"
+    ]
+   ],
+   "body_file": "content/articles/runlayer-raises-90m-agent-security.html",
+   "head_title": "Runlayer raises $90M for AI agent security | Wire Willow"
+  },
+  {
+   "id": "rocket-money-ftc",
+   "slug": "rocket-money-pays-ftc-settlement",
+   "edition": "2026-12-11",
+   "url": "/2026/12/11/rocket-money-pays-ftc-settlement/",
+   "title": "Rocket Money pays $27.5M to settle FTC claims",
+   "dek": "Rocket Money agreed Dec. 10 to pay $27.5 million to settle FTC and five-state claims that it overstated subscription savings and hid cancellation.",
+   "category": "finance",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:29:16-08:00",
+   "modified": "2026-12-11T07:29:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/rocket-money-pays-ftc-settlement.webp",
+   "image_alt": "A bright desk with a smartphone, a calculator and paper bills in daylight",
+   "og_image": "https://wirewillow.com/images/og-rocket-money-pays-ftc-settlement.jpg",
+   "caption": "Illustration: Wire Willow. Rocket Money agreed to pay $27.5 million to settle FTC and state claims.",
+   "sources": [
+    [
+     "FTC press release",
+     "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
+    ]
+   ],
+   "body_file": "content/articles/rocket-money-pays-ftc-settlement.html",
+   "head_title": "Rocket Money pays $27.5M to settle FTC claims | Wire Willow"
+  },
+  {
+   "id": "google-engineer-quits",
+   "slug": "google-engineer-quits-ai-pace",
+   "edition": "2026-12-11",
+   "url": "/2026/12/11/google-engineer-quits-ai-pace/",
+   "title": "Google engineer quits over AI pace and weapons work",
+   "dek": "Jeff Klingner, a Google engineer for 14 years, resigned publicly Dec. 10, citing AI for autonomous weapons and what he called a reckless pace.",
+   "category": "ai",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:29:16-08:00",
+   "modified": "2026-12-11T07:29:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/google-engineer-quits-ai-pace.webp",
+   "image_alt": "A bright empty office desk with a closed laptop and an envelope in daylight",
+   "og_image": "https://wirewillow.com/images/og-google-engineer-quits-ai-pace.jpg",
+   "caption": "Illustration: Wire Willow. A Google engineer of 14 years resigned publicly over AI weapons work and pace.",
+   "sources": [
+    [
+     "Jeff Klingner's public resignation letter",
+     "https://whyileftgoogle.ai"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    ]
+   ],
+   "body_file": "content/articles/google-engineer-quits-ai-pace.html",
+   "head_title": "Google engineer quits over AI pace and weapons work | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -8860,6 +9063,55 @@
       [
        "Engadget",
        "https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-11": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Meta cuts Instinct from WhatsApp in US on Dec. 14",
+     "body": "Meta will restrict how personal AI assistants can use WhatsApp starting Monday, December 14, Instinct founder Noah Shinn said on December 10. Instinct, a personal assistant agent, will stop working on WhatsApp in the United States and most other countries, and will remain available there only in Europe, Brazil and Turkey, Shinn said. A Meta spokesperson told Engadget that general purpose AI assistants are not permitted to use the WhatsApp Business API. This follows the UK competition probe in Brief B2 of Edition 030 (opened December 9); no regulator has found Meta broke the law in this matter. The same week, Instinct added Google Messages with RCS support in the U.S., in a partnership with Google, so the agent now works in the default messaging apps on both iPhone and Android, the company said. Users keep the same memory, connected accounts and tasks when they move between apps, Instinct said.",
+     "sources": [
+      [
+       "Noah Shinn post on X, via Storyboard18",
+       "https://www.storyboard18.com/digital/meta-blocks-rival-ai-assistant-instinct-on-whatsapp-as-muse-expands-globally-ws-kl-116549.htm"
+      ],
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Tech Industry",
+     "title": "Amazon plans mobile Alexa gadgets from 2027",
+     "body": "Amazon will start releasing mobile AI gadgets in 2027, devices chief Panos Panay said on Bloomberg's Power On podcast on Thursday, December 10. Panay, who runs devices and services, said Amazon is testing several form factors rather than betting on one product, and he left smart glasses open without confirming a successor to the Echo Frames last updated in 2023. He did not confirm a smartphone; these are plans, with no named product, price or exact launch date. Panay said a personal device needs a deeper understanding of its owner, including information from email, than a shared home speaker used for quick requests, and that Amazon wants Alexa's reasoning and task-completion abilities in the devices people carry. Between 2027 and 2029 he expects Alexa to get better at anticipating what a user needs and offering help before being asked, which is his forecast, not a shipped feature.",
+     "sources": [
+      [
+       "Panos Panay interview on Bloomberg's Power On podcast, via PYMNTS",
+       "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-plans-mobile-devices-for-alexa-agent-starting-in-2027/"
+      ],
+      [
+       "MacRumors",
+       "https://www.macrumors.com/2026/12/10/amazon-planning-devices-powered-by-alexa/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Google launches Gemini Transcribe models for audio",
+     "body": "Google DeepMind launched two speech-to-text models on Thursday, December 10: Gemini Transcribe 1 for recorded audio and Gemini Transcribe Live 1 for real-time streams. Transcribe 1 handles recordings up to 8 hours in one request, returns word-level timestamps, supports 93 languages and can separate up to 8 speakers in recordings under 15 minutes, Google said. Transcribe Live 1 supports 88 languages and is built for voice agents and noisy phone calls, including compressed phone audio. Both accept up to 1,000 custom vocabulary terms per request. Google said Transcribe 1 posts a 2.2% word error rate on Artificial Analysis benchmarks, down from 2.6% for its predecessor, and processes recorded audio about 30% faster; those accuracy figures are Google's readings of external benchmarks, labeled as such. The models are available through the Gemini API and Google AI Studio, and inside the Gemini app and YouTube captions, Google said.",
+     "sources": [
+      [
+       "Google DeepMind announcement, via Dataconomy",
+       "https://dataconomy.com/2026/12/11/google-launches-gemini-transcription-models-for-live-and/"
+      ],
+      [
+       "AI on Pulse",
+       "https://www.aionpulse.com/news/article/01M9GFNQSXCN34X82AKB1MEX6V/"
       ]
      ]
     }
@@ -12260,12 +12512,134 @@
    "archive_summary": "7 stories and 4 briefs: Nvidia's 10-Q and Huang's $1 salary, Rivian's Uber milestone, Google's agent rollout, OpenAI's warnings and energy study, Exa's raise, and RM-1.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 30
+  },
+  {
+   "id": "2026-12-11",
+   "kind": "edition",
+   "date": "2026-12-11",
+   "url": "/2026/12/11/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 031 \u2014 Friday, December 11, 2026",
+    "description": "Edition No. 031: Nvidia keeps ownership of its AI systems to stop chip diversion \u2014 plus Nscale's paused Anthropic campus, Rogo's $400M raise, Conduct, Runlayer, Rocket Money's FTC settlement, and a Google engineer's resignation."
+   },
+   "lead_slug": "nvidia-keeps-ownership-chip-diversion",
+   "article_slugs": [
+    "nvidia-keeps-ownership-chip-diversion",
+    "nscale-pauses-anthropic-campus-financing",
+    "rogo-raises-400m-finance-ai",
+    "conduct-raises-100m-enterprise-software",
+    "runlayer-raises-90m-agent-security",
+    "rocket-money-pays-ftc-settlement",
+    "google-engineer-quits-ai-pace"
+   ],
+   "briefs": "2026-12-11",
+   "briefs_label": "Three more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "TECH INDUSTRY",
+     "Nvidia keeps ownership in plan to stop chip diversion",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Nscale pauses Anthropic campus as financing lags",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Rogo raises $400M at $3.75 billion valuation",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Conduct raises $100M at $1.35 billion valuation",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Runlayer raises $90M for AI agent security",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Rocket Money pays $27.5M to settle FTC claims",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google engineer quits over AI pace and weapons work",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Meta cuts Instinct from WhatsApp in US on Dec. 14",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Amazon plans mobile Alexa gadgets from 2027",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google launches Gemini Transcribe models for audio",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Huang due back before Congress in January",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$45B",
+     "Anthropic's spending commitment at the Monarch campus"
+    ],
+    [
+     "$400M",
+     "Rogo's Series E at a $3.75 billion valuation"
+    ],
+    [
+     "$100M",
+     "Conduct's raise at a $1.35 billion valuation"
+    ],
+    [
+     "$27.5M",
+     "Rocket Money's FTC and five-state settlement"
+    ]
+   ],
+   "watchbox": [
+    "Whether Nvidia's ownership framework survives January questioning",
+    "Nscale's financing close, promised for the first quarter of 2027",
+    "The court's decision on the Rocket Money settlement",
+    "Meta's WhatsApp cutoff for rival assistants on December 14",
+    "Amazon's first named mobile Alexa device",
+    "Runlayer's first named enterprise deployment"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Nvidia keeps ownership in plan to stop chip diversion",
+   "archive_summary": "7 stories and 3 briefs: Nvidia's ownership plan, Nscale's pause, Rogo and Conduct raises, Runlayer, Rocket Money's settlement, and a Google resignation.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 31
   }
  ],
  "homepage": {
-  "edition": "2026-12-10",
-  "briefs": "2026-12-10",
-  "briefs_label": "Four more things",
+  "edition": "2026-12-11",
+  "briefs": "2026-12-11",
+  "briefs_label": "Three more things",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
