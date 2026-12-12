@@ -7469,6 +7469,213 @@
    ],
    "body_file": "content/articles/google-engineer-quits-ai-pace.html",
    "head_title": "Google engineer quits over AI pace and weapons work | Wire Willow"
+  },
+  {
+   "id": "gpt-astra-video",
+   "slug": "openai-launches-gpt-astra-video",
+   "edition": "2026-12-12",
+   "url": "/2026/12/12/openai-launches-gpt-astra-video/",
+   "title": "OpenAI launches GPT-6.3 Astra with native video",
+   "dek": "OpenAI said Dec. 11 GPT-6.3 Astra perceives audio and video directly, works in persistent mode for over 24 hours, and keeps API prices unchanged.",
+   "category": "ai",
+   "date": "2026-12-12",
+   "published": "2026-12-12T06:05:16-08:00",
+   "modified": "2026-12-12T06:05:16-08:00",
+   "read_time": "2 min read",
+   "image": "/images/openai-launches-gpt-astra-video.webp",
+   "image_alt": "A bright living room with a large screen showing a tennis rally in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-launches-gpt-astra-video.jpg",
+   "caption": "Illustration: Wire Willow. GPT-6.3 Astra perceives audio and video directly and can work one task for over 24 hours.",
+   "sources": [
+    [
+     "OpenAI announcement, via MacRumors",
+     "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+    ],
+    [
+     "SiliconANGLE",
+     "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/"
+    ]
+   ],
+   "body_file": "content/articles/openai-launches-gpt-astra-video.html",
+   "head_title": "OpenAI launches GPT-6.3 Astra with native video | Wire Willow"
+  },
+  {
+   "id": "anthropic-shares-kids",
+   "slug": "anthropic-founder-gives-shares-kids",
+   "edition": "2026-12-12",
+   "url": "/2026/12/12/anthropic-founder-gives-shares-kids/",
+   "title": "Anthropic founder gives shares to 20 million kids",
+   "dek": "Tom Brown said Dec. 11 he and his wife will give one personal Anthropic share to each U.S. child born 2022 through 2026, worth about $2.4 billion.",
+   "category": "finance",
+   "date": "2026-12-12",
+   "published": "2026-12-12T06:05:16-08:00",
+   "modified": "2026-12-12T06:05:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/anthropic-founder-gives-shares-kids.webp",
+   "image_alt": "A bright piggy bank and a gift box on a desk in daylight",
+   "og_image": "https://wirewillow.com/images/og-anthropic-founder-gives-shares-kids.jpg",
+   "caption": "Illustration: Wire Willow. Anthropic co-founder Tom Brown pledged one share to each U.S. child born from 2022 through 2026.",
+   "sources": [
+    [
+     "Tom Brown post on X, via TechCrunch",
+     "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+    ],
+    [
+     "MarketWatch",
+     "https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258"
+    ],
+    [
+     "Stock Analysis",
+     "https://stockanalysis.com/stocks/ant/history/"
+    ]
+   ],
+   "body_file": "content/articles/anthropic-founder-gives-shares-kids.html",
+   "head_title": "Anthropic founder gives shares to 20 million kids | Wire Willow"
+  },
+  {
+   "id": "karman-320m",
+   "slug": "karman-raises-320m-data-center-cooling",
+   "edition": "2026-12-12",
+   "url": "/2026/12/12/karman-raises-320m-data-center-cooling/",
+   "title": "Karman raises $320M to cool AI data centers",
+   "dek": "Karman said Dec. 11 it raised $320 million at a $1.6 billion valuation to build its Torrance factory and ship water-free cooling units in summer 2027.",
+   "category": "finance",
+   "date": "2026-12-12",
+   "published": "2026-12-12T06:05:16-08:00",
+   "modified": "2026-12-12T06:05:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/karman-raises-320m-data-center-cooling.webp",
+   "image_alt": "A bright industrial cooling unit with large pipes in a factory in daylight",
+   "og_image": "https://wirewillow.com/images/og-karman-raises-320m-data-center-cooling.jpg",
+   "caption": "Illustration: Wire Willow. Karman's heat processing units cool data centers without water.",
+   "sources": [
+    [
+     "Karman Industries announcement, Dec. 11 (primary, GlobeNewswire), via VCA Online",
+     "https://www.vcaonline.com/news/2026121102/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    ]
+   ],
+   "body_file": "content/articles/karman-raises-320m-data-center-cooling.html",
+   "head_title": "Karman raises $320M to cool AI data centers | Wire Willow"
+  },
+  {
+   "id": "spacex-colossus-wall",
+   "slug": "spacex-plans-wall-colossus-plant",
+   "edition": "2026-12-12",
+   "url": "/2026/12/12/spacex-plans-wall-colossus-plant/",
+   "title": "SpaceX plans 64-foot wall at Colossus plant",
+   "dek": "Southaven mayor Darren Musselwhite said a 64-foot wall around the power plant for SpaceX Colossus 2 should be working by the end of January.",
+   "category": "industry",
+   "date": "2026-12-12",
+   "published": "2026-12-12T06:05:16-08:00",
+   "modified": "2026-12-12T06:05:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/spacex-plans-wall-colossus-plant.webp",
+   "image_alt": "A bright tall concrete wall beside industrial turbines in daylight",
+   "og_image": "https://wirewillow.com/images/og-spacex-plans-wall-colossus-plant.jpg",
+   "caption": "Illustration: Wire Willow. SpaceX plans a 64-foot wall around the Southaven power plant feeding Colossus 2.",
+   "sources": [
+    [
+     "Southaven Mayor Darren Musselwhite, via Fox13 Memphis, reported by TechCrunch",
+     "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    ],
+    [
+     "Wall Street Journal, via USA Today",
+     "https://www.usatoday.com/story/graphics/2026/12/11/musk-plans-64-foot-wall-for-data-center/93190322007/"
+    ]
+   ],
+   "body_file": "content/articles/spacex-plans-wall-colossus-plant.html",
+   "head_title": "SpaceX plans 64-foot wall at Colossus plant | Wire Willow"
+  },
+  {
+   "id": "huang-hearing-reaction",
+   "slug": "lawmakers-leave-huang-hearing-concerned",
+   "edition": "2026-12-12",
+   "url": "/2026/12/12/lawmakers-leave-huang-hearing-concerned/",
+   "title": "Lawmakers leave Huang hearing still concerned",
+   "dek": "Lawmakers said Dec. 11 they left Huang classified House hearing more concerned, and the Journal reported a wider probe of Commerce export controls.",
+   "category": "industry",
+   "date": "2026-12-12",
+   "published": "2026-12-12T06:05:16-08:00",
+   "modified": "2026-12-12T06:05:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/lawmakers-leave-huang-hearing-concerned.webp",
+   "image_alt": "A bright government building steps with press microphones in daylight",
+   "og_image": "https://wirewillow.com/images/og-lawmakers-leave-huang-hearing-concerned.jpg",
+   "caption": "Illustration: Wire Willow. Lawmakers left Jensen Huang's classified hearing saying they were not reassured.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+    ],
+    [
+     "Wall Street Journal",
+     "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679"
+    ]
+   ],
+   "body_file": "content/articles/lawmakers-leave-huang-hearing-concerned.html",
+   "head_title": "Lawmakers leave Huang hearing still concerned | Wire Willow"
+  },
+  {
+   "id": "matic-droid",
+   "slug": "matic-teases-droid-robot-arms",
+   "edition": "2026-12-12",
+   "url": "/2026/12/12/matic-teases-droid-robot-arms/",
+   "title": "Matic teases Droid robot with arms to tidy homes",
+   "dek": "Matic said its Droid robot, about the size of a small child, will tidy toys and clutter, with a CES debut in January and a full reveal in spring 2027.",
+   "category": "robotics",
+   "date": "2026-12-12",
+   "published": "2026-12-12T06:05:16-08:00",
+   "modified": "2026-12-12T06:05:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/matic-teases-droid-robot-arms.webp",
+   "image_alt": "A bright small white home robot with two arms in a living room in daylight",
+   "og_image": "https://wirewillow.com/images/og-matic-teases-droid-robot-arms.jpg",
+   "caption": "Illustration: Wire Willow. Matic's Droid is a small home robot with arms, built to tidy toys and clutter.",
+   "sources": [
+    [
+     "Matic teaser, via Silicon Report",
+     "https://www.siliconreport.com/matic-teases-droid-an-arm-equipped-robot-with-spring-2027-reveal"
+    ],
+    [
+     "The Robot Daily",
+     "https://therobotdaily.com/matic-droid-housekeeping-robot-arms"
+    ]
+   ],
+   "body_file": "content/articles/matic-teases-droid-robot-arms.html",
+   "head_title": "Matic teases Droid robot with arms to tidy homes | Wire Willow"
+  },
+  {
+   "id": "livewire-chapter-11",
+   "slug": "livewire-files-chapter-11-harley-bids",
+   "edition": "2026-12-12",
+   "url": "/2026/12/12/livewire-files-chapter-11-harley-bids/",
+   "title": "LiveWire files Chapter 11 as Harley bids for assets",
+   "dek": "LiveWire filed Dec. 9 in Texas; Harley-Davidson, its 89% owner, bids $25 million in credit plus $2.5 million cash and lends up to $9 million.",
+   "category": "finance",
+   "date": "2026-12-12",
+   "published": "2026-12-12T06:05:16-08:00",
+   "modified": "2026-12-12T06:05:16-08:00",
+   "read_time": "1 min read",
+   "image": "/images/livewire-files-chapter-11-harley-bids.webp",
+   "image_alt": "A bright electric motorcycle parked outside a courthouse in daylight",
+   "og_image": "https://wirewillow.com/images/og-livewire-files-chapter-11-harley-bids.jpg",
+   "caption": "Illustration: Wire Willow. LiveWire filed for Chapter 11; Harley-Davidson is the opening bidder for selected assets.",
+   "sources": [
+    [
+     "LiveWire SEC filing, Exhibit 99.1",
+     "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm"
+    ],
+    [
+     "Bicycle Retailer",
+     "https://www.bicycleretailer.com/industry-news/2026/12/11/stacyc-parent-livewire-declares-bankruptcy-sell-some-assets-harley-davidson"
+    ]
+   ],
+   "body_file": "content/articles/livewire-files-chapter-11-harley-bids.html",
+   "head_title": "LiveWire files Chapter 11 as Harley bids for assets | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -9112,6 +9319,70 @@
       [
        "AI on Pulse",
        "https://www.aionpulse.com/news/article/01M9GFNQSXCN34X82AKB1MEX6V/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-12": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Instinct launches own app ahead of WhatsApp exit",
+     "body": "Instinct, the personal AI agent that Meta will remove from WhatsApp on Monday, December 14 in the United States and most other countries (Edition 031, Brief B1), has released its own Android app and an early-access test version for iOS, founder Noah Shinn said. The agent already works on Telegram and Signal and added Google Messages with RCS in the U.S. this week. Shinn told Bloomberg Instinct has millions of users; that count is the company's claim. Twin, another agent company, has also been told to remove its agent from WhatsApp, its chief executive Hugo Mercier posted; Meta's own Muse agent is expanding in the same markets, and analytics firm Sensor Tower put Muse at more than 35 million downloads and 6.9 million daily active users \u2014 the firm's estimates.",
+     "sources": [
+      [
+       "Instinct founder Noah Shinn, via TechCrunch",
+       "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+      ],
+      [
+       "CIO Monitor",
+       "https://ciomonitor.com/articles/6-9-million-daily-users-meta-s-muse-surges-as-whatsapp-evicts-rival-ai-agents"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "Drones",
+     "title": "Prime Minute raises $24.5M for guided fire canisters",
+     "body": "Palo Alto startup Prime Minute has raised $24.5 million in total \u2014 a $15 million pre-seed round led by Eclipse and $9.5 million through a SAFE \u2014 to build canisters that steer themselves by GPS to a wildfire and release 110 gallons of water, foam or retardant. The steel and rolled-aluminum units, which the company calls precision-guided suppression units, are designed to be dropped from a helicopter or cargo plane thousands of feet up, in wind or darkness, and to crush on impact so they can be recovered and recycled, co-founder Gabe Sganga said. Prime Minute says it has deployed more than 100 units in test campaigns in Israel, the U.S. and Africa; the system has not yet been used on a real wildfire, which the company itself notes. It has about 20 employees split between the U.S. and Israel, and says it is preparing paid pilots with several states, including Colorado, for the 2027 fire season \u2014 a plan, not a signed deployment in the coverage reviewed.",
+     "sources": [
+      [
+       "Prime Minute, via TechCrunch",
+       "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+      ],
+      [
+       "ChipDispatch",
+       "https://chipdispatch.com/articles/24-5m-backs-ex-commandos-building-self-steering-fire-bombs"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Google SynthID detector adds C2PA checks",
+     "body": "Google's SynthID Detector, which checks uploaded images, video and audio for the invisible SynthID watermarks used by Google and partners including OpenAI, Nvidia, Kakao and Apple, now also reads C2PA Content Credentials. Those signed records, written by tools such as Adobe Photoshop and cameras from Canon, Nikon and Sony, can show who produced a file, which tools created and edited it, what assets it contains and a timeline of changes. Video platform HeyGen has also joined as a SynthID partner, Google said. Separately, Google Cloud made its Verify AI API for images generally available, combining pixel checks with C2PA reading for organizations building automated checks. Neither signal is a complete test: credentials can be stripped when a file is re-encoded or uploaded to a platform that removes metadata, a limit noted in Google's own documentation.",
+     "sources": [
+      [
+       "Google announcement",
+       "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      ],
+      [
+       "The Verge",
+       "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Officials weigh soft nationalization of AI",
+     "body": "U.S. officials and major AI companies are discussing forms of \"soft nationalization\" of AI, Axios reported on Friday, December 11 \u2014 ideas including treating frontier research as a national security secret, placing national security staff inside companies, or requiring federal approval before a company releases its most advanced models. These are discussions reported by Axios, not an adopted policy or a formal proposal in the coverage reviewed. TechCrunch, summarizing Axios, noted a practical obstacle: many leading researchers might not qualify for a security clearance, for reasons including foreign citizenship, drug use and unconventional lifestyles. No company or agency position on the ideas was stated in the coverage reviewed.",
+     "sources": [
+      [
+       "Axios reporting, via TechCrunch",
+       "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+      ],
+      [
+       "Reason",
+       "https://reason.com/2026/12/11/washington-wants-soft-nationalization-of-ai-the-industrys-weirdos-might-be-the-key-to-stopping-it/"
       ]
      ]
     }
@@ -12634,12 +12905,134 @@
    "archive_summary": "7 stories and 3 briefs: Nvidia's ownership plan, Nscale's pause, Rogo and Conduct raises, Runlayer, Rocket Money's settlement, and a Google resignation.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 31
+  },
+  {
+   "id": "2026-12-12",
+   "kind": "edition",
+   "date": "2026-12-12",
+   "url": "/2026/12/12/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 032 \u2014 Saturday, December 12, 2026",
+    "description": "Edition No. 032: OpenAI launches GPT-6.3 Astra with native video \u2014 plus an Anthropic founder's $2.4B share gift to kids, Karman's $320M cooling raise, SpaceX's Colossus wall, the Huang hearing fallout, Matic's Droid, and LiveWire's Chapter 11."
+   },
+   "lead_slug": "openai-launches-gpt-astra-video",
+   "article_slugs": [
+    "openai-launches-gpt-astra-video",
+    "anthropic-founder-gives-shares-kids",
+    "karman-raises-320m-data-center-cooling",
+    "spacex-plans-wall-colossus-plant",
+    "lawmakers-leave-huang-hearing-concerned",
+    "matic-teases-droid-robot-arms",
+    "livewire-files-chapter-11-harley-bids"
+   ],
+   "briefs": "2026-12-12",
+   "briefs_label": "Four more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "OpenAI launches GPT-6.3 Astra with native video",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Anthropic founder gives shares to 20 million kids",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Karman raises $320M to cool AI data centers",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "SpaceX plans 64-foot wall at Colossus plant",
+     "",
+     ""
+    ],
+    [
+     "TECH INDUSTRY",
+     "Lawmakers leave Huang hearing still concerned",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Matic teases Droid robot with arms to tidy homes",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "LiveWire files Chapter 11 as Harley bids for assets",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Instinct launches own app ahead of WhatsApp exit",
+     "",
+     ""
+    ],
+    [
+     "DRONES",
+     "Prime Minute raises $24.5M for guided fire canisters",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google SynthID detector adds C2PA checks",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Officials weigh soft nationalization of AI",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$2.4B",
+     "Value of Tom Brown's Anthropic share gift at Friday's close"
+    ],
+    [
+     "$320M",
+     "Karman's Series B at a $1.6 billion valuation"
+    ],
+    [
+     "64",
+     "feet: the wall SpaceX plans at the Colossus power plant"
+    ],
+    [
+     "$25M",
+     "Harley-Davidson's credit bid for LiveWire assets"
+    ]
+   ],
+   "watchbox": [
+    "First independent benchmarks for GPT-6.3 Astra",
+    "A transfer date for Tom Brown's share gift",
+    "Karman's first Gigawerx-1 cooling units in summer 2027",
+    "Whether the Colossus wall measurably cuts noise",
+    "The Commerce export-controls probe lawmakers are opening",
+    "LiveWire's rival-bid deadline on January 25, 2027"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "OpenAI launches GPT-6.3 Astra with native video",
+   "archive_summary": "7 stories and 4 briefs: GPT-6.3 Astra, the Anthropic share gift, Karman's raise, the Colossus wall, hearing fallout, Matic's Droid, and LiveWire's filing.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 32
   }
  ],
  "homepage": {
-  "edition": "2026-12-11",
-  "briefs": "2026-12-11",
-  "briefs_label": "Three more things",
+  "edition": "2026-12-12",
+  "briefs": "2026-12-12",
+  "briefs_label": "Four more things",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
