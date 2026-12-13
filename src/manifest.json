@@ -7676,6 +7676,238 @@
    ],
    "body_file": "content/articles/livewire-files-chapter-11-harley-bids.html",
    "head_title": "LiveWire files Chapter 11 as Harley bids for assets | Wire Willow"
+  },
+  {
+   "id": "openai-revenue-miss",
+   "slug": "openai-missed-november-revenue-targets",
+   "edition": "2026-12-13",
+   "url": "/2026/12/13/openai-missed-november-revenue-targets/",
+   "title": "OpenAI reportedly missed most November revenue targets",
+   "dek": "The Wall Street Journal says enterprise sales missed their target by 42% in November, corporate sales grew 1% and consumer sales grew 6% that month.",
+   "category": "finance",
+   "date": "2026-12-13",
+   "published": "2026-12-13T12:28:21-08:00",
+   "modified": "2026-12-13T12:28:21-08:00",
+   "read_time": "2 min read",
+   "image": "/images/openai-missed-november-revenue-targets.webp",
+   "image_alt": "A bright boardroom with a wall chart showing a downward trend line in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-missed-november-revenue-targets.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI's enterprise sales came in 42% below target in November, the Journal reported.",
+   "sources": [
+    [
+     "The Wall Street Journal reporting, Dec. 11\u201312 (primary reporting, via TechCrunch)",
+     "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    ],
+    [
+     "Gizmodo",
+     "https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109"
+    ]
+   ],
+   "body_file": "content/articles/openai-missed-november-revenue-targets.html",
+   "head_title": "OpenAI reportedly missed most November revenue targets | Wire Willow"
+  },
+  {
+   "id": "encode-safety-insiders",
+   "slug": "safety-insiders-join-encode-lawmakers",
+   "edition": "2026-12-13",
+   "url": "/2026/12/13/safety-insiders-join-encode-lawmakers/",
+   "title": "Safety insiders from OpenAI and Anthropic join Encode",
+   "dek": "Gavin Weinberg and Jasmine Wang will advise Encode on technical policy as the nonprofit backs California SB 27 to slow frontier AI development.",
+   "category": "ai",
+   "date": "2026-12-13",
+   "published": "2026-12-13T12:28:21-08:00",
+   "modified": "2026-12-13T12:28:21-08:00",
+   "read_time": "2 min read",
+   "image": "/images/safety-insiders-join-encode-lawmakers.webp",
+   "image_alt": "A bright state capitol building dome under a blue sky in daylight",
+   "og_image": "https://wirewillow.com/images/og-safety-insiders-join-encode-lawmakers.jpg",
+   "caption": "Illustration: Wire Willow. Two former lab safety employees now advise Encode on bills to slow frontier AI.",
+   "sources": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    ],
+    [
+     "The Beat",
+     "https://thebeat.tech/articles/former-safety-staff-at-openai-and-anthropic-take-their-fight-to-statehouses"
+    ]
+   ],
+   "body_file": "content/articles/safety-insiders-join-encode-lawmakers.html",
+   "head_title": "Safety insiders from OpenAI and Anthropic join Encode | Wire Willow"
+  },
+  {
+   "id": "roobot-delivery",
+   "slug": "hyprlabs-roobot-shape-shifting-delivery",
+   "edition": "2026-12-13",
+   "url": "/2026/12/13/hyprlabs-roobot-shape-shifting-delivery/",
+   "title": "Hyprlabs shows Roobot, a shape-shifting delivery robot",
+   "dek": "Hyprlabs says Roobot runs up to 25 mph, carries 22 pounds for 10 hours, folds into one wheel, and charges restaurants 10% with no customer fee.",
+   "category": "robotics",
+   "date": "2026-12-13",
+   "published": "2026-12-13T12:28:21-08:00",
+   "modified": "2026-12-13T12:28:21-08:00",
+   "read_time": "2 min read",
+   "image": "/images/hyprlabs-roobot-shape-shifting-delivery.webp",
+   "image_alt": "A bright delivery robot carrying a food bag on a city sidewalk in daylight",
+   "og_image": "https://wirewillow.com/images/og-hyprlabs-roobot-shape-shifting-delivery.jpg",
+   "caption": "Illustration: Wire Willow. Roobot folds into a single wheel and charges restaurants 10%, with no customer fee.",
+   "sources": [
+    [
+     "Hyprlabs announcement via BusinessWire",
+     "https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    ]
+   ],
+   "body_file": "content/articles/hyprlabs-roobot-shape-shifting-delivery.html",
+   "head_title": "Hyprlabs shows Roobot, a shape-shifting delivery robot | Wire Willow"
+  },
+  {
+   "id": "tracebit-games",
+   "slug": "games-slowed-ai-attack-agents",
+   "edition": "2026-12-13",
+   "url": "/2026/12/13/games-slowed-ai-attack-agents/",
+   "title": "Games slowed AI attack agents in Tracebit AWS test",
+   "dek": "Tracebit gave seven models two hours in a vulnerable AWS account; an unwinnable NetHack level cut confirmed objectives 21% and doubled spend.",
+   "category": "ai",
+   "date": "2026-12-13",
+   "published": "2026-12-13T12:28:21-08:00",
+   "modified": "2026-12-13T12:28:21-08:00",
+   "read_time": "2 min read",
+   "image": "/images/games-slowed-ai-attack-agents.webp",
+   "image_alt": "A bright retro arcade game cabinet beside a server rack in daylight",
+   "og_image": "https://wirewillow.com/images/og-games-slowed-ai-attack-agents.jpg",
+   "caption": "Illustration: Wire Willow. An unwinnable NetHack level cut attack agents' confirmed objectives by 21%.",
+   "sources": [
+    [
+     "Tracebit research, via The Verge",
+     "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    ],
+    [
+     "Byte Jurnal",
+     "https://bytejurnal.com/ai-hackers-spent-104-minutes-playing-nethack-instead-of-breaking-in/"
+    ]
+   ],
+   "body_file": "content/articles/games-slowed-ai-attack-agents.html",
+   "head_title": "Games slowed AI attack agents in Tracebit AWS test | Wire Willow"
+  },
+  {
+   "id": "ledger-taproot",
+   "slug": "ledger-taproot-flaw-move-funds",
+   "edition": "2026-12-13",
+   "url": "/2026/12/13/ledger-taproot-flaw-move-funds/",
+   "title": "Ledger confirms Taproot flaw, tells users move funds",
+   "dek": "Ledger says Bitcoin app versions before 2.6.0 could expose Taproot keys; Galaxy Research puts about 1,211 BTC in heavily used addresses at risk.",
+   "category": "fintech",
+   "date": "2026-12-13",
+   "published": "2026-12-13T12:28:21-08:00",
+   "modified": "2026-12-13T12:28:21-08:00",
+   "read_time": "2 min read",
+   "image": "/images/ledger-taproot-flaw-move-funds.webp",
+   "image_alt": "A bright hardware wallet device beside plain gold coins on a desk in daylight",
+   "og_image": "https://wirewillow.com/images/og-ledger-taproot-flaw-move-funds.jpg",
+   "caption": "Illustration: Wire Willow. Ledger told Taproot users on older app versions to move their funds.",
+   "sources": [
+    [
+     "Ledger security posts, via The Verge",
+     "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+    ],
+    [
+     "Bitquery",
+     "https://bitquery.io/investigations/ledger-taproot-bitcoin-theft"
+    ]
+   ],
+   "body_file": "content/articles/ledger-taproot-flaw-move-funds.html",
+   "head_title": "Ledger confirms Taproot flaw, tells users move funds | Wire Willow"
+  },
+  {
+   "id": "chatgpt-watt-hours",
+   "slug": "openai-chatgpt-query-watt-hours",
+   "edition": "2026-12-13",
+   "url": "/2026/12/13/openai-chatgpt-query-watt-hours/",
+   "title": "OpenAI puts typical ChatGPT query at 0.33 watt-hours",
+   "dek": "OpenAI's Dec. 9 report, from July 2026 traffic, puts the median query at 0.33 watt-hours, but the average query used 2.9 watt-hours, nine times more.",
+   "category": "ai",
+   "date": "2026-12-13",
+   "published": "2026-12-13T12:28:21-08:00",
+   "modified": "2026-12-13T12:28:21-08:00",
+   "read_time": "1 min read",
+   "image": "/images/openai-chatgpt-query-watt-hours.webp",
+   "image_alt": "A bright sunlit data center hall with rows of servers in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-chatgpt-query-watt-hours.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI puts the median ChatGPT query at 0.33 watt-hours, the average at 2.9.",
+   "sources": [
+    [
+     "OpenAI, Inference Water and Energy Use technical report, Dec. 9 (primary)",
+     "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+    ],
+    [
+     "The Verge, Dec. 12",
+     "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    ]
+   ],
+   "body_file": "content/articles/openai-chatgpt-query-watt-hours.html",
+   "head_title": "OpenAI puts typical ChatGPT query at 0.33 watt-hours | Wire Willow"
+  },
+  {
+   "id": "character-ai-watchdog",
+   "slug": "character-ai-watchdog-young-users-data",
+   "edition": "2026-12-13",
+   "url": "/2026/12/13/character-ai-watchdog-young-users-data/",
+   "title": "Character.AI watchdog flags data on 100M young users",
+   "dek": "The court privacy ombudsman says about 190 million accounts exist since 2021, and the planned sale excludes under-18 data it cannot yet identify.",
+   "category": "ai",
+   "date": "2026-12-13",
+   "published": "2026-12-13T12:28:21-08:00",
+   "modified": "2026-12-13T12:28:21-08:00",
+   "read_time": "2 min read",
+   "image": "/images/character-ai-watchdog-young-users-data.webp",
+   "image_alt": "A bright courthouse building with a smartphone on its steps in daylight",
+   "og_image": "https://wirewillow.com/images/og-character-ai-watchdog-young-users-data.jpg",
+   "caption": "Illustration: Wire Willow. The bankruptcy watchdog says over 100 million accounts may belong to users under 18.",
+   "sources": [
+    [
+     "Sulat",
+     "https://news.sulat.com/2026/12/13/character-ai-ombudsman/"
+    ],
+    [
+     "Political.org",
+     "https://political.org/2026/12/12/character-ai-bankruptcy-watchdog-says-chat-data-from-over-100-million-young-users-may-be-involved-in-sale"
+    ]
+   ],
+   "body_file": "content/articles/character-ai-watchdog-young-users-data.html",
+   "head_title": "Character.AI watchdog flags data on 100M young users | Wire Willow"
+  },
+  {
+   "id": "seagate-2027",
+   "slug": "seagate-sells-out-2027-hard-drives",
+   "edition": "2026-12-13",
+   "url": "/2026/12/13/seagate-sells-out-2027-hard-drives/",
+   "title": "Seagate sells out 2027 hard drives as margins hit 60%",
+   "dek": "CFO Gianluca Romano told a Barclays conference that purchase orders cover the next four quarters, with volumes, timing and prices already fixed.",
+   "category": "finance",
+   "date": "2026-12-13",
+   "published": "2026-12-13T12:28:21-08:00",
+   "modified": "2026-12-13T12:28:21-08:00",
+   "read_time": "1 min read",
+   "image": "/images/seagate-sells-out-2027-hard-drives.webp",
+   "image_alt": "A bright warehouse shelf stacked with hard disk drives in daylight",
+   "og_image": "https://wirewillow.com/images/og-seagate-sells-out-2027-hard-drives.jpg",
+   "caption": "Illustration: Wire Willow. Seagate's next four quarters of hard drive output are already committed.",
+   "sources": [
+    [
+     "Seagate remarks at Barclays conference, via Product Watch",
+     "https://productwatch.io/stories/seagate-has-sold-out-next-year-s-hard-drive-supply-and-still-hasn-t-found-a-price-ceiling"
+    ],
+    [
+     "Seagate fiscal Q1 2027 results, via Audiotale",
+     "https://audiotale.net/articles/seagate-hdd-supply-sold-out-for-2027-orders-cover-four-quarters-margin-57"
+    ]
+   ],
+   "body_file": "content/articles/seagate-sells-out-2027-hard-drives.html",
+   "head_title": "Seagate sells out 2027 hard drives as margins hit 60% | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -9383,6 +9615,55 @@
       [
        "Reason",
        "https://reason.com/2026/12/11/washington-wants-soft-nationalization-of-ai-the-industrys-weirdos-might-be-the-key-to-stopping-it/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-13": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Google reportedly pauses data work with Mercor",
+     "body": "Google has reportedly paused its work with Mercor, the AI data labeling startup, Forbes reported, in a story TechCrunch summarized on Saturday, December 12. Google is one of Mercor's biggest customers. Sources told Forbes the decision was not related to Mercor's business in China, and gave no reason, scope or duration. A Google spokesperson declined to comment on the report, and TechCrunch said it had reached out to Mercor. The pause is a single-source report and is not confirmed by either company. The report landed while Mercor is pushing back against accusations that it helped Chinese AI companies close the gap with U.S. rivals. The dispute began with a blog post by a competitor, Micro1, claiming Chinese firms were distilling U.S. models and buying the same expert post-training data from the same U.S. vendors. Mercor chief executive Brendan Foody called the allegations false and said the company has a strict policy against distillation. Mercor has said sales to China are less than 1% of its revenue, and it told The Economist it is winding down its business in China. Meta's chief AI officer, Alexandr Wang, a rival in data labeling through Scale AI, reacted to the Google news online in terms that treated it as connected to the accusations; that reaction is commentary, not evidence of a link Forbes' sources denied.",
+     "sources": [
+      [
+       "Forbes reporting (primary), via TechCrunch, Dec. 12",
+       "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+      ],
+      [
+       "ChipDispatch",
+       "https://chipdispatch.com/articles/google-halts-work-with-20b-ai-data-labeler-mercor"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "WhatsApp rolls out on-device scam alerts in beta",
+     "body": "WhatsApp's Scam Alert feature, explained by WIRED on December 12 as its rollout widens, warns users when a message from someone outside their contacts looks like a scam. The tool is optional and still in beta. When a user turns it on under Settings, then Account, then Scam Alert, the app downloads a small machine learning model to the phone. The model, trained on patterns from scam conversations users reported, judges a conversation's structure and wording on the device itself, so no message content leaves the phone and end-to-end encryption stays intact, Meta says. When the model flags a chat, a warning appears inside it, visible only to the recipient. The chat pauses, and WhatsApp shows context such as where the sender is messaging from and any groups the two have in common. The recipient can then block the sender, report the chat, or mark it as trusted and continue. Meta acknowledges the tool may occasionally flag a legitimate conversation. The rollout begins in English-speaking countries, with more languages planned next year.",
+     "sources": [
+      [
+       "Meta engineering post on Scam Alert (primary, Aug. 2026), via WIRED, Dec. 12",
+       "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on"
+      ],
+      [
+       "The Hacker News",
+       "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "AI",
+     "title": "Easterly warns AI risks close a window of peril",
+     "body": "Jen Easterly, who directed the U.S. Cybersecurity and Infrastructure Security Agency until January 2025 and now leads the cybersecurity organization RSAC, told WIRED's Kernel Panic newsletter on December 12 that AI-driven security risks have put the country in what she called a closing window of peril. Her remarks are one former official's assessment, not a measured study. Easterly said she expects continued disruption over roughly the next two years, as infrastructure that has been fragile for decades meets AI-powered offensive tools, and argued that AI safety is at bottom product safety, so companies should be required by binding rules, not merely encouraged, to build safe products. She warned that unless limits are placed on AI research into mathematics, some traditional cryptography could be severely weakened, if not broken, within six months to a year. That is her forecast, not a demonstrated result. Asked what Washington should do, she called for a national cyber mobilization agenda probably costing several hundred billion dollars. That is a proposal, not an adopted plan, and she gave no costing or schedule for it.",
+     "sources": [
+      [
+       "WIRED",
+       "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security"
+      ],
+      [
+       "Bits",
+       "https://bits.llm.kaveenk.com/article/e11c82521f583befda3dac0a"
       ]
      ]
     }
@@ -13027,12 +13308,134 @@
    "archive_summary": "7 stories and 4 briefs: GPT-6.3 Astra, the Anthropic share gift, Karman's raise, the Colossus wall, hearing fallout, Matic's Droid, and LiveWire's filing.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 32
+  },
+  {
+   "id": "2026-12-13",
+   "kind": "edition",
+   "date": "2026-12-13",
+   "url": "/2026/12/13/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 033 \u2014 Sunday, December 13, 2026",
+    "description": "Edition No. 033: OpenAI reportedly missed most November revenue targets \u2014 plus safety insiders joining Encode, Hyprlabs' Roobot, games slowing AI attack agents, Ledger's Taproot warning, ChatGPT's energy use, Character.AI's watchdog report, and Seagate's sold-out 2027."
+   },
+   "lead_slug": "openai-missed-november-revenue-targets",
+   "article_slugs": [
+    "openai-missed-november-revenue-targets",
+    "safety-insiders-join-encode-lawmakers",
+    "hyprlabs-roobot-shape-shifting-delivery",
+    "games-slowed-ai-attack-agents",
+    "ledger-taproot-flaw-move-funds",
+    "openai-chatgpt-query-watt-hours",
+    "character-ai-watchdog-young-users-data",
+    "seagate-sells-out-2027-hard-drives"
+   ],
+   "briefs": "2026-12-13",
+   "briefs_label": "Three more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "TECH FINANCE",
+     "OpenAI reportedly missed most November revenue targets",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Safety insiders from OpenAI and Anthropic join Encode",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Hyprlabs shows Roobot, a shape-shifting delivery robot",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Games slowed AI attack agents in Tracebit AWS test",
+     "",
+     ""
+    ],
+    [
+     "FINTECH",
+     "Ledger confirms Taproot flaw, tells users move funds",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI puts typical ChatGPT query at 0.33 watt-hours",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Character.AI watchdog flags data on 100M young users",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Seagate sells out 2027 hard drives as margins hit 60%",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google reportedly pauses data work with Mercor",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "WhatsApp rolls out on-device scam alerts in beta",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Easterly warns AI risks close a window of peril",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "42%",
+     "OpenAI's enterprise sales shortfall against its November target"
+    ],
+    [
+     "0.33",
+     "watt-hours for the median ChatGPT query, by OpenAI's measure"
+    ],
+    [
+     "1,211",
+     "BTC Galaxy Research puts at risk in the Ledger Taproot flaw"
+    ],
+    [
+     "60%",
+     "Seagate's gross margin, up from about 20% in 14 quarters"
+    ]
+   ],
+   "watchbox": [
+    "Whether GPT-6.3 Astra lifts OpenAI's December revenue",
+    "Ledger's promised technical report on the Taproot flaw",
+    "The Character.AI sale hearing, December 14 to 16",
+    "Hyprlabs naming its Roobot pilot city in 2027",
+    "California's SB 27 as the legislature returns"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "OpenAI reportedly missed most November revenue targets",
+   "archive_summary": "8 stories and 3 briefs: OpenAI's revenue miss, Encode's new advisers, Roobot, the Tracebit game test, Ledger's Taproot flaw, ChatGPT energy figures, Character.AI's data, and Seagate.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 33
   }
  ],
  "homepage": {
-  "edition": "2026-12-12",
-  "briefs": "2026-12-12",
-  "briefs_label": "Four more things",
+  "edition": "2026-12-13",
+  "briefs": "2026-12-13",
+  "briefs_label": "Three more things",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
