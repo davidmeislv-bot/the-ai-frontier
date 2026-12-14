@@ -7908,6 +7908,151 @@
    ],
    "body_file": "content/articles/seagate-sells-out-2027-hard-drives.html",
    "head_title": "Seagate sells out 2027 hard drives as margins hit 60% | Wire Willow"
+  },
+  {
+   "id": "claude-survey",
+   "slug": "claude-users-ask-anthropic-safety-first",
+   "edition": "2026-12-14",
+   "url": "/2026/12/14/claude-users-ask-anthropic-safety-first/",
+   "title": "Claude users ask Anthropic to put safety first",
+   "dek": "Anthropic interviewed 490,074 Claude users in 180 countries; 32% asked for safer AI and 27% for better access, with answers split by national wealth.",
+   "category": "ai",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:57:31-08:00",
+   "modified": "2026-12-14T07:57:31-08:00",
+   "read_time": "2 min read",
+   "image": "/images/claude-users-ask-anthropic-safety-first.webp",
+   "image_alt": "A bright hall with rows of people at desks with laptops in daylight",
+   "og_image": "https://wirewillow.com/images/og-claude-users-ask-anthropic-safety-first.jpg",
+   "caption": "Illustration: Wire Willow. Anthropic interviewed 490,074 Claude users in 180 countries for the study.",
+   "sources": [
+    [
+     "Anthropic Institute, \"Your thoughts on AI\" results, Dec. 10 (primary)",
+     "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+    ],
+    [
+     "TechCrunch, Dec. 13",
+     "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    ]
+   ],
+   "body_file": "content/articles/claude-users-ask-anthropic-safety-first.html",
+   "head_title": "Claude users ask Anthropic to put safety first | Wire Willow"
+  },
+  {
+   "id": "apple-2027-plans",
+   "slug": "apple-six-iphones-glasses-2027",
+   "edition": "2026-12-14",
+   "url": "/2026/12/14/apple-six-iphones-glasses-2027/",
+   "title": "Apple plans six iPhones and first glasses in 2027",
+   "dek": "Bloomberg's Mark Gurman says Apple will launch more iPhones in one year than ever, plus smart glasses likely shown at WWDC 2027, all unconfirmed.",
+   "category": "industry",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:57:31-08:00",
+   "modified": "2026-12-14T07:57:31-08:00",
+   "read_time": "1 min read",
+   "image": "/images/apple-six-iphones-glasses-2027.webp",
+   "image_alt": "A bright table with six smartphones and a pair of smart glasses in daylight",
+   "og_image": "https://wirewillow.com/images/og-apple-six-iphones-glasses-2027.jpg",
+   "caption": "Illustration: Wire Willow. Gurman reports six iPhones in 2027, more than Apple has released in any single year.",
+   "sources": [
+    [
+     "Bloomberg, Mark Gurman, Power On newsletter, Dec. 13 (primary reporting), via TechCrunch, Dec. 13",
+     "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    ],
+    [
+     "MacObserver summary of the newsletter, Dec. 13",
+     "https://www.macobserver.com/news/apple-reportedly-plans-more-than-15-new-products-including-six-iphones/"
+    ]
+   ],
+   "body_file": "content/articles/apple-six-iphones-glasses-2027.html",
+   "head_title": "Apple plans six iPhones and first glasses in 2027 | Wire Willow"
+  },
+  {
+   "id": "kazakhstan-artemis",
+   "slug": "kazakhstan-79th-artemis-accords-signatory",
+   "edition": "2026-12-14",
+   "url": "/2026/12/14/kazakhstan-79th-artemis-accords-signatory/",
+   "title": "Kazakhstan becomes 79th nation to sign Artemis Accords",
+   "dek": "Kazakhstan signed in Miami Beach on Sunday, making 20 new signatories in 2026, a record year, NASA said, with no new mission or funding announced.",
+   "category": "industry",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:57:31-08:00",
+   "modified": "2026-12-14T07:57:31-08:00",
+   "read_time": "1 min read",
+   "image": "/images/kazakhstan-79th-artemis-accords-signatory.webp",
+   "image_alt": "A bright launch pad with a rocket and a signing table in daylight",
+   "og_image": "https://wirewillow.com/images/og-kazakhstan-79th-artemis-accords-signatory.jpg",
+   "caption": "Illustration: Wire Willow. Kazakhstan is the 79th Artemis Accords signatory, and the 20th to join in 2026.",
+   "sources": [
+    [
+     "NASA news release, Dec. 13 (primary)",
+     "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+    ],
+    [
+     "U.S. State Department release, Dec. 13",
+     "https://www.state.gov/releases/bureau-of-oceans-and-international-environmental-and-scientific-affairs/2026/12/united-states-welcomes-kazakhstans-signing-of-the-artemis-accord"
+    ]
+   ],
+   "body_file": "content/articles/kazakhstan-79th-artemis-accords-signatory.html",
+   "head_title": "Kazakhstan becomes 79th nation to sign Artemis Accords | Wire Willow"
+  },
+  {
+   "id": "axon-wired",
+   "slug": "axon-face-scans-taser-drones-wired",
+   "edition": "2026-12-14",
+   "url": "/2026/12/14/axon-face-scans-taser-drones-wired/",
+   "title": "Axon tests face scans and Taser drones, WIRED finds",
+   "dek": "WIRED's code review found Face Match watchlist scans and a Thor Taser drone in Axon software; Axon says it is not testing face recognition in the US.",
+   "category": "drones",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:57:31-08:00",
+   "modified": "2026-12-14T07:57:31-08:00",
+   "read_time": "2 min read",
+   "image": "/images/axon-face-scans-taser-drones-wired.webp",
+   "image_alt": "A bright body camera and a small drone on a table in daylight",
+   "og_image": "https://wirewillow.com/images/og-axon-face-scans-taser-drones-wired.jpg",
+   "caption": "Illustration: Wire Willow. WIRED found Face Match and a Taser drone, codenamed Thor, in Axon's software code.",
+   "sources": [
+    [
+     "WIRED investigation, Dec. 13 (primary reporting)",
+     "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation"
+    ],
+    [
+     "Axon statements to WIRED",
+     "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation"
+    ]
+   ],
+   "body_file": "content/articles/axon-face-scans-taser-drones-wired.html",
+   "head_title": "Axon tests face scans and Taser drones, WIRED finds | Wire Willow"
+  },
+  {
+   "id": "nspm19-scans",
+   "slug": "trump-orders-ai-network-scans-agencies",
+   "edition": "2026-12-14",
+   "url": "/2026/12/14/trump-orders-ai-network-scans-agencies/",
+   "title": "Trump orders agencies to scan networks with AI",
+   "dek": "NSPM-19, signed Dec. 11, gives civilian agencies 30 days to list internet-facing systems and 90 days to assess risk, using AI where effective.",
+   "category": "ai",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:57:31-08:00",
+   "modified": "2026-12-14T07:57:31-08:00",
+   "read_time": "1 min read",
+   "image": "/images/trump-orders-ai-network-scans-agencies.webp",
+   "image_alt": "A bright server room with a large magnifying glass over network cables in daylight",
+   "og_image": "https://wirewillow.com/images/og-trump-orders-ai-network-scans-agencies.jpg",
+   "caption": "Illustration: Wire Willow. NSPM-19 gives agencies 30 days to inventory internet-facing systems and 90 days to assess risk.",
+   "sources": [
+    [
+     "White House, National Security Presidential Memorandum NSPM-19, Dec. 11 (primary)",
+     "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+    ],
+    [
+     "Sulat reporting on the memo, Dec. 12",
+     "https://news.sulat.com/2026/12/12/white-house-cyber-memo/"
+    ]
+   ],
+   "body_file": "content/articles/trump-orders-ai-network-scans-agencies.html",
+   "head_title": "Trump orders agencies to scan networks with AI | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -9664,6 +9809,25 @@
       [
        "Bits",
        "https://bits.llm.kaveenk.com/article/e11c82521f583befda3dac0a"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-14": {
+   "briefs": [
+    {
+     "eyebrow": "Industry",
+     "title": "Boox Picco takes tiny e-reader crown in Verge test",
+     "body": "The Verge's December 13 hands-on review calls Boox's Picco the tiny e-reader to beat. The Picco costs $109.99, ten dollars more than Xteink's $99 X4 Pro, and the review says the premium is worth it for an aluminum build, metal page-turn buttons, USB-C charging and simpler software. Its screen is 3.97 inches at 800 by 480 pixels, about 235 pixels per inch. Boox dropped Android for a customized version of CrossPoint Reader, the open-source software popular with Xteink users. A firmware update in mid-November added native EPUB support, removing the format workaround that had been the device's main early complaint. The verdict is one reviewer's hands-on judgment, not a benchmark result.",
+     "sources": [
+      [
+       "The Verge hands-on review, Dec. 13 (primary review)",
+       "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
+      ],
+      [
+       "Interface Wire review",
+       "https://interfacewire.com/articles/109-99-boox-picco-targets-xteink-with-crosspoint-software"
       ]
      ]
     }
@@ -13430,12 +13594,101 @@
    "archive_summary": "8 stories and 3 briefs: OpenAI's revenue miss, Encode's new advisers, Roobot, the Tracebit game test, Ledger's Taproot flaw, ChatGPT energy figures, Character.AI's data, and Seagate.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 33
+  },
+  {
+   "id": "2026-12-14",
+   "kind": "edition",
+   "date": "2026-12-14",
+   "url": "/2026/12/14/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 034 \u2014 Monday, December 14, 2026",
+    "description": "Edition No. 034: Claude users ask Anthropic to put safety first \u2014 plus Apple's six-iPhone 2027, Kazakhstan joining the Artemis Accords, Axon's face scans and Taser drone, Trump's AI network-scan order, and a tiny e-reader test."
+   },
+   "lead_slug": "claude-users-ask-anthropic-safety-first",
+   "article_slugs": [
+    "claude-users-ask-anthropic-safety-first",
+    "apple-six-iphones-glasses-2027",
+    "kazakhstan-79th-artemis-accords-signatory",
+    "axon-face-scans-taser-drones-wired",
+    "trump-orders-ai-network-scans-agencies"
+   ],
+   "briefs": "2026-12-14",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Claude users ask Anthropic to put safety first",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Apple plans six iPhones and first glasses in 2027",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Kazakhstan becomes 79th nation to sign Artemis Accords",
+     "",
+     ""
+    ],
+    [
+     "DRONES",
+     "Axon tests face scans and Taser drones, WIRED finds",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Trump orders agencies to scan networks with AI",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Boox Picco takes tiny e-reader crown in Verge test",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "490,074",
+     "Claude users Anthropic interviewed across 180 countries"
+    ],
+    [
+     "6",
+     "iPhones Gurman says Apple will release in 2027, a record for one year"
+    ],
+    [
+     "79",
+     "nations have now signed the Artemis Accords"
+    ],
+    [
+     "90 days",
+     "NSPM-19's deadline for agencies to assess every inventoried system"
+    ]
+   ],
+   "watchbox": [
+    "Apple's WWDC in June 2027, where Gurman expects the first glasses",
+    "The NSPM-19 inventory deadline, January 10",
+    "Whether Axon responds to WIRED's Face Match findings",
+    "Anthropic's next user survey and its sentiment reading",
+    "The 80th nation to sign the Artemis Accords"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Claude users ask Anthropic to put safety first",
+   "archive_summary": "5 stories and 1 brief: the Claude user survey, Apple's 2027 plans, Kazakhstan and the Artemis Accords, Axon's unreleased tools, NSPM-19, and the Boox Picco.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 34
   }
  ],
  "homepage": {
-  "edition": "2026-12-13",
-  "briefs": "2026-12-13",
-  "briefs_label": "Three more things",
+  "edition": "2026-12-14",
+  "briefs": "2026-12-14",
+  "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
