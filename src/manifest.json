@@ -8053,6 +8053,151 @@
    ],
    "body_file": "content/articles/trump-orders-ai-network-scans-agencies.html",
    "head_title": "Trump orders agencies to scan networks with AI | Wire Willow"
+  },
+  {
+   "id": "gemini-agent-free",
+   "slug": "google-free-gemini-agent-four-countries",
+   "edition": "2026-12-15",
+   "url": "/2026/12/15/google-free-gemini-agent-four-countries/",
+   "title": "Google launches free Gemini agent in four countries",
+   "dek": "Google's new agent lives in one continuous Gemini conversation, sends a morning rundown and runs background errands free in the US and three other markets.",
+   "category": "ai",
+   "date": "2026-12-15",
+   "published": "2026-12-15T06:48:30-08:00",
+   "modified": "2026-12-15T06:48:30-08:00",
+   "read_time": "1 min read",
+   "image": "/images/google-free-gemini-agent-four-countries.webp",
+   "image_alt": "A bright desk with a smartphone, a paper calendar and a coffee cup in daylight",
+   "og_image": "https://wirewillow.com/images/og-google-free-gemini-agent-four-countries.jpg",
+   "caption": "Illustration: Wire Willow. Google's Gemini agent is free in the US, Canada, Australia and South Korea at launch.",
+   "sources": [
+    [
+     "Google blog, \"Meet the new Gemini agent,\" Dec. 14 (primary)",
+     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    ],
+    [
+     "Technology.org reporting on the rollout, Dec. 15",
+     "https://www.technology.org/2026/12/15/google-free-gemini-agent-tab-email-scheduling-errands/"
+    ]
+   ],
+   "body_file": "content/articles/google-free-gemini-agent-four-countries.html",
+   "head_title": "Google launches free Gemini agent in four countries | Wire Willow"
+  },
+  {
+   "id": "openai-skydive",
+   "slug": "openai-skydive-voice-computer-control",
+   "edition": "2026-12-15",
+   "url": "/2026/12/15/openai-skydive-voice-computer-control/",
+   "title": "OpenAI launches Skydive for voice computer control",
+   "dek": "Skydive lets ChatGPT Pro users drive a Mac by voice; OpenAI says response is 17 times faster than its earlier computer use, at heavy token cost.",
+   "category": "ai",
+   "date": "2026-12-15",
+   "published": "2026-12-15T06:48:30-08:00",
+   "modified": "2026-12-15T06:48:30-08:00",
+   "read_time": "1 min read",
+   "image": "/images/openai-skydive-voice-computer-control.webp",
+   "image_alt": "A bright desk with a desktop computer and a microphone in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-skydive-voice-computer-control.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI says Skydive responds 17 times faster than its earlier computer use.",
+   "sources": [
+    [
+     "OpenAI Skydive announcement, Dec. 14 (primary), via TechCrunch, Dec. 14",
+     "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    ],
+    [
+     "MacRumors, Dec. 14",
+     "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
+    ]
+   ],
+   "body_file": "content/articles/openai-skydive-voice-computer-control.html",
+   "head_title": "OpenAI launches Skydive for voice computer control | Wire Willow"
+  },
+  {
+   "id": "kodiak-ikea",
+   "slug": "kodiak-driverless-ikea-freight-texas",
+   "edition": "2026-12-15",
+   "url": "/2026/12/15/kodiak-driverless-ikea-freight-texas/",
+   "title": "Kodiak starts driverless Ikea freight runs in Texas",
+   "dek": "One Kodiak truck now hauls Ikea freight daily on Interstate 45 between Dallas and Houston with no one in the cab; five trucks are planned by year-end.",
+   "category": "robotics",
+   "date": "2026-12-15",
+   "published": "2026-12-15T06:48:30-08:00",
+   "modified": "2026-12-15T06:48:30-08:00",
+   "read_time": "1 min read",
+   "image": "/images/kodiak-driverless-ikea-freight-texas.webp",
+   "image_alt": "A bright highway with a large semi truck in daylight",
+   "og_image": "https://wirewillow.com/images/og-kodiak-driverless-ikea-freight-texas.jpg",
+   "caption": "Illustration: Wire Willow. One Kodiak truck now runs Ikea freight on I-45 with no one in the cab.",
+   "sources": [
+    [
+     "Kodiak AI announcement, Dec. 14 (primary), via TechCrunch, Dec. 14",
+     "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+    ],
+    [
+     "Forwarder News (FreightWaves reporting), Dec. 14",
+     "https://www.forwardernews.com/news/2026-12-14-kodiak-driverless-ikea-run-on-i-45"
+    ]
+   ],
+   "body_file": "content/articles/kodiak-driverless-ikea-freight-texas.html",
+   "head_title": "Kodiak starts driverless Ikea freight runs in Texas | Wire Willow"
+  },
+  {
+   "id": "perplexity-35b",
+   "slug": "perplexity-funding-35-billion-nvidia",
+   "edition": "2026-12-15",
+   "url": "/2026/12/15/perplexity-funding-35-billion-nvidia/",
+   "title": "Perplexity closes funding round at $35 billion value",
+   "dek": "CEO Aravind Srinivas said Perplexity closed at $35 billion with substantial Nvidia backing; enterprise is 48% of revenue, and the round size was not given.",
+   "category": "finance",
+   "date": "2026-12-15",
+   "published": "2026-12-15T06:48:30-08:00",
+   "modified": "2026-12-15T06:48:30-08:00",
+   "read_time": "1 min read",
+   "image": "/images/perplexity-funding-35-billion-nvidia.webp",
+   "image_alt": "A bright desk with a magnifying glass over papers in daylight",
+   "og_image": "https://wirewillow.com/images/og-perplexity-funding-35-billion-nvidia.jpg",
+   "caption": "Illustration: Wire Willow. Perplexity closed its round at $35 billion, up from $20 billion in September 2025.",
+   "sources": [
+    [
+     "Perplexity CEO Aravind Srinivas, LinkedIn post, Dec. 14 (primary), via TechCrunch, Dec. 14",
+     "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    ],
+    [
+     "SiliconANGLE, Dec. 14",
+     "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+    ]
+   ],
+   "body_file": "content/articles/perplexity-funding-35-billion-nvidia.html",
+   "head_title": "Perplexity closes funding round at $35 billion value | Wire Willow"
+  },
+  {
+   "id": "oracle-funded",
+   "slug": "oracle-funded-ai-buildout-2030",
+   "edition": "2026-12-15",
+   "url": "/2026/12/15/oracle-funded-ai-buildout-2030/",
+   "title": "Oracle says AI build-out is fully funded to 2030",
+   "dek": "Oracle revenue rose 38% to $22.1 billion as it said its fiscal 2027-2030 cycle is funded, even with free cash flow at negative $24.4 billion in quarter.",
+   "category": "finance",
+   "date": "2026-12-15",
+   "published": "2026-12-15T06:48:30-08:00",
+   "modified": "2026-12-15T06:48:30-08:00",
+   "read_time": "1 min read",
+   "image": "/images/oracle-funded-ai-buildout-2030.webp",
+   "image_alt": "A bright construction site with cranes building a data center in daylight",
+   "og_image": "https://wirewillow.com/images/og-oracle-funded-ai-buildout-2030.jpg",
+   "caption": "Illustration: Wire Willow. Oracle says its fiscal 2027 to 2030 investment cycle is fully funded.",
+   "sources": [
+    [
+     "Oracle fiscal Q2 2027 earnings release, Dec. 14 (primary)",
+     "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+    ],
+    [
+     "TechCrunch, Dec. 14",
+     "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+    ]
+   ],
+   "body_file": "content/articles/oracle-funded-ai-buildout-2030.html",
+   "head_title": "Oracle says AI build-out is fully funded to 2030 | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -9828,6 +9973,25 @@
       [
        "Interface Wire review",
        "https://interfacewire.com/articles/109-99-boox-picco-targets-xteink-with-crosspoint-software"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-15": {
+   "briefs": [
+    {
+     "eyebrow": "Tech Finance",
+     "title": "ClickHouse raises $500 million at $25 billion value",
+     "body": "ClickHouse announced on Monday, December 14 a $500 million Series E at a $25 billion valuation, led by Growth Equity at Goldman Sachs Alternatives. It follows a $400 million Series D at a $15 billion valuation in January, led by Dragoneer. The company sells a database and related data infrastructure aimed at AI agents, including a managed Postgres service and observability and security tools, and says customers can query billions of rows per second. After the January raise it acquired Langfuse, an open-source platform for tracing and evaluating AI agents. ClickHouse says it now has more than 5,000 customers, up from 4,000 in May, when it reported a $250 million annualized revenue run rate; named customers include Cisco, Meta, Ramp, Sierra, Tesla and Visa. The customer and run-rate figures are company-reported.",
+     "sources": [
+      [
+       "ClickHouse announcement, Dec. 14 (primary)",
+       "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e"
+      ],
+      [
+       "Reuters, Dec. 14",
+       "https://www.reuters.com/technology/data-platform-clickhouse-valued-25-billion-funding-round-2026-12-14/"
       ]
      ]
     }
@@ -13683,11 +13847,100 @@
    "archive_summary": "5 stories and 1 brief: the Claude user survey, Apple's 2027 plans, Kazakhstan and the Artemis Accords, Axon's unreleased tools, NSPM-19, and the Boox Picco.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 34
+  },
+  {
+   "id": "2026-12-15",
+   "kind": "edition",
+   "date": "2026-12-15",
+   "url": "/2026/12/15/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 035 \u2014 Tuesday, December 15, 2026",
+    "description": "Edition No. 035: Google launches a free Gemini agent \u2014 plus OpenAI's Skydive, Kodiak's driverless Ikea runs, Perplexity's $35 billion round, Oracle's funding claim, and ClickHouse's $500 million raise."
+   },
+   "lead_slug": "google-free-gemini-agent-four-countries",
+   "article_slugs": [
+    "google-free-gemini-agent-four-countries",
+    "openai-skydive-voice-computer-control",
+    "kodiak-driverless-ikea-freight-texas",
+    "perplexity-funding-35-billion-nvidia",
+    "oracle-funded-ai-buildout-2030"
+   ],
+   "briefs": "2026-12-15",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Google launches free Gemini agent in four countries",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI launches Skydive for voice computer control",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Kodiak starts driverless Ikea freight runs in Texas",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Perplexity closes funding round at $35 billion value",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Oracle says AI build-out is fully funded to 2030",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "ClickHouse raises $500 million at $25 billion value",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$35B",
+     "Perplexity's valuation in its latest funding round"
+    ],
+    [
+     "$638B",
+     "Oracle's contracted backlog at November 30"
+    ],
+    [
+     "1",
+     "driverless Kodiak truck now running Ikea freight daily"
+    ],
+    [
+     "4",
+     "countries getting Google's Gemini agent free at launch"
+    ]
+   ],
+   "watchbox": [
+    "Google's Gemini agent reaching more countries early next year",
+    "Whether Skydive widens beyond Pro plans",
+    "Kodiak reaching five driverless highway trucks by year-end",
+    "Oracle's 10-Q detail on the $15.7 billion vendor facility",
+    "Perplexity disclosing the size of its round"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Google launches free Gemini agent in four countries",
+   "archive_summary": "5 stories and 1 brief: Google's free Gemini agent, OpenAI's Skydive, Kodiak's driverless Ikea freight, Perplexity's $35 billion round, Oracle's funding claim, and ClickHouse.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 35
   }
  ],
  "homepage": {
-  "edition": "2026-12-14",
-  "briefs": "2026-12-14",
+  "edition": "2026-12-15",
+  "briefs": "2026-12-15",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
