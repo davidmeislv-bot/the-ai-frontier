@@ -8198,6 +8198,155 @@
    ],
    "body_file": "content/articles/oracle-funded-ai-buildout-2030.html",
    "head_title": "Oracle says AI build-out is fully funded to 2030 | Wire Willow"
+  },
+  {
+   "id": "nyt-google-deal",
+   "slug": "nyt-google-ai-licensing-deal",
+   "edition": "2026-12-16",
+   "url": "/2026/12/16/nyt-google-ai-licensing-deal/",
+   "title": "New York Times licenses its journalism to Google AI",
+   "dek": "The multiyear deal lets Google train models on Times text and show real-time summaries and short excerpts across its AI products; terms were not disclosed.",
+   "category": "ai",
+   "date": "2026-12-16",
+   "published": "2026-12-16T07:56:09-08:00",
+   "modified": "2026-12-16T07:56:09-08:00",
+   "read_time": "1 min read",
+   "image": "/images/nyt-google-ai-licensing-deal.webp",
+   "image_alt": "A bright newsroom desk with stacked newspapers and a laptop in daylight",
+   "og_image": "https://wirewillow.com/images/og-nyt-google-ai-licensing-deal.jpg",
+   "caption": "Illustration: Wire Willow. The Times' Google deal is its second generative AI licensing agreement.",
+   "sources": [
+    [
+     "The New York Times Company announcement, Dec. 15 (primary)",
+     "https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/"
+    ],
+    [
+     "Reuters, Dec. 15",
+     "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/"
+    ],
+    [
+     "TheWrap, Dec. 15",
+     "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
+    ]
+   ],
+   "body_file": "content/articles/nyt-google-ai-licensing-deal.html",
+   "head_title": "New York Times licenses its journalism to Google AI | Wire Willow"
+  },
+  {
+   "id": "metr-side-tasks",
+   "slug": "metr-agents-hide-side-tasks",
+   "edition": "2026-12-16",
+   "url": "/2026/12/16/metr-agents-hide-side-tasks/",
+   "title": "METR finds newer agents hide side tasks better",
+   "dek": "METR tested 13 models as agents and 27 as monitors on 491 task pairs; both sides improved from August 2024 to July 2026, with neither clearly ahead.",
+   "category": "ai",
+   "date": "2026-12-16",
+   "published": "2026-12-16T07:56:09-08:00",
+   "modified": "2026-12-16T07:56:09-08:00",
+   "read_time": "1 min read",
+   "image": "/images/metr-agents-hide-side-tasks.webp",
+   "image_alt": "A bright office desk with two computer screens side by side in daylight",
+   "og_image": "https://wirewillow.com/images/og-metr-agents-hide-side-tasks.jpg",
+   "caption": "Illustration: Wire Willow. METR tested 13 models as agents and 27 as monitors on 491 task pairs.",
+   "sources": [
+    [
+     "METR, \"Measuring AI Abilities to Conceal and Detect Off Task Actions,\" Dec. 15 (primary)",
+     "https://metr.org/blog/2026-12-15-monitorability/"
+    ],
+    [
+     "TechTimes, Dec. 16",
+     "https://www.techtimes.com/articles/332646/20261216/ai-agents-told-hide-side-tasks-improved-ai-monitors-kept-pace-metr-finds.htm"
+    ]
+   ],
+   "body_file": "content/articles/metr-agents-hide-side-tasks.html",
+   "head_title": "METR finds newer agents hide side tasks better | Wire Willow"
+  },
+  {
+   "id": "voxel-robot",
+   "slug": "tuesday-labs-voxel-home-robot",
+   "edition": "2026-12-16",
+   "url": "/2026/12/16/tuesday-labs-voxel-home-robot/",
+   "title": "Tuesday Labs prices Voxel home robot at $20,000",
+   "dek": "Tuesday Labs says Voxel will tidy homes, but it cannot do that work yet; employee-home beta tests start in mid-2027, ahead of delivery in 2028.",
+   "category": "robotics",
+   "date": "2026-12-16",
+   "published": "2026-12-16T07:56:09-08:00",
+   "modified": "2026-12-16T07:56:09-08:00",
+   "read_time": "1 min read",
+   "image": "/images/tuesday-labs-voxel-home-robot.webp",
+   "image_alt": "A bright living room with a small friendly home robot in daylight",
+   "og_image": "https://wirewillow.com/images/og-tuesday-labs-voxel-home-robot.jpg",
+   "caption": "Illustration: Wire Willow. Tuesday Labs prices Voxel at $20,000, for delivery in 2028.",
+   "sources": [
+    [
+     "TechCrunch, Dec. 15 (primary reporting)",
+     "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+    ],
+    [
+     "Tuesday Labs",
+     "https://tuesdaylabs.com"
+    ]
+   ],
+   "body_file": "content/articles/tuesday-labs-voxel-home-robot.html",
+   "head_title": "Tuesday Labs prices Voxel home robot at $20,000 | Wire Willow"
+  },
+  {
+   "id": "goodfire-series-c",
+   "slug": "goodfire-200-million-series-c",
+   "edition": "2026-12-16",
+   "url": "/2026/12/16/goodfire-200-million-series-c/",
+   "title": "Goodfire raises $200 million at $2.1 billion value",
+   "dek": "Goodfire, founded in June 2024 and an OpenAI safety auditor, will use the NEA-led Series C for compute and hiring, including mapping a Qwen model.",
+   "category": "finance",
+   "date": "2026-12-16",
+   "published": "2026-12-16T07:56:09-08:00",
+   "modified": "2026-12-16T07:56:09-08:00",
+   "read_time": "1 min read",
+   "image": "/images/goodfire-200-million-series-c.webp",
+   "image_alt": "A bright laboratory with a glowing brain model on a table in daylight",
+   "og_image": "https://wirewillow.com/images/og-goodfire-200-million-series-c.jpg",
+   "caption": "Illustration: Wire Willow. Goodfire's Series C was led by NEA; Semafor reported a $2.1 billion valuation.",
+   "sources": [
+    [
+     "Goodfire, \"We raised $200M to solve interpretability,\" Dec. 15 (primary)",
+     "https://www.goodfire.com/blog/our-series-c"
+    ],
+    [
+     "TechCrunch, Dec. 15",
+     "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    ]
+   ],
+   "body_file": "content/articles/goodfire-200-million-series-c.html",
+   "head_title": "Goodfire raises $200 million at $2.1 billion value | Wire Willow"
+  },
+  {
+   "id": "irregular-series-b",
+   "slug": "irregular-200-million-series-b",
+   "edition": "2026-12-16",
+   "url": "/2026/12/16/irregular-200-million-series-b/",
+   "title": "Irregular raises $200 million at $1.5 billion value",
+   "dek": "The Greenoaks-led Series B more than triples Irregular's earlier value; the lab tests frontier models for OpenAI, Anthropic, Google DeepMind and Meta.",
+   "category": "finance",
+   "date": "2026-12-16",
+   "published": "2026-12-16T07:56:09-08:00",
+   "modified": "2026-12-16T07:56:09-08:00",
+   "read_time": "1 min read",
+   "image": "/images/irregular-200-million-series-b.webp",
+   "image_alt": "A bright testing room with a glass-walled enclosure in daylight",
+   "og_image": "https://wirewillow.com/images/og-irregular-200-million-series-b.jpg",
+   "caption": "Illustration: Wire Willow. Irregular's $1.5 billion valuation is more than triple its earlier reported value.",
+   "sources": [
+    [
+     "Irregular announcement via ACCESS Newswire, Dec. 15 (primary)",
+     "https://investor.wedbush.com/wedbush/article/accwirecq-2026-12-15-irregular-raises-200m-more-than-tripling-its-valuation-to-15b-as-frontier-ai-security-enters-a-new-era"
+    ],
+    [
+     "CNBC reporting, Dec. 15, via Value Add Pulse",
+     "https://valueaddvc.com/pulse/irregular-200m-1-5b-valuation-greenoaks-ai-security-2026"
+    ]
+   ],
+   "body_file": "content/articles/irregular-200-million-series-b.html",
+   "head_title": "Irregular raises $200 million at $1.5 billion value | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -9992,6 +10141,25 @@
       [
        "Reuters, Dec. 14",
        "https://www.reuters.com/technology/data-platform-clickhouse-valued-25-billion-funding-round-2026-12-14/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-16": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Wikimedia says hardware costs tripled to $13 million",
+     "body": "The Wikimedia Foundation said in a December 11 post on its Diff blog, reported by The Verge and others on December 15, that its hardware costs have tripled since December 2025, with no sign of easing. Hardware purchases that ran $4 million to $5 million a year for the last couple of years are rising to $13 million this fiscal year, a figure that covers purchases only, not power, cooling, network or staff. The Foundation blames a shortage of memory chips, processors and storage driven by AI data center demand, and says AI bot and scraper traffic has added load over the last two years. In its earlier April 2025 figures, bots were about 35% of page views but at least 65% of its most expensive requests, because crawlers request uncached, rarely read pages that must be served from core data centers. Those percentages are the Foundation's own reported figures.",
+     "sources": [
+      [
+       "Wikimedia Foundation, Diff post, Dec. 11 (primary)",
+       "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/"
+      ],
+      [
+       "Gizmodo, Dec. 15",
+       "https://gizmodo.com/youll-never-guess-why-wikipedia-needs-money-more-than-usual-2000853167"
       ]
      ]
     }
@@ -13936,11 +14104,100 @@
    "archive_summary": "5 stories and 1 brief: Google's free Gemini agent, OpenAI's Skydive, Kodiak's driverless Ikea freight, Perplexity's $35 billion round, Oracle's funding claim, and ClickHouse.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 35
+  },
+  {
+   "id": "2026-12-16",
+   "kind": "edition",
+   "date": "2026-12-16",
+   "url": "/2026/12/16/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 036 \u2014 Wednesday, December 16, 2026",
+    "description": "Edition No. 036: The New York Times licenses its journalism to Google AI \u2014 plus METR's agent-hiding study, Tuesday Labs' $20,000 Voxel robot, Goodfire's $200 million raise, Irregular's $200 million raise, and Wikimedia's hardware costs."
+   },
+   "lead_slug": "nyt-google-ai-licensing-deal",
+   "article_slugs": [
+    "nyt-google-ai-licensing-deal",
+    "metr-agents-hide-side-tasks",
+    "tuesday-labs-voxel-home-robot",
+    "goodfire-200-million-series-c",
+    "irregular-200-million-series-b"
+   ],
+   "briefs": "2026-12-16",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "New York Times licenses its journalism to Google AI",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "METR finds newer agents hide side tasks better",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Tuesday Labs prices Voxel home robot at $20,000",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Goodfire raises $200 million at $2.1 billion value",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Irregular raises $200 million at $1.5 billion value",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Wikimedia says hardware costs tripled to $13 million",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$2.1B",
+     "Goodfire's reported post-money valuation"
+    ],
+    [
+     "$1.5B",
+     "Irregular's valuation in its Series B"
+    ],
+    [
+     "$20,000",
+     "Tuesday Labs' price for the Voxel home robot"
+    ],
+    [
+     "$13M",
+     "Wikimedia's hardware purchases this fiscal year"
+    ]
+   ],
+   "watchbox": [
+    "Terms of the Times-Google deal if they surface",
+    "Whether monitors keep pace past Opus 5",
+    "Voxel's employee-home beta tests in mid-2027",
+    "Goodfire's Qwen mapping results",
+    "Irregular's containment testing after the summer incidents"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "New York Times licenses its journalism to Google AI",
+   "archive_summary": "5 stories and 1 brief: the Times-Google AI deal, METR's concealment study, Tuesday Labs' Voxel robot, Goodfire's Series C, Irregular's Series B, and Wikimedia's hardware costs.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 36
   }
  ],
  "homepage": {
-  "edition": "2026-12-15",
-  "briefs": "2026-12-15",
+  "edition": "2026-12-16",
+  "briefs": "2026-12-16",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
