@@ -8347,6 +8347,155 @@
    ],
    "body_file": "content/articles/irregular-200-million-series-b.html",
    "head_title": "Irregular raises $200 million at $1.5 billion value | Wire Willow"
+  },
+  {
+   "id": "google-ftc-settlement",
+   "slug": "google-ftc-schools-ai-settlement",
+   "edition": "2026-12-17",
+   "url": "/2026/12/17/google-ftc-schools-ai-settlement/",
+   "title": "Google pays $1 billion in FTC schools AI settlement",
+   "dek": "The proposed deal is the largest COPPA penalty the FTC has obtained; schools and parents gain a Search version without AI Overviews, AI Mode or Lens.",
+   "category": "ai",
+   "date": "2026-12-17",
+   "published": "2026-12-17T06:37:33-08:00",
+   "modified": "2026-12-17T06:37:33-08:00",
+   "read_time": "1 min read",
+   "image": "/images/google-ftc-schools-ai-settlement.webp",
+   "image_alt": "A bright empty classroom with desks and a laptop in daylight",
+   "og_image": "https://wirewillow.com/images/og-google-ftc-schools-ai-settlement.jpg",
+   "caption": "Illustration: Wire Willow. The proposed settlement is the largest COPPA penalty the FTC has obtained.",
+   "sources": [
+    [
+     "Reuters, Dec. 16",
+     "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+    ],
+    [
+     "The Wall Street Journal, Dec. 16",
+     "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92"
+    ]
+   ],
+   "body_file": "content/articles/google-ftc-schools-ai-settlement.html",
+   "head_title": "Google pays $1 billion in FTC schools AI settlement | Wire Willow"
+  },
+  {
+   "id": "states-sue-labs",
+   "slug": "four-states-sue-ai-labs",
+   "edition": "2026-12-17",
+   "url": "/2026/12/17/four-states-sue-ai-labs/",
+   "title": "Four states sue AI labs over high-risk models",
+   "dek": "Rhode Island, New Mexico, Kentucky and New Hampshire ask a federal court to pause high-risk training until independent assessors verify safety.",
+   "category": "ai",
+   "date": "2026-12-17",
+   "published": "2026-12-17T06:37:33-08:00",
+   "modified": "2026-12-17T06:37:33-08:00",
+   "read_time": "1 min read",
+   "image": "/images/four-states-sue-ai-labs.webp",
+   "image_alt": "A bright courthouse building with tall columns in daylight",
+   "og_image": "https://wirewillow.com/images/og-four-states-sue-ai-labs.jpg",
+   "caption": "Illustration: Wire Willow. The states seek no penalties, only court-ordered safety checks.",
+   "sources": [
+    [
+     "Associated Press via WVLT, Dec. 16",
+     "https://www.wvlt.tv/2026/12/16/four-states-sue-ai-companies-seeking-more-safety-measures-before-high-risk-ai-is-released/"
+    ],
+    [
+     "USA Today, Dec. 16",
+     "https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/"
+    ],
+    [
+     "The Wall Street Journal, Dec. 16",
+     "https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3"
+    ]
+   ],
+   "body_file": "content/articles/four-states-sue-ai-labs.html",
+   "head_title": "Four states sue AI labs over high-risk models | Wire Willow"
+  },
+  {
+   "id": "gemini-titanium",
+   "slug": "google-gemini-titanium-cyber-model",
+   "edition": "2026-12-17",
+   "url": "/2026/12/17/google-gemini-titanium-cyber-model/",
+   "title": "Google launches Gemini Titanium cyber model",
+   "dek": "Google says five outside teams found more than 100 zero-days in 48 hours with Titanium, a vetted-only model priced at $6 and $30 per million tokens.",
+   "category": "ai",
+   "date": "2026-12-17",
+   "published": "2026-12-17T06:37:33-08:00",
+   "modified": "2026-12-17T06:37:33-08:00",
+   "read_time": "1 min read",
+   "image": "/images/google-gemini-titanium-cyber-model.webp",
+   "image_alt": "A bright security operations room with screens in daylight",
+   "og_image": "https://wirewillow.com/images/og-google-gemini-titanium-cyber-model.jpg",
+   "caption": "Illustration: Wire Willow. Titanium is available only to vetted partners through Fairwind Beacon.",
+   "sources": [
+    [
+     "Google, \"Advancing frontier cyber defense with Gemini Titanium,\" Dec. 16 (primary)",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    ],
+    [
+     "AI Ignitions, Dec. 16",
+     "https://www.aiignitions.com/google-gemini-titanium-cyber-model-fairwind-beacon"
+    ]
+   ],
+   "body_file": "content/articles/google-gemini-titanium-cyber-model.html",
+   "head_title": "Google launches Gemini Titanium cyber model | Wire Willow"
+  },
+  {
+   "id": "pi1-robot",
+   "slug": "physical-intelligence-pi1-robot-model",
+   "edition": "2026-12-17",
+   "url": "/2026/12/17/physical-intelligence-pi1-robot-model/",
+   "title": "Physical Intelligence unveils pi1 robot model",
+   "dek": "The company says pi1 holds 50 percent progress for 6 minutes 53 seconds, up from 39 seconds, across more than 10,000 trials and 300 instructions.",
+   "category": "robotics",
+   "date": "2026-12-17",
+   "published": "2026-12-17T06:37:33-08:00",
+   "modified": "2026-12-17T06:37:33-08:00",
+   "read_time": "2 min read",
+   "image": "/images/physical-intelligence-pi1-robot-model.webp",
+   "image_alt": "A bright kitchen with a robot arm unpacking groceries in daylight",
+   "og_image": "https://wirewillow.com/images/og-physical-intelligence-pi1-robot-model.jpg",
+   "caption": "Illustration: Wire Willow. pi1's physical task horizon is 6 minutes 53 seconds, up from 39 seconds.",
+   "sources": [
+    [
+     "Physical Intelligence, \"pi1: Expanding the Horizon of Physical Autonomy,\" Dec. 16 (primary)",
+     "https://www.pi.website/blog/pi1"
+    ],
+    [
+     "Reuters, Dec. 16",
+     "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
+    ]
+   ],
+   "body_file": "content/articles/physical-intelligence-pi1-robot-model.html",
+   "head_title": "Physical Intelligence unveils pi1 robot model | Wire Willow"
+  },
+  {
+   "id": "cyera-series-h",
+   "slug": "cyera-1-billion-series-h",
+   "edition": "2026-12-17",
+   "url": "/2026/12/17/cyera-1-billion-series-h/",
+   "title": "Cyera raises $1 billion at $20 billion value",
+   "dek": "The Cyberstarts-led Series H lifts Cyera from a $12 billion mark; the firm sells Omni to decide in real time what agents may do with data.",
+   "category": "finance",
+   "date": "2026-12-17",
+   "published": "2026-12-17T06:37:33-08:00",
+   "modified": "2026-12-17T06:37:33-08:00",
+   "read_time": "1 min read",
+   "image": "/images/cyera-1-billion-series-h.webp",
+   "image_alt": "A bright office with a large digital vault door in daylight",
+   "og_image": "https://wirewillow.com/images/og-cyera-1-billion-series-h.jpg",
+   "caption": "Illustration: Wire Willow. Cyera's Series H values the company at $20 billion, up from $12 billion.",
+   "sources": [
+    [
+     "Cyera announcement, Dec. 16 (primary), via AI Journal",
+     "https://aijourn.com/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise/"
+    ],
+    [
+     "SiliconANGLE, Dec. 16",
+     "https://siliconangle.com/2026/12/16/cyera-closes-1b-investment-to-enhance-its-ai-cybersecurity-capabilities/"
+    ]
+   ],
+   "body_file": "content/articles/cyera-1-billion-series-h.html",
+   "head_title": "Cyera raises $1 billion at $20 billion value | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -10160,6 +10309,25 @@
       [
        "Gizmodo, Dec. 15",
        "https://gizmodo.com/youll-never-guess-why-wikipedia-needs-money-more-than-usual-2000853167"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-17": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Meta rolls out Muse on AI glasses in US beta",
+     "body": "Meta began rolling out Muse, its personal AI agent, on its AI glasses in the United States on Wednesday, December 16, as a beta feature. The beta is for English-speaking adults 18 and older, and excludes Illinois and Texas. It works on Meta Glasses, Ray-Ban Meta in its second and third generations, Ray-Ban Meta Audio, and Oakley Meta HSTN and Vanguard frames; first-generation glasses and the Ray-Ban Display are not included. Wearers wake Muse by a name they choose, and examples Meta gave include setting a reminder for something seen in a store, hearing the next step of a travel itinerary, and adding an event from a flyer to a calendar. Muse replaces Meta AI while it is on: the glasses run one assistant at a time. Meta says the beta starts with a focused set of experiences, and some music, calling and messaging features, Live AI, autocapture and navigation are not supported yet. Muse use on glasses counts toward the same weekly allowance as Muse in the app and on the web. This is a beta rollout, not a general release, and Meta has not said when it leaves beta.",
+     "sources": [
+      [
+       "Meta help center post, Dec. 16 (primary), via PYMNTS, Dec. 16",
+       "https://www.pymnts.com/news/wearables/2026/meta-begins-rolling-out-personal-ai-agent-muse-on-glasses/"
+      ],
+      [
+       "Engadget, Dec. 16",
+       "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/"
       ]
      ]
     }
@@ -14193,11 +14361,100 @@
    "archive_summary": "5 stories and 1 brief: the Times-Google AI deal, METR's concealment study, Tuesday Labs' Voxel robot, Goodfire's Series C, Irregular's Series B, and Wikimedia's hardware costs.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 36
+  },
+  {
+   "id": "2026-12-17",
+   "kind": "edition",
+   "date": "2026-12-17",
+   "url": "/2026/12/17/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 037 \u2014 Thursday, December 17, 2026",
+    "description": "Edition No. 037: Google pays $1 billion in an FTC schools AI settlement \u2014 plus four states suing AI labs, Google's Gemini Titanium cyber model, Physical Intelligence's pi1 robot model, Cyera's $1 billion raise, and Meta's Muse on glasses."
+   },
+   "lead_slug": "google-ftc-schools-ai-settlement",
+   "article_slugs": [
+    "google-ftc-schools-ai-settlement",
+    "four-states-sue-ai-labs",
+    "google-gemini-titanium-cyber-model",
+    "physical-intelligence-pi1-robot-model",
+    "cyera-1-billion-series-h"
+   ],
+   "briefs": "2026-12-17",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Google pays $1 billion in FTC schools AI settlement",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Four states sue AI labs over high-risk models",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google launches Gemini Titanium cyber model",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Physical Intelligence unveils pi1 robot model",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Cyera raises $1 billion at $20 billion value",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Meta rolls out Muse on AI glasses in US beta",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$1B",
+     "Google's proposed FTC settlement"
+    ],
+    [
+     "$20B",
+     "Cyera's valuation in its Series H"
+    ],
+    [
+     "6:53",
+     "pi1's physical task horizon, in minutes and seconds"
+    ],
+    [
+     "100+",
+     "Zero-days found with Titanium in 48 hours"
+    ]
+   ],
+   "watchbox": [
+    "Court approval of the Google FTC settlement",
+    "Injunction responses due December 30",
+    "Independent replication of Titanium's results",
+    "Whether pi1's horizon holds outside the company's tests",
+    "Cyera's next acquisition after Oasis"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Google pays $1 billion in FTC schools AI settlement",
+   "archive_summary": "5 stories and 1 brief: Google's FTC settlement, the four-states lawsuit, Gemini Titanium, Physical Intelligence's pi1, Cyera's Series H, and Meta's Muse glasses beta.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 37
   }
  ],
  "homepage": {
-  "edition": "2026-12-16",
-  "briefs": "2026-12-16",
+  "edition": "2026-12-17",
+  "briefs": "2026-12-17",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
