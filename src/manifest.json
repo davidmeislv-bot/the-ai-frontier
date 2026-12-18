@@ -8496,6 +8496,151 @@
    ],
    "body_file": "content/articles/cyera-1-billion-series-h.html",
    "head_title": "Cyera raises $1 billion at $20 billion value | Wire Willow"
+  },
+  {
+   "id": "lutnick-brick-chips",
+   "slug": "lutnick-chipmakers-brick-chips-china",
+   "edition": "2026-12-18",
+   "url": "/2026/12/18/lutnick-chipmakers-brick-chips-china/",
+   "title": "Lutnick says chipmakers must brick chips sent to China",
+   "dek": "Commerce says a rule in the next month would require location software in restricted chips that shuts them down if they reach China.",
+   "category": "ai",
+   "date": "2026-12-18",
+   "published": "2026-12-18T07:28:26-08:00",
+   "modified": "2026-12-18T07:28:26-08:00",
+   "read_time": "1 min read",
+   "image": "/images/lutnick-chipmakers-brick-chips-china.webp",
+   "image_alt": "A bright warehouse shelf stacked with computer chips in daylight",
+   "og_image": "https://wirewillow.com/images/og-lutnick-chipmakers-brick-chips-china.jpg",
+   "caption": "Illustration: Wire Willow. The bricking rule is a proposal described in testimony, not a published rule.",
+   "sources": [
+    [
+     "TechCrunch, Dec. 17",
+     "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    ],
+    [
+     "Reuters, Dec. 17",
+     "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"
+    ]
+   ],
+   "body_file": "content/articles/lutnick-chipmakers-brick-chips-china.html",
+   "head_title": "Lutnick says chipmakers must brick chips sent to China | Wire Willow"
+  },
+  {
+   "id": "tiktok-eu-fine",
+   "slug": "tiktok-eu-addictive-design-fine",
+   "edition": "2026-12-18",
+   "url": "/2026/12/18/tiktok-eu-addictive-design-fine/",
+   "title": "TikTok fined $2 billion by EU over addictive design",
+   "dek": "TikTok must disable infinite scroll, add screen-time breaks and bar minors at night in the EU, with an action plan due by the end of May 2027.",
+   "category": "industry",
+   "date": "2026-12-18",
+   "published": "2026-12-18T07:28:26-08:00",
+   "modified": "2026-12-18T07:28:26-08:00",
+   "read_time": "1 min read",
+   "image": "/images/tiktok-eu-addictive-design-fine.webp",
+   "image_alt": "A bright smartphone on a desk beside a clock in daylight",
+   "og_image": "https://wirewillow.com/images/og-tiktok-eu-addictive-design-fine.jpg",
+   "caption": "Illustration: Wire Willow. TikTok says it will appeal the Commission's decision.",
+   "sources": [
+    [
+     "TechCrunch, Dec. 17",
+     "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+    ],
+    [
+     "Wired, Dec. 17",
+     "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design"
+    ]
+   ],
+   "body_file": "content/articles/tiktok-eu-addictive-design-fine.html",
+   "head_title": "TikTok fined $2 billion by EU over addictive design | Wire Willow"
+  },
+  {
+   "id": "mistral-5-models",
+   "slug": "mistral-nano-flash-5-models",
+   "edition": "2026-12-18",
+   "url": "/2026/12/18/mistral-nano-flash-5-models/",
+   "title": "Mistral releases Nano and Flash 5 open models",
+   "dek": "Flash has 422 billion parameters with 24 billion active; Nano has 95 billion, runs on one H100, and both are previews priced from $0.105 per million.",
+   "category": "ai",
+   "date": "2026-12-18",
+   "published": "2026-12-18T07:28:26-08:00",
+   "modified": "2026-12-18T07:28:26-08:00",
+   "read_time": "1 min read",
+   "image": "/images/mistral-nano-flash-5-models.webp",
+   "image_alt": "A bright server room with a single graphics card in daylight",
+   "og_image": "https://wirewillow.com/images/og-mistral-nano-flash-5-models.jpg",
+   "caption": "Illustration: Wire Willow. Nano runs on a single Nvidia H100; Flash needs eight.",
+   "sources": [
+    [
+     "Mistral, \"Mistral 5. Nano and Flash,\" Dec. 17 (primary)",
+     "https://mistral.ai/news/mistral-5/"
+    ],
+    [
+     "TechCrunch, Dec. 17",
+     "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    ]
+   ],
+   "body_file": "content/articles/mistral-nano-flash-5-models.html",
+   "head_title": "Mistral releases Nano and Flash 5 open models | Wire Willow"
+  },
+  {
+   "id": "inkling-preview",
+   "slug": "thinking-machines-inkling-interaction-preview",
+   "edition": "2026-12-18",
+   "url": "/2026/12/18/thinking-machines-inkling-interaction-preview/",
+   "title": "Thinking Machines opens Inkling Interaction preview",
+   "dek": "Inkling listens, watches and talks at once in a free US web demo capped at six minutes, while developer access stays on a waitlist for now.",
+   "category": "ai",
+   "date": "2026-12-18",
+   "published": "2026-12-18T07:28:26-08:00",
+   "modified": "2026-12-18T07:28:26-08:00",
+   "read_time": "1 min read",
+   "image": "/images/thinking-machines-inkling-interaction-preview.webp",
+   "image_alt": "A bright desk with a microphone and headphones in daylight",
+   "og_image": "https://wirewillow.com/images/og-thinking-machines-inkling-interaction-preview.jpg",
+   "caption": "Illustration: Wire Willow. The free demo is capped at six minutes a session, 15 sessions a day.",
+   "sources": [
+    [
+     "TechCrunch, Dec. 17",
+     "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    ],
+    [
+     "AI Frontier Post, Dec. 17",
+     "https://aifrontierpost.com/articles/thinking-machines-inkling-interaction-realtime-fork-dec17/"
+    ]
+   ],
+   "body_file": "content/articles/thinking-machines-inkling-interaction-preview.html",
+   "head_title": "Thinking Machines opens Inkling Interaction preview | Wire Willow"
+  },
+  {
+   "id": "block-settlement",
+   "slug": "block-964-million-cash-app-settlement",
+   "edition": "2026-12-18",
+   "url": "/2026/12/18/block-964-million-cash-app-settlement/",
+   "title": "Block agrees to $964 million Cash App settlement",
+   "dek": "The three-year deferred prosecution deal covers $764 million in forfeiture plus a $200 million penalty credited from a 2025 settlement.",
+   "category": "finance",
+   "date": "2026-12-18",
+   "published": "2026-12-18T07:28:26-08:00",
+   "modified": "2026-12-18T07:28:26-08:00",
+   "read_time": "1 min read",
+   "image": "/images/block-964-million-cash-app-settlement.webp",
+   "image_alt": "A bright office desk with a gavel and a phone in daylight",
+   "og_image": "https://wirewillow.com/images/og-block-964-million-cash-app-settlement.jpg",
+   "caption": "Illustration: Wire Willow. The $200 million penalty was credited from a 2025 settlement.",
+   "sources": [
+    [
+     "Reuters, Dec. 17",
+     "https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/"
+    ],
+    [
+     "PYMNTS, Dec. 17",
+     "https://www.pymnts.com/legal/aml/2026/justice-department-fines-block-964-million-for-cash-app-compliance-failures/"
+    ]
+   ],
+   "body_file": "content/articles/block-964-million-cash-app-settlement.html",
+   "head_title": "Block agrees to $964 million Cash App settlement | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -10328,6 +10473,25 @@
       [
        "Engadget, Dec. 16",
        "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-18": {
+   "briefs": [
+    {
+     "eyebrow": "TECH FINANCE",
+     "title": "Micron revenue quadruples on AI memory demand",
+     "body": "Micron reported fiscal first-quarter results on Thursday, December 17 for the quarter ended December 3. Revenue rose to $63.61 billion, up from $13.64 billion a year earlier, ahead of analyst expectations cited by the Wall Street Journal. Profit was $47.21 billion, or $41.19 a share; adjusted earnings were $39.93 a share. For the current second quarter, Micron guided to revenue of $66.5 billion to $69.5 billion and adjusted earnings of $42.50 to $44.50 a share. Its board authorized a $36 billion increase to its share repurchase program. Separately on Wednesday, December 16, Apple and Micron announced an $8.5 billion commitment for Apple to buy memory chips for its cellular modems, with Micron investing more than $1 billion to expand capacity at its Virginia plant and production expected to begin in 2028. Micron shares fell in extended trading after the earnings report despite the beat, according to WSJ market coverage; that share move is VOLATILE and should be re-pulled before publishing.",
+     "sources": [
+      [
+       "The Wall Street Journal, Dec. 17",
+       "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e"
+      ],
+      [
+       "The Wall Street Journal, Dec. 17, Apple-Micron deal",
+       "https://www.wsj.com/tech/micron-to-invest-more-than-1-billion-in-virginia-expansion-under-apple-deal-1cba2256"
       ]
      ]
     }
@@ -14450,11 +14614,100 @@
    "archive_summary": "5 stories and 1 brief: Google's FTC settlement, the four-states lawsuit, Gemini Titanium, Physical Intelligence's pi1, Cyera's Series H, and Meta's Muse glasses beta.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 37
+  },
+  {
+   "id": "2026-12-18",
+   "kind": "edition",
+   "date": "2026-12-18",
+   "url": "/2026/12/18/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 038 \u2014 Friday, December 18, 2026",
+    "description": "Edition No. 038: Lutnick says chipmakers must brick chips sent to China \u2014 plus TikTok's $2 billion EU fine, Mistral's Nano and Flash 5 models, Thinking Machines' Inkling preview, Block's $964 million settlement, and Micron's earnings."
+   },
+   "lead_slug": "lutnick-chipmakers-brick-chips-china",
+   "article_slugs": [
+    "lutnick-chipmakers-brick-chips-china",
+    "tiktok-eu-addictive-design-fine",
+    "mistral-nano-flash-5-models",
+    "thinking-machines-inkling-interaction-preview",
+    "block-964-million-cash-app-settlement"
+   ],
+   "briefs": "2026-12-18",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Lutnick says chipmakers must brick chips sent to China",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "TikTok fined $2 billion by EU over addictive design",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Mistral releases Nano and Flash 5 open models",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Thinking Machines opens Inkling Interaction preview",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Block agrees to $964 million Cash App settlement",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Micron revenue quadruples on AI memory demand",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$2B",
+     "TikTok's EU fine over addictive design"
+    ],
+    [
+     "$964M",
+     "Block's Cash App settlement with the DOJ"
+    ],
+    [
+     "422B",
+     "Parameters in Mistral's Flash 5 model"
+    ],
+    [
+     "$63.61B",
+     "Micron's quarterly revenue"
+    ]
+   ],
+   "watchbox": [
+    "The chip-bricking rule text, due within weeks",
+    "TikTok's appeal in the EU courts",
+    "Mistral 5's final release after preview",
+    "Inkling's developer waitlist opening",
+    "Block's three-year compliance period"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Lutnick says chipmakers must brick chips sent to China",
+   "archive_summary": "5 stories and 1 brief: the chip-bricking proposal, TikTok's EU fine, Mistral's new models, Inkling Interaction, Block's Cash App settlement, and Micron's earnings.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 38
   }
  ],
  "homepage": {
-  "edition": "2026-12-17",
-  "briefs": "2026-12-17",
+  "edition": "2026-12-18",
+  "briefs": "2026-12-18",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
