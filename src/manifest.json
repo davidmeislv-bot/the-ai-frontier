@@ -8641,6 +8641,151 @@
    ],
    "body_file": "content/articles/block-964-million-cash-app-settlement.html",
    "head_title": "Block agrees to $964 million Cash App settlement | Wire Willow"
+  },
+  {
+   "id": "chatgpt-live-video",
+   "slug": "openai-live-video-chat-chatgpt",
+   "edition": "2026-12-19",
+   "url": "/2026/12/19/openai-live-video-chat-chatgpt/",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "dek": "GPT-Live-1.2 can see through a phone camera and screen share, and is now the default voice model for Plus, Pro, Business and Enterprise users.",
+   "category": "ai",
+   "date": "2026-12-19",
+   "published": "2026-12-19T08:06:08-08:00",
+   "modified": "2026-12-19T08:06:08-08:00",
+   "read_time": "1 min read",
+   "image": "/images/openai-live-video-chat-chatgpt.webp",
+   "image_alt": "A bright smartphone on a tripod filming a kitchen counter in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-live-video-chat-chatgpt.jpg",
+   "caption": "Illustration: Wire Willow. GPT-Live-1.2 is now the default voice model for paid ChatGPT tiers.",
+   "sources": [
+    [
+     "TechCrunch, Dec. 18",
+     "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    ],
+    [
+     "MacRumors, Dec. 18",
+     "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/"
+    ]
+   ],
+   "body_file": "content/articles/openai-live-video-chat-chatgpt.html",
+   "head_title": "OpenAI adds live video chat to ChatGPT | Wire Willow"
+  },
+  {
+   "id": "gemini-helium",
+   "slug": "google-gemini-helium-drops-numbers",
+   "edition": "2026-12-19",
+   "url": "/2026/12/19/google-gemini-helium-drops-numbers/",
+   "title": "Google releases Gemini Helium, drops version numbers",
+   "dek": "Helium matches Hydrogen's top score at its default setting using over 40% fewer output tokens, at the same $1.50 and $7.50 per million price.",
+   "category": "ai",
+   "date": "2026-12-19",
+   "published": "2026-12-19T08:06:08-08:00",
+   "modified": "2026-12-19T08:06:08-08:00",
+   "read_time": "1 min read",
+   "image": "/images/google-gemini-helium-drops-numbers.webp",
+   "image_alt": "A bright desk with a helium balloon floating above it in daylight",
+   "og_image": "https://wirewillow.com/images/og-google-gemini-helium-drops-numbers.jpg",
+   "caption": "Illustration: Wire Willow. Helium keeps Hydrogen's price: $1.50 and $7.50 per million tokens.",
+   "sources": [
+    [
+     "Google, \"Gemini Helium: fast AI for high-volume workloads,\" Dec. 18 (primary)",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+    ],
+    [
+     "The AI Spotlight, Dec. 18",
+     "https://theaispotlight.com/a/gemini-helium-replaces-hydrogen-anthropic-blocks-claude-llm-research-rattle/"
+    ]
+   ],
+   "body_file": "content/articles/google-gemini-helium-drops-numbers.html",
+   "head_title": "Google releases Gemini Helium, drops version numbers | Wire Willow"
+  },
+  {
+   "id": "amazon-zipline",
+   "slug": "amazon-zipline-drone-delivery-2027",
+   "edition": "2026-12-19",
+   "url": "/2026/12/19/amazon-zipline-drone-delivery-2027/",
+   "title": "Amazon signs Zipline for drone delivery from 2027",
+   "dek": "Zipline will fly eligible Amazon Now and select Same-Day orders from smaller sites starting in 2027, while Prime Air keeps larger sites.",
+   "category": "drones",
+   "date": "2026-12-19",
+   "published": "2026-12-19T08:06:08-08:00",
+   "modified": "2026-12-19T08:06:08-08:00",
+   "read_time": "1 min read",
+   "image": "/images/amazon-zipline-drone-delivery-2027.webp",
+   "image_alt": "A bright delivery drone lowering a small pod over a suburban street in daylight",
+   "og_image": "https://wirewillow.com/images/og-amazon-zipline-drone-delivery-2027.jpg",
+   "caption": "Illustration: Wire Willow. Zipline deliveries for Amazon start in 2027, from smaller sites.",
+   "sources": [
+    [
+     "Amazon announcement, Dec. 18 (primary)",
+     "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement"
+    ],
+    [
+     "Zipline announcement, Dec. 18",
+     "https://go.zipline.com/newsroom/zipline-amazon-sign-agreement-for-drone-delivery-across-the-country"
+    ]
+   ],
+   "body_file": "content/articles/amazon-zipline-drone-delivery-2027.html",
+   "head_title": "Amazon signs Zipline for drone delivery from 2027 | Wire Willow"
+  },
+  {
+   "id": "stripe-vault",
+   "slug": "stripe-vault-cards-agent-payments",
+   "edition": "2026-12-19",
+   "url": "/2026/12/19/stripe-vault-cards-agent-payments/",
+   "title": "Stripe launches Vault for cards and AI agent payments",
+   "dek": "Vault stores cards for any processor and issues single-use agentic tokens for Visa and Mastercard, so agents pay without raw card numbers.",
+   "category": "finance",
+   "date": "2026-12-19",
+   "published": "2026-12-19T08:06:08-08:00",
+   "modified": "2026-12-19T08:06:08-08:00",
+   "read_time": "1 min read",
+   "image": "/images/stripe-vault-cards-agent-payments.webp",
+   "image_alt": "A bright bank vault door standing open in daylight",
+   "og_image": "https://wirewillow.com/images/og-stripe-vault-cards-agent-payments.jpg",
+   "caption": "Illustration: Wire Willow. Stripe did not publish Vault pricing in its announcement.",
+   "sources": [
+    [
+     "Stripe announcement, Dec. 18 (primary), via TechBarDaily, Dec. 18",
+     "https://www.techbardaily.com/2026/12/stripe-vault-ai-agents-pay.html"
+    ],
+    [
+     "Digital Influence, Dec. 19",
+     "https://digitalinfluence.com/news/stripe-launches-vault-to-store-cards-for-any-processor"
+    ]
+   ],
+   "body_file": "content/articles/stripe-vault-cards-agent-payments.html",
+   "head_title": "Stripe launches Vault for cards and AI agent payments | Wire Willow"
+  },
+  {
+   "id": "reverse-acquihires",
+   "slug": "ftc-doj-reverse-acquihires-review",
+   "edition": "2026-12-19",
+   "url": "/2026/12/19/ftc-doj-reverse-acquihires-review/",
+   "title": "FTC and DOJ say reverse acquihires need review",
+   "dek": "A deal that pairs a technology transfer with key staff counts as an asset acquisition, the agencies said, and may need an HSR filing first.",
+   "category": "industry",
+   "date": "2026-12-19",
+   "published": "2026-12-19T08:06:08-08:00",
+   "modified": "2026-12-19T08:06:08-08:00",
+   "read_time": "1 min read",
+   "image": "/images/ftc-doj-reverse-acquihires-review.webp",
+   "image_alt": "A bright office desk with a magnifying glass over a contract in daylight",
+   "og_image": "https://wirewillow.com/images/og-ftc-doj-reverse-acquihires-review.jpg",
+   "caption": "Illustration: Wire Willow. The statement is policy guidance, not a new rule.",
+   "sources": [
+    [
+     "U.S. Department of Justice and FTC joint statement release, Dec. 17 (primary)",
+     "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability"
+    ],
+    [
+     "The Verge, Dec. 18",
+     "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    ]
+   ],
+   "body_file": "content/articles/ftc-doj-reverse-acquihires-review.html",
+   "head_title": "FTC and DOJ say reverse acquihires need review | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -10492,6 +10637,40 @@
       [
        "The Wall Street Journal, Dec. 17, Apple-Micron deal",
        "https://www.wsj.com/tech/micron-to-invest-more-than-1-billion-in-virginia-expansion-under-apple-deal-1cba2256"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-19": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "EFF urges Google to let all users turn off AI Search",
+     "body": "The Electronic Frontier Foundation on Thursday, December 18 called on Google to let every user turn off AI features in Search, not only schools. In a $1 billion settlement with the Federal Trade Commission this week, Google agreed to let schools disable AI features without losing access to Search, according to TechCrunch's reporting on the settlement. The EFF argued that Google's agreement undermines its earlier claim that AI and Search are too deeply integrated to separate. Until Google offers that setting to everyone, the EFF released Just the Links, a free browser extension that removes AI summaries from Google and Bing. It works in Chrome, Safari, Firefox, Edge and other Chrome-based browsers, and on mobile in Firefox and Safari, and the EFF said it collects and shares no user data. The group called the extension a stopgap and asked for a built-in control that needs no install and no sign-in.",
+     "sources": [
+      [
+       "TechCrunch, Dec. 18",
+       "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      ],
+      [
+       "NRMNRD, Dec. 19",
+       "https://nrmnrd.com/story/eff-just-the-links-google-ai-off/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "TECH FINANCE",
+     "title": "Anthropic pacing clashes with Wall Street growth bets",
+     "body": "Two analyst reports this week started coverage of Anthropic with overweight ratings and projected more than $1 trillion in annual revenue by 2031, according to TechCrunch. Wells Fargo set a $150 price target and projected $400 billion a year in compute spending for training and research by 2031. JPMorgan set a $175 target. Both banks worked on Anthropic's IPO, a fact TechCrunch noted in its reporting. Those projections assume Anthropic keeps its frontier lead by spending heavily on compute and using its own models to speed its research. That sits against the company's own stated position: chief executive Dario Amodei has called for regulation to pace AI development, the company recently delayed pre-training its next frontier model by at least six weeks, and it is testing a 14-day wait before using a newly trained frontier model in capability research. Those steps are reported by TechCrunch as the company's actions and statements. Separately, California bill SB 27, described in the same reporting as recently introduced, would let regulators cap compute for frontier development, and a bipartisan group of four state attorneys general sued Anthropic and competitors on Wednesday, December 16 seeking to halt training and release of new systems until safety can be independently established. The lawsuit is a filing seeking that outcome, not a court ruling.",
+     "sources": [
+      [
+       "TechCrunch, Dec. 18",
+       "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+      ],
+      [
+       "The Inference, Dec. 18",
+       "https://theinference.org/article/index-funds-must-buy-18-7-billion-of-anthropic-before-monday-s-open"
       ]
      ]
     }
@@ -14703,12 +14882,107 @@
    "archive_summary": "5 stories and 1 brief: the chip-bricking proposal, TikTok's EU fine, Mistral's new models, Inkling Interaction, Block's Cash App settlement, and Micron's earnings.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 38
+  },
+  {
+   "id": "2026-12-19",
+   "kind": "edition",
+   "date": "2026-12-19",
+   "url": "/2026/12/19/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 039 \u2014 Saturday, December 19, 2026",
+    "description": "Edition No. 039: OpenAI adds live video chat to ChatGPT \u2014 plus Google's Gemini Helium, Amazon's Zipline drone deal, Stripe Vault, the FTC and DOJ on reverse acquihires, the EFF's AI off switch, and Anthropic's Wall Street bets."
+   },
+   "lead_slug": "openai-live-video-chat-chatgpt",
+   "article_slugs": [
+    "openai-live-video-chat-chatgpt",
+    "google-gemini-helium-drops-numbers",
+    "amazon-zipline-drone-delivery-2027",
+    "stripe-vault-cards-agent-payments",
+    "ftc-doj-reverse-acquihires-review"
+   ],
+   "briefs": "2026-12-19",
+   "briefs_label": "Two more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "OpenAI adds live video chat to ChatGPT",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google releases Gemini Helium, drops version numbers",
+     "",
+     ""
+    ],
+    [
+     "DRONES",
+     "Amazon signs Zipline for drone delivery from 2027",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Stripe launches Vault for cards and AI agent payments",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "FTC and DOJ say reverse acquihires need review",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "EFF urges Google to let all users turn off AI Search",
+     "",
+     ""
+    ],
+    [
+     "TECH FINANCE",
+     "Anthropic pacing clashes with Wall Street growth bets",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "55",
+     "Gemini Helium's top intelligence index score"
+    ],
+    [
+     "$650M",
+     "Microsoft's Inflection licensing fee"
+    ],
+    [
+     "12B+",
+     "Card network tokens Stripe says it has vaulted"
+    ],
+    [
+     "$1T+",
+     "Projected Anthropic revenue by 2031"
+    ]
+   ],
+   "watchbox": [
+    "Whether Hydrogen gets a shutdown date",
+    "Zipline's first Amazon launch locations",
+    "Vault pricing when Stripe publishes it",
+    "The first HSR filing tested under the statement",
+    "Anthropic's next analyst targets"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "OpenAI adds live video chat to ChatGPT",
+   "archive_summary": "5 stories and 2 briefs: ChatGPT's live video, Gemini Helium, Amazon and Zipline, Stripe Vault, reverse acquihires, the EFF's off switch, and Anthropic's analyst bets.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 39
   }
  ],
  "homepage": {
-  "edition": "2026-12-18",
-  "briefs": "2026-12-18",
-  "briefs_label": "One more thing",
+  "edition": "2026-12-19",
+  "briefs": "2026-12-19",
+  "briefs_label": "Two more things",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
