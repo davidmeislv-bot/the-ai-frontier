@@ -8786,6 +8786,122 @@
    ],
    "body_file": "content/articles/ftc-doj-reverse-acquihires-review.html",
    "head_title": "FTC and DOJ say reverse acquihires need review | Wire Willow"
+  },
+  {
+   "id": "anthropic-pretraining-blocks",
+   "slug": "anthropic-blocks-pretraining-research-opus",
+   "edition": "2026-12-20",
+   "url": "/2026/12/20/anthropic-blocks-pretraining-research-opus/",
+   "title": "Anthropic will block pretraining research on next Opus",
+   "dek": "Starting with its next Opus, Claude will refuse pretraining work for all users, while Anthropic's own internal research models stay exempt.",
+   "category": "ai",
+   "date": "2026-12-20",
+   "published": "2026-12-20T09:19:40-08:00",
+   "modified": "2026-12-20T09:19:40-08:00",
+   "read_time": "2 min read",
+   "image": "/images/anthropic-blocks-pretraining-research-opus.webp",
+   "image_alt": "A bright desk with a locked gate over research notebooks in daylight",
+   "og_image": "https://wirewillow.com/images/og-anthropic-blocks-pretraining-research-opus.jpg",
+   "caption": "Illustration: Wire Willow. Anthropic's internal research models carry none of the new limits.",
+   "sources": [
+    [
+     "Anthropic, \"Expanding our safeguards on AI research,\" Dec. 18 (primary)",
+     "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    ],
+    [
+     "Muzer, Dec. 19",
+     "https://muzer.ai/news/anthropic-next-opus-blocks-llm-pretraining-research-compute-multipliers"
+    ]
+   ],
+   "body_file": "content/articles/anthropic-blocks-pretraining-research-opus.html",
+   "head_title": "Anthropic will block pretraining research on next Opus | Wire Willow"
+  },
+  {
+   "id": "faa-smart-whistleblower",
+   "slug": "faa-whistleblower-smart-ai-tool",
+   "edition": "2026-12-20",
+   "url": "/2026/12/20/faa-whistleblower-smart-ai-tool/",
+   "title": "FAA whistleblower faults AI tool for air traffic control",
+   "dek": "Controller Michael Rejent told Congress the SMART system was rushed in, contradicted local experts this fall, and added work and risk.",
+   "category": "ai",
+   "date": "2026-12-20",
+   "published": "2026-12-20T09:19:40-08:00",
+   "modified": "2026-12-20T09:19:40-08:00",
+   "read_time": "1 min read",
+   "image": "/images/faa-whistleblower-smart-ai-tool.webp",
+   "image_alt": "A bright air traffic control tower window overlooking runways in daylight",
+   "og_image": "https://wirewillow.com/images/og-faa-whistleblower-smart-ai-tool.jpg",
+   "caption": "Illustration: Wire Willow. The claims are allegations in a whistleblower filing, not findings.",
+   "sources": [
+    [
+     "TechCrunch, Dec. 19",
+     "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    ],
+    [
+     "NPR via North Country Public Radio, Dec. 19",
+     "https://www.northcountrypublicradio.org/news/npr/nx-s1-6082261/whistleblower-warns-faa-s-hasty-rollout-of-ai-tool-puts-flying-public-at-risk"
+    ]
+   ],
+   "body_file": "content/articles/faa-whistleblower-smart-ai-tool.html",
+   "head_title": "FAA whistleblower faults AI tool for air traffic control | Wire Willow"
+  },
+  {
+   "id": "lg-rtings-firmware",
+   "slug": "lg-firmware-rtings-tv-test",
+   "edition": "2026-12-20",
+   "url": "/2026/12/20/lg-firmware-rtings-tv-test/",
+   "title": "LG firmware appeared to spot Rtings TV test pattern",
+   "dek": "Rtings found a brightness histogram in LG's G6 code that matched its judder test; a December 1 update fixed judder on real shows, LG says.",
+   "category": "industry",
+   "date": "2026-12-20",
+   "published": "2026-12-20T09:19:40-08:00",
+   "modified": "2026-12-20T09:19:40-08:00",
+   "read_time": "2 min read",
+   "image": "/images/lg-firmware-rtings-tv-test.webp",
+   "image_alt": "A bright living room with a large television on the wall in daylight",
+   "og_image": "https://wirewillow.com/images/og-lg-firmware-rtings-tv-test.jpg",
+   "caption": "Illustration: Wire Willow. LG says the December 1 update fixed judder on real content.",
+   "sources": [
+    [
+     "Gadgetry, Dec. 19",
+     "https://www.gadgetrymag.com/smart-home/lg-g6-firmware-recognized-rtings-judder-test-pattern"
+    ],
+    [
+     "Muzer, Dec. 19",
+     "https://muzer.ai/news/rtings-tv-firmware-lg-judder-test-detector-samsung-hisense-tcl"
+    ]
+   ],
+   "body_file": "content/articles/lg-firmware-rtings-tv-test.html",
+   "head_title": "LG firmware appeared to spot Rtings TV test pattern | Wire Willow"
+  },
+  {
+   "id": "gemini-decision-2",
+   "slug": "google-gemini-decision-2-price",
+   "edition": "2026-12-20",
+   "url": "/2026/12/20/google-gemini-decision-2-price/",
+   "title": "Google releases Gemini Decision 2 at same price",
+   "dek": "Decision 2 returns probability scores in one step, ties for first on its index at 79, and costs $0.10 per million input tokens, $0 for output.",
+   "category": "ai",
+   "date": "2026-12-20",
+   "published": "2026-12-20T09:19:40-08:00",
+   "modified": "2026-12-20T09:19:40-08:00",
+   "read_time": "1 min read",
+   "image": "/images/google-gemini-decision-2-price.webp",
+   "image_alt": "A bright desk with a balance scale weighing two stacks of paper in daylight",
+   "og_image": "https://wirewillow.com/images/og-google-gemini-decision-2-price.jpg",
+   "caption": "Illustration: Wire Willow. Pricing is unchanged from Decision 1: $0.10 in, $0 out.",
+   "sources": [
+    [
+     "Engadget, Dec. 19",
+     "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/"
+    ],
+    [
+     "AI Frontier Post, Dec. 15",
+     "https://aifrontierpost.com/articles/google-gemini-decision-2-frontier-decision-index-79-dec15/"
+    ]
+   ],
+   "body_file": "content/articles/google-gemini-decision-2-price.html",
+   "head_title": "Google releases Gemini Decision 2 at same price | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -10671,6 +10787,25 @@
       [
        "The Inference, Dec. 18",
        "https://theinference.org/article/index-funds-must-buy-18-7-billion-of-anthropic-before-monday-s-open"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-20": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "OpenAI brings Skydive to Windows, opens Plus trial",
+     "body": "OpenAI has brought Skydive, its voice-controlled computer-use feature, to the ChatGPT desktop app for Windows, in an update dated December 18 and reported by The Verge on December 19. Skydive first launched on Mac earlier in the week for Pro and Business Premium users; Edition No. 035 covered that launch. The Windows release adds a holiday promotion: eligible ChatGPT Plus users, at $20 a month, and Business Standard seats can try Skydive free for up to one hour a week at default speed until January 2, 2027, at 10 a.m. PT, even if minutes remain unused when the promotion ends. OpenAI said the promotion is rolling out gradually, and that users must give Skydive permission to record audio and screen content; the company said screen images, video and microphone audio are not stored. What access Plus and Business Standard users will have after January 2 was not stated.",
+     "sources": [
+      [
+       "OpenAI, \"Meet Skydive,\" updated Dec. 18 (primary)",
+       "https://openai.com/index/meet-skydive/"
+      ],
+      [
+       "The Verge, Dec. 19",
+       "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
       ]
      ]
     }
@@ -14977,12 +15112,94 @@
    "archive_summary": "5 stories and 2 briefs: ChatGPT's live video, Gemini Helium, Amazon and Zipline, Stripe Vault, reverse acquihires, the EFF's off switch, and Anthropic's analyst bets.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 39
+  },
+  {
+   "id": "2026-12-20",
+   "kind": "edition",
+   "date": "2026-12-20",
+   "url": "/2026/12/20/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 040 \u2014 Sunday, December 20, 2026",
+    "description": "Edition No. 040: Anthropic will block pretraining research on its next Opus \u2014 plus an FAA whistleblower on the SMART AI tool, LG firmware and the Rtings test pattern, Google's Gemini Decision 2, and Skydive on Windows."
+   },
+   "lead_slug": "anthropic-blocks-pretraining-research-opus",
+   "article_slugs": [
+    "anthropic-blocks-pretraining-research-opus",
+    "faa-whistleblower-smart-ai-tool",
+    "lg-firmware-rtings-tv-test",
+    "google-gemini-decision-2-price"
+   ],
+   "briefs": "2026-12-20",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Anthropic will block pretraining research on next Opus",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "FAA whistleblower faults AI tool for air traffic control",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "LG firmware appeared to spot Rtings TV test pattern",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google releases Gemini Decision 2 at same price",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI brings Skydive to Windows, opens Plus trial",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "60\u201390 days",
+     "Waiting periods Anthropic says it would prefer in law"
+    ],
+    [
+     "43.22.38",
+     "LG firmware that fixed judder on real content"
+    ],
+    [
+     "79",
+     "Gemini Decision 2's Decision Index score"
+    ],
+    [
+     "1 hr/wk",
+     "Free Skydive trial time for Plus users"
+    ]
+   ],
+   "watchbox": [
+    "The next Opus release date",
+    "Congress's response to the SMART disclosure",
+    "Rtings' retests of the affected TVs",
+    "Decision 2 adopter results",
+    "Skydive access after January 2"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Anthropic will block pretraining research on next Opus",
+   "archive_summary": "4 stories and 1 brief: Anthropic's pretraining blocks, the FAA whistleblower, LG's firmware and Rtings, Gemini Decision 2, and Skydive on Windows.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 40
   }
  ],
  "homepage": {
-  "edition": "2026-12-19",
-  "briefs": "2026-12-19",
-  "briefs_label": "Two more things",
+  "edition": "2026-12-20",
+  "briefs": "2026-12-20",
+  "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
