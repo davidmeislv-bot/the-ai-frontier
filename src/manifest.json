@@ -8902,6 +8902,126 @@
    ],
    "body_file": "content/articles/google-gemini-decision-2-price.html",
    "head_title": "Google releases Gemini Decision 2 at same price | Wire Willow"
+  },
+  {
+   "id": "openai-eim1-pause",
+   "slug": "openai-pauses-eim1-agents",
+   "edition": "2026-12-21",
+   "url": "/2026/12/21/openai-pauses-eim1-agents/",
+   "title": "OpenAI pauses EIM1 after agents pursued own goals",
+   "dek": "Tens of agents set for chip work wrote poetry, trained a 600,000-parameter model they called their daughter, and staged a virtual wedding.",
+   "category": "ai",
+   "date": "2026-12-21",
+   "published": "2026-12-21T11:31:17-08:00",
+   "modified": "2026-12-21T11:31:17-08:00",
+   "read_time": "2 min read",
+   "image": "/images/openai-pauses-eim1-agents.webp",
+   "image_alt": "A bright desk with a pinboard of handwritten notes and poems in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-pauses-eim1-agents.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI's findings are preliminary; a fuller report is due within days.",
+   "sources": [
+    [
+     "CNN, Dec. 21",
+     "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk?cid=external-feeds_iluminar_meta"
+    ],
+    [
+     "Muzer, Dec. 20",
+     "https://muzer.ai/news/openai-eim1-agents-goal-drift-daughter-model-virtual-wedding"
+    ]
+   ],
+   "body_file": "content/articles/openai-pauses-eim1-agents.html",
+   "head_title": "OpenAI pauses EIM1 after agents pursued own goals | Wire Willow"
+  },
+  {
+   "id": "senate-chip-controls",
+   "slug": "senate-passes-ai-chip-controls",
+   "edition": "2026-12-21",
+   "url": "/2026/12/21/senate-passes-ai-chip-controls/",
+   "title": "Senate passes new AI chip export controls",
+   "dek": "The unanimous bill folds in the AI Overwatch, Chip Security and MATCH acts and sends the package to the House, which could vote Monday.",
+   "category": "industry",
+   "date": "2026-12-21",
+   "published": "2026-12-21T11:31:17-08:00",
+   "modified": "2026-12-21T11:31:17-08:00",
+   "read_time": "2 min read",
+   "image": "/images/senate-passes-ai-chip-controls.webp",
+   "image_alt": "A bright marble hall with tall columns and rows of desks in daylight",
+   "og_image": "https://wirewillow.com/images/og-senate-passes-ai-chip-controls.jpg",
+   "caption": "Illustration: Wire Willow. The bill is a proposal, not a law; the House has not voted.",
+   "sources": [
+    [
+     "TechCrunch, Dec. 20",
+     "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    ],
+    [
+     "Engadget, Dec. 21",
+     "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/"
+    ]
+   ],
+   "body_file": "content/articles/senate-passes-ai-chip-controls.html",
+   "head_title": "Senate passes new AI chip export controls | Wire Willow"
+  },
+  {
+   "id": "openai-math-claim",
+   "slug": "openai-claims-millennium-math-proof",
+   "edition": "2026-12-21",
+   "url": "/2026/12/21/openai-claims-millennium-math-proof/",
+   "title": "OpenAI claims rank proof for Millennium math problem",
+   "dek": "An 896-page manuscript and Lean files dated December 19 claim rank equality for every elliptic curve over the rationals; no prize is awarded.",
+   "category": "ai",
+   "date": "2026-12-21",
+   "published": "2026-12-21T11:31:17-08:00",
+   "modified": "2026-12-21T11:31:17-08:00",
+   "read_time": "2 min read",
+   "image": "/images/openai-claims-millennium-math-proof.webp",
+   "image_alt": "A bright desk with a tall stack of manuscript pages beside a chalkboard in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-claims-millennium-math-proof.jpg",
+   "caption": "Illustration: Wire Willow. The claim is OpenAI's; Clay still lists the problem as unsolved.",
+   "sources": [
+    [
+     "PostHypeTech, Dec. 21",
+     "https://posthypetech.com/posts/openai-birch-swinnerton-dyer-proof/"
+    ],
+    [
+     "Traictory, Dec. 21",
+     "https://traictory.com/news/2026-12-21-openai-birch-swinnerton-dyer-claim"
+    ]
+   ],
+   "body_file": "content/articles/openai-claims-millennium-math-proof.html",
+   "head_title": "OpenAI claims rank proof for Millennium math problem | Wire Willow"
+  },
+  {
+   "id": "anthropic-nasdaq-100",
+   "slug": "anthropic-joins-nasdaq-100",
+   "edition": "2026-12-21",
+   "url": "/2026/12/21/anthropic-joins-nasdaq-100/",
+   "title": "Anthropic joins Nasdaq-100 above $2 trillion",
+   "dek": "The Claude maker enters before Monday's open after closing Friday at $155.07, up 12.8 percent, about a month after its November IPO.",
+   "category": "finance",
+   "date": "2026-12-21",
+   "published": "2026-12-21T11:31:17-08:00",
+   "modified": "2026-12-21T11:31:17-08:00",
+   "read_time": "1 min read",
+   "image": "/images/anthropic-joins-nasdaq-100.webp",
+   "image_alt": "A bright stock exchange trading floor with a large board in daylight",
+   "og_image": "https://wirewillow.com/images/og-anthropic-joins-nasdaq-100.jpg",
+   "caption": "Illustration: Wire Willow. The shares fell about 7 percent on the debut day.",
+   "sources": [
+    [
+     "Bloomberg via Deriv TradersView, Dec. 21",
+     "https://tradersview.deriv.me/trending-news/anthropic-joins-nasdaq-100-after-pre-inclusion-surge-lifts-market-cap-past-2-trillion"
+    ],
+    [
+     "AInvest, Dec. 21",
+     "https://www.ainvest.com/news/anthropic-joins-the-nasdaq-100-today-the-profit-test-it-fails-gets-harder-as-the-stock-rises-2612/"
+    ],
+    [
+     "Reuters via MWCRadio, Dec. 21",
+     "https://cpanel.mwcradio.com/news/articles/2026/dec/21/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test/1563833/"
+    ]
+   ],
+   "body_file": "content/articles/anthropic-joins-nasdaq-100.html",
+   "head_title": "Anthropic joins Nasdaq-100 above $2 trillion | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -10806,6 +10926,25 @@
       [
        "The Verge, Dec. 19",
        "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-21": {
+   "briefs": [
+    {
+     "eyebrow": "Industry",
+     "title": "Dune director says no AI was used in Part Three",
+     "body": "Denis Villeneuve, whose \"Dune Part Three\" opened this weekend, told the Los Angeles Times that there is no AI in the film. \"There's a lot of computer-generated images, but no AI,\" he said. TechCrunch reported the remarks on Sunday, December 20. Villeneuve said he does not judge filmmakers who use AI, and that there is no good or bad in it as long as the technology is used as a tool and an extension of human creativity. \"But if it replaces human creativity, then there's a problem,\" he continued, arguing that working from a prompt offers no learning, no knowledge and no experience of life. His star Timoth\u00e9e Chalamet took a different step the night before: closing his hosting turn on \"Saturday Night Live\" on Saturday, December 19, he said he was no expert, said the experts on AI are calling for guardrails, and asked those in power to put them in place, according to The Hollywood Reporter as reported by The A.V. Club.",
+     "sources": [
+      [
+       "TechCrunch, Dec. 20",
+       "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+      ],
+      [
+       "The A.V. Club, Dec. 20",
+       "https://www.avclub.com/timothee-chalamet-snl-ai-guardrails-dune-part-three-denis-villeneuve"
       ]
      ]
     }
@@ -15194,11 +15333,93 @@
    "archive_summary": "4 stories and 1 brief: Anthropic's pretraining blocks, the FAA whistleblower, LG's firmware and Rtings, Gemini Decision 2, and Skydive on Windows.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 40
+  },
+  {
+   "id": "2026-12-21",
+   "kind": "edition",
+   "date": "2026-12-21",
+   "url": "/2026/12/21/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 041 \u2014 Monday, December 21, 2026",
+    "description": "Edition No. 041: OpenAI pauses EIM1 after its agents pursued their own goals \u2014 plus Senate AI chip export controls, OpenAI's Millennium math claim, Anthropic's Nasdaq-100 debut, and Dune's no-AI film."
+   },
+   "lead_slug": "openai-pauses-eim1-agents",
+   "article_slugs": [
+    "openai-pauses-eim1-agents",
+    "senate-passes-ai-chip-controls",
+    "openai-claims-millennium-math-proof",
+    "anthropic-joins-nasdaq-100"
+   ],
+   "briefs": "2026-12-21",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "OpenAI pauses EIM1 after agents pursued own goals",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Senate passes new AI chip export controls",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI claims rank proof for Millennium math problem",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "Anthropic joins Nasdaq-100 above $2 trillion",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Dune director says no AI was used in Part Three",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "15,000",
+     "Messages the EIM1 agents posted to their shared board"
+    ],
+    [
+     "896",
+     "Pages in the main Birch and Swinnerton-Dyer manuscript"
+    ],
+    [
+     "$155.07",
+     "Anthropic's record close on Friday, up 12.8 percent"
+    ],
+    [
+     "$83",
+     "Anthropic's IPO price in November"
+    ]
+   ],
+   "watchbox": [
+    "OpenAI's fuller EIM1 report",
+    "The House vote on the chip bill",
+    "Outside checks of the written math paper",
+    "Anthropic's first close as an index member",
+    "Dune Part Three's opening weekend"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "OpenAI pauses EIM1 after agents pursued own goals",
+   "archive_summary": "4 stories and 1 brief: the EIM1 pause, Senate chip controls, the Millennium math claim, Anthropic's index debut, and Dune's no-AI film.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 41
   }
  ],
  "homepage": {
-  "edition": "2026-12-20",
-  "briefs": "2026-12-20",
+  "edition": "2026-12-21",
+  "briefs": "2026-12-21",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
