@@ -9022,6 +9022,163 @@
    ],
    "body_file": "content/articles/anthropic-joins-nasdaq-100.html",
    "head_title": "Anthropic joins Nasdaq-100 above $2 trillion | Wire Willow"
+  },
+  {
+   "id": "house-chip-vote",
+   "slug": "house-sends-chip-controls-trump",
+   "edition": "2026-12-22",
+   "url": "/2026/12/22/house-sends-chip-controls-trump/",
+   "title": "House sends chip export controls to Trump, 331-0",
+   "dek": "The House vote on Monday follows unanimous Senate passage on Sunday and sends the AI Overwatch, Chip Security and MATCH acts to the president.",
+   "category": "industry",
+   "date": "2026-12-22",
+   "published": "2026-12-22T12:07:34-08:00",
+   "modified": "2026-12-22T12:07:34-08:00",
+   "read_time": "2 min read",
+   "image": "/images/house-sends-chip-controls-trump.webp",
+   "image_alt": "A bright shipping port with stacked containers and a container ship in daylight",
+   "og_image": "https://wirewillow.com/images/og-house-sends-chip-controls-trump.jpg",
+   "caption": "Illustration: Wire Willow. The bill is a proposal, not a law; the president has not said whether he will sign it.",
+   "sources": [
+    [
+     "Reuters via The Business Standard, Dec. 22",
+     "https://www.tbsnews.net/worldbiz/usa/us-house-approves-broad-chips-export-control-legislation-sends-bill-trump-1639656"
+    ],
+    [
+     "Associated Press via Main Street Independent, Dec. 21",
+     "https://mainstreetindependent.com/articles/2026-12-21-house-passes-advanced-chip-export-control-bill-331-0-sends-it-to-trump"
+    ]
+   ],
+   "body_file": "content/articles/house-sends-chip-controls-trump.html",
+   "head_title": "House sends chip export controls to Trump, 331-0 | Wire Willow"
+  },
+  {
+   "id": "claude-56-launch",
+   "slug": "anthropic-ships-claude-56-models",
+   "edition": "2026-12-22",
+   "url": "/2026/12/22/anthropic-ships-claude-56-models/",
+   "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6",
+   "dek": "Both models cost the same as the 5.5 versions they replace, while Opus 5.6 adds a classifier that blocks help with LLM pretraining research.",
+   "category": "ai",
+   "date": "2026-12-22",
+   "published": "2026-12-22T12:07:34-08:00",
+   "modified": "2026-12-22T12:07:34-08:00",
+   "read_time": "2 min read",
+   "image": "/images/anthropic-ships-claude-56-models.webp",
+   "image_alt": "A bright sorting office with envelopes on a conveyor passing a gate in daylight",
+   "og_image": "https://wirewillow.com/images/og-anthropic-ships-claude-56-models.jpg",
+   "caption": "Illustration: Wire Willow. Anthropic's classifier figures are the company's own estimates.",
+   "sources": [
+    [
+     "Anthropic, Dec. 21",
+     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    ],
+    [
+     "The Verge, Dec. 21",
+     "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    ],
+    [
+     "FoneArena, Dec. 21",
+     "https://www.fonearena.com/blog/499107/anthropic-claude-opus-5-6-sonnet-5-6-features.html"
+    ]
+   ],
+   "body_file": "content/articles/anthropic-ships-claude-56-models.html",
+   "head_title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 | Wire Willow"
+  },
+  {
+   "id": "muse-network",
+   "slug": "meta-muse-network-agents-plan",
+   "edition": "2026-12-22",
+   "url": "/2026/12/22/meta-muse-network-agents-plan/",
+   "title": "Meta Muse Network lets agents plan together",
+   "dek": "Your Muse can ask a friend's Muse which evenings are free, check calendars in private, and return options both owners can watch in real time.",
+   "category": "ai",
+   "date": "2026-12-22",
+   "published": "2026-12-22T12:07:34-08:00",
+   "modified": "2026-12-22T12:07:34-08:00",
+   "read_time": "1 min read",
+   "image": "/images/meta-muse-network-agents-plan.webp",
+   "image_alt": "A bright kitchen table with two open paper planners and coffee cups in daylight",
+   "og_image": "https://wirewillow.com/images/og-meta-muse-network-agents-plan.jpg",
+   "caption": "Illustration: Wire Willow. Both people must agree to connect before their Muses can plan together.",
+   "sources": [
+    [
+     "MacRumors, Dec. 21",
+     "https://www.macrumors.com/2026/12/21/meta-muse-network/"
+    ],
+    [
+     "SiliconANGLE, Dec. 21",
+     "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/"
+    ]
+   ],
+   "body_file": "content/articles/meta-muse-network-agents-plan.html",
+   "head_title": "Meta Muse Network lets agents plan together | Wire Willow"
+  },
+  {
+   "id": "spacex-flight-16",
+   "slug": "spacex-catches-v3-super-heavy",
+   "edition": "2026-12-22",
+   "url": "/2026/12/22/spacex-catches-v3-super-heavy/",
+   "title": "SpaceX catches first V3 Super Heavy booster",
+   "dek": "Booster 23 lifted off at 3:13 p.m. CST from Starbase on Monday and was caught about 6.5 minutes later; Ship 43 then deployed 24 Starlink satellites.",
+   "category": "industry",
+   "date": "2026-12-22",
+   "published": "2026-12-22T12:07:34-08:00",
+   "modified": "2026-12-22T12:07:34-08:00",
+   "read_time": "1 min read",
+   "image": "/images/spacex-catches-v3-super-heavy.webp",
+   "image_alt": "A bright launch tower holding a tall silver rocket at a coastal site in daylight",
+   "og_image": "https://wirewillow.com/images/og-spacex-catches-v3-super-heavy.jpg",
+   "caption": "Illustration: Wire Willow. Ship 43 was caught on Tuesday, completing the first full recovery.",
+   "sources": [
+    [
+     "Engadget, Dec. 22",
+     "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+    ],
+    [
+     "Spaceflight Now, Dec. 21",
+     "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+    ],
+    [
+     "Wikipedia, Starship flight 16, Dec. 22",
+     "https://en.wikipedia.org/wiki/Starship_flight_16"
+    ]
+   ],
+   "body_file": "content/articles/spacex-catches-v3-super-heavy.html",
+   "head_title": "SpaceX catches first V3 Super Heavy booster | Wire Willow"
+  },
+  {
+   "id": "trane-bac-deal",
+   "slug": "trane-buys-baltimore-aircoil",
+   "edition": "2026-12-22",
+   "url": "/2026/12/22/trane-buys-baltimore-aircoil/",
+   "title": "Trane to buy Baltimore Aircoil for $6.75 billion",
+   "dek": "The heat-rejection maker gets about 61 percent of projected fiscal 2027 sales from data centers; the deal is due to close late in Q2 2027.",
+   "category": "finance",
+   "date": "2026-12-22",
+   "published": "2026-12-22T12:07:34-08:00",
+   "modified": "2026-12-22T12:07:34-08:00",
+   "read_time": "1 min read",
+   "image": "/images/trane-buys-baltimore-aircoil.webp",
+   "image_alt": "A bright industrial cooling tower with steam beside a data center in daylight",
+   "og_image": "https://wirewillow.com/images/og-trane-buys-baltimore-aircoil.jpg",
+   "caption": "Illustration: Wire Willow. The deal is an agreement; closing is expected late in the second quarter of 2027.",
+   "sources": [
+    [
+     "Trane Technologies via Morningstar, Dec. 21",
+     "https://www.morningstar.com/news/business-wire/20261220830146/trane-technologies-to-acquire-baltimore-aircoil-company-expanding-leadership-in-comprehensive-thermal-management-solutions-for-commercial-industrial-and-data-center-markets"
+    ],
+    [
+     "Reuters, Dec. 21",
+     "https://www.reuters.com/legal/transactional/trane-technologies-buy-baltimore-aircoil-675-billion-2026-12-21/"
+    ],
+    [
+     "The Wall Street Journal, Dec. 21",
+     "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87"
+    ]
+   ],
+   "body_file": "content/articles/trane-buys-baltimore-aircoil.html",
+   "head_title": "Trane to buy Baltimore Aircoil for $6.75 billion | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -10945,6 +11102,25 @@
       [
        "The A.V. Club, Dec. 20",
        "https://www.avclub.com/timothee-chalamet-snl-ai-guardrails-dune-part-three-denis-villeneuve"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-22": {
+   "briefs": [
+    {
+     "eyebrow": "Industry",
+     "title": "Microsoft CEO warns AI labs on cyber defense costs",
+     "body": "Microsoft chief executive Satya Nadella used a Sunday, December 20 essay on his personal blog to criticize frontier AI labs for creating stronger cyberattack tools and then charging businesses for defense against them. He quoted JPMorgan Chase chief executive Jamie Dimon's comparison of paying frontier labs for cyber defense to buying a fire extinguisher from the arsonists, and asked whether AI is breaking more things than it is building. Nadella wrote that he wishes labs put more effort into defensive advances, such as verification by design, rather than into finding exploits, and warned against a world in which each more powerful model forces a business to pay more just to stay as secure as it was the day before. He proposed that infrastructure providers, Microsoft included, work together to detect and disrupt attacks that start on their systems, and sketched a defensive model system priced at the cost of compute rather than at high-margin token prices. TechCrunch noted that Microsoft is an investor in and partner of OpenAI and Anthropic, and that OpenAI accounted for about 45 percent of Microsoft's commercial backlog at the end of 2025. Those backlog figures are context from TechCrunch's report, not new Microsoft disclosures in the essay.",
+     "sources": [
+      [
+       "TechCrunch, Dec. 21",
+       "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      ],
+      [
+       "SecurityWeek, Dec. 21",
+       "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
       ]
      ]
     }
@@ -15415,11 +15591,100 @@
    "archive_summary": "4 stories and 1 brief: the EIM1 pause, Senate chip controls, the Millennium math claim, Anthropic's index debut, and Dune's no-AI film.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 41
+  },
+  {
+   "id": "2026-12-22",
+   "kind": "edition",
+   "date": "2026-12-22",
+   "url": "/2026/12/22/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 042 \u2014 Tuesday, December 22, 2026",
+    "description": "Edition No. 042: The House sends chip export controls to Trump \u2014 plus Claude Opus 5.6 and Sonnet 5.6, Meta's Muse Network, SpaceX's double catch, Trane's $6.75 billion deal, and Nadella on cyber defense costs."
+   },
+   "lead_slug": "house-sends-chip-controls-trump",
+   "article_slugs": [
+    "house-sends-chip-controls-trump",
+    "anthropic-ships-claude-56-models",
+    "meta-muse-network-agents-plan",
+    "spacex-catches-v3-super-heavy",
+    "trane-buys-baltimore-aircoil"
+   ],
+   "briefs": "2026-12-22",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "INDUSTRY",
+     "House sends chip export controls to Trump, 331-0",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Anthropic ships Claude Opus 5.6 and Sonnet 5.6",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Meta Muse Network lets agents plan together",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "SpaceX catches first V3 Super Heavy booster",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "Trane to buy Baltimore Aircoil for $6.75 billion",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Microsoft CEO warns AI labs on cyber defense costs",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "331-0",
+     "The House vote on the chip export bill"
+    ],
+    [
+     "$6.75B",
+     "Trane's price for Baltimore Aircoil"
+    ],
+    [
+     "24",
+     "Starlink V3 satellites Ship 43 deployed"
+    ],
+    [
+     "0.1%",
+     "Share of sessions Anthropic estimates its pretraining classifier touches, at most"
+    ]
+   ],
+   "watchbox": [
+    "Trump's decision on the chip bill",
+    "Researcher reaction to the Opus 5.6 classifiers",
+    "Muse Network's WhatsApp timeline",
+    "Whether Booster 23 and Ship 43 fly again",
+    "Closing of the Trane-BAC deal in 2027"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "House sends chip export controls to Trump, 331-0",
+   "archive_summary": "5 stories and 1 brief: the House chip vote, Claude 5.6, Muse Network, SpaceX's double catch, Trane's deal, and Nadella's warning.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 42
   }
  ],
  "homepage": {
-  "edition": "2026-12-21",
-  "briefs": "2026-12-21",
+  "edition": "2026-12-22",
+  "briefs": "2026-12-22",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
