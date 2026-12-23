@@ -9179,6 +9179,155 @@
    ],
    "body_file": "content/articles/trane-buys-baltimore-aircoil.html",
    "head_title": "Trane to buy Baltimore Aircoil for $6.75 billion | Wire Willow"
+  },
+  {
+   "id": "ftc-roblox-suit",
+   "slug": "ftc-states-sue-roblox-safety",
+   "edition": "2026-12-23",
+   "url": "/2026/12/23/ftc-states-sue-roblox-safety/",
+   "title": "FTC and states sue Roblox over child safety claims",
+   "dek": "The FTC, Pennsylvania and Utah allege Roblox misled parents about filters and controls and broke the children's privacy rule; Roblox disputes the claims.",
+   "category": "industry",
+   "date": "2026-12-23",
+   "published": "2026-12-23T08:17:28-08:00",
+   "modified": "2026-12-23T08:17:28-08:00",
+   "read_time": "2 min read",
+   "image": "/images/ftc-states-sue-roblox-safety.webp",
+   "image_alt": "A bright colorful blocky game world with playground structures in daylight",
+   "og_image": "https://wirewillow.com/images/og-ftc-states-sue-roblox-safety.jpg",
+   "caption": "Illustration: Wire Willow. The claims are allegations; the case will be decided by a court.",
+   "sources": [
+    [
+     "Federal Trade Commission, Dec. 22",
+     "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
+    ],
+    [
+     "TechCrunch, Dec. 22",
+     "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+    ]
+   ],
+   "body_file": "content/articles/ftc-states-sue-roblox-safety.html",
+   "head_title": "FTC and states sue Roblox over child safety claims | Wire Willow"
+  },
+  {
+   "id": "google-deleted-post",
+   "slug": "google-deletes-ai-search-post",
+   "edition": "2026-12-23",
+   "url": "/2026/12/23/google-deletes-ai-search-post/",
+   "title": "Google deletes post saying AI search cuts site clicks",
+   "dek": "A Google Cloud post said AI answers mean far fewer people click to the source; Google removed it and called the framing an editorial lapse.",
+   "category": "ai",
+   "date": "2026-12-23",
+   "published": "2026-12-23T08:17:28-08:00",
+   "modified": "2026-12-23T08:17:28-08:00",
+   "read_time": "1 min read",
+   "image": "/images/google-deletes-ai-search-post.webp",
+   "image_alt": "A bright desk with a laptop and a magnifying glass over blank web pages in daylight",
+   "og_image": "https://wirewillow.com/images/og-google-deletes-ai-search-post.jpg",
+   "caption": "Illustration: Wire Willow. The post was Google's own statement, withdrawn as an editorial lapse.",
+   "sources": [
+    [
+     "TechCrunch, Dec. 21",
+     "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    ],
+    [
+     "Engadget, Dec. 22",
+     "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/"
+    ],
+    [
+     "9to5Google, Dec. 21",
+     "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/"
+    ]
+   ],
+   "body_file": "content/articles/google-deletes-ai-search-post.html",
+   "head_title": "Google deletes post saying AI search cuts site clicks | Wire Willow"
+  },
+  {
+   "id": "oss-scanner",
+   "slug": "anthropic-scanner-sends-85077-reports",
+   "edition": "2026-12-23",
+   "url": "/2026/12/23/anthropic-scanner-sends-85077-reports/",
+   "title": "Anthropic scanner sent 85,077 bug reports in two months",
+   "dek": "Anthropic says 594 projects got the reports, 25 percent are patched, and 36 percent of high or critical findings have been fixed so far.",
+   "category": "ai",
+   "date": "2026-12-23",
+   "published": "2026-12-23T08:17:28-08:00",
+   "modified": "2026-12-23T08:17:28-08:00",
+   "read_time": "1 min read",
+   "image": "/images/anthropic-scanner-sends-85077-reports.webp",
+   "image_alt": "A bright workshop bench with circuit boards under a scanning light in daylight",
+   "og_image": "https://wirewillow.com/images/og-anthropic-scanner-sends-85077-reports.jpg",
+   "caption": "Illustration: Wire Willow. The scanner figures are Anthropic's own report of its first two months.",
+   "sources": [
+    [
+     "Anthropic, Dec. 22",
+     "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    ],
+    [
+     "Wired, Dec. 22",
+     "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report"
+    ]
+   ],
+   "body_file": "content/articles/anthropic-scanner-sends-85077-reports.html",
+   "head_title": "Anthropic scanner sent 85,077 bug reports in two months | Wire Willow"
+  },
+  {
+   "id": "weride-london",
+   "slug": "uber-weride-gxr-london-tests",
+   "edition": "2026-12-23",
+   "url": "/2026/12/23/uber-weride-gxr-london-tests/",
+   "title": "Uber and WeRide bring GXR robotaxis to London tests",
+   "dek": "London is the sixth city in the Uber and WeRide partnership; GXR cars arrive in coming weeks for mapping and testing, with no ride date given.",
+   "category": "industry",
+   "date": "2026-12-23",
+   "published": "2026-12-23T08:17:28-08:00",
+   "modified": "2026-12-23T08:17:28-08:00",
+   "read_time": "1 min read",
+   "image": "/images/uber-weride-gxr-london-tests.webp",
+   "image_alt": "A bright London street with a white self-driving car and a red double-decker bus in daylight",
+   "og_image": "https://wirewillow.com/images/og-uber-weride-gxr-london-tests.jpg",
+   "caption": "Illustration: Wire Willow. The London step is mapping and testing; no passenger service has been announced.",
+   "sources": [
+    [
+     "TaxiFeed, Dec. 22",
+     "https://taxifeed.co.uk/uber-and-weride-to-map-and-test-gxr-vehicles-in-london"
+    ],
+    [
+     "Driverless News, Dec. 22",
+     "https://www.driverless.news/article/uber-weride-london-gxr-robotaxis"
+    ]
+   ],
+   "body_file": "content/articles/uber-weride-gxr-london-tests.html",
+   "head_title": "Uber and WeRide bring GXR robotaxis to London tests | Wire Willow"
+  },
+  {
+   "id": "sap-pigment",
+   "slug": "sap-exclusive-talks-buy-pigment",
+   "edition": "2026-12-23",
+   "url": "/2026/12/23/sap-exclusive-talks-buy-pigment/",
+   "title": "SAP in exclusive talks to buy Pigment planning platform",
+   "dek": "Terms were not disclosed; CNBC reported a $3 billion price from a briefed source, and closing is expected in the first half of 2027 if conditions are met.",
+   "category": "finance",
+   "date": "2026-12-23",
+   "published": "2026-12-23T08:17:28-08:00",
+   "modified": "2026-12-23T08:17:28-08:00",
+   "read_time": "1 min read",
+   "image": "/images/sap-exclusive-talks-buy-pigment.webp",
+   "image_alt": "A bright modern glass office tower against a blue sky in daylight",
+   "og_image": "https://wirewillow.com/images/og-sap-exclusive-talks-buy-pigment.jpg",
+   "caption": "Illustration: Wire Willow. The talks are exclusive discussions, not a signed deal; terms were not disclosed.",
+   "sources": [
+    [
+     "SAP News Center, Dec. 22",
+     "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+    ],
+    [
+     "CNBC via StockAnalysis, Dec. 22",
+     "https://stockanalysis.com/news/sap-pigment-exclusive-talks-acquisition/"
+    ]
+   ],
+   "body_file": "content/articles/sap-exclusive-talks-buy-pigment.html",
+   "head_title": "SAP in exclusive talks to buy Pigment planning platform | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -11121,6 +11270,25 @@
       [
        "SecurityWeek, Dec. 21",
        "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-23": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Grammarly parent settles expert review suit for $3.5M",
+     "body": "Grammarly's parent company, Superhuman, agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit over Grammarly's expert review AI tool, Engadget reported. The settlement is a proposal, not a final outcome: it still needs a judge's approval. The tool, introduced last year, gave writing advice presented as inspired by named authors and journalists. The New York Times reported it drew on about 279,000 experts, including Stephen King, Neil deGrasse Tyson, Carl Sagan and Kara Swisher, none of whom had given permission, according to the reporting. Technology journalist Julia Angwin filed the initial case, accusing the company of using names and likenesses for commercial purposes without consent and of creating a misleading impression of endorsement. Grammarly disabled expert reviews in March after backlash, and its chief executive apologized and said the feature would be reworked to give experts control over how they are represented. Engadget reported the proposed amount is about five times what Grammarly says it earned from the tool, and that, if a similar feature returns in the next three years, the companies would have to seek authors' consent and pay them for taking part.",
+     "sources": [
+      [
+       "Engadget, Dec. 22",
+       "http://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/"
+      ],
+      [
+       "StockAnalysis, Dec. 22",
+       "https://stockanalysis.com/news/grammarly-expert-review-settlement/"
       ]
      ]
     }
@@ -15680,11 +15848,101 @@
    "archive_summary": "5 stories and 1 brief: the House chip vote, Claude 5.6, Muse Network, SpaceX's double catch, Trane's deal, and Nadella's warning.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 42
+  },
+  {
+   "id": "2026-12-23",
+   "kind": "edition",
+   "date": "2026-12-23",
+   "url": "/2026/12/23/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 043 \u2014 Wednesday, December 23, 2026",
+    "description": "Edition No. 043: The FTC and two states sue Roblox over child safety \u2014 plus Google's deleted AI search post, Anthropic's bug scanner, WeRide robotaxis in London, SAP's Pigment talks, and Grammarly's settlement."
+   },
+   "lead_slug": "ftc-states-sue-roblox-safety",
+   "article_slugs": [
+    "ftc-states-sue-roblox-safety",
+    "google-deletes-ai-search-post",
+    "anthropic-scanner-sends-85077-reports",
+    "uber-weride-gxr-london-tests",
+    "sap-exclusive-talks-buy-pigment"
+   ],
+   "briefs": "2026-12-23",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "INDUSTRY",
+     "FTC and states sue Roblox over child safety claims",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Google deletes post saying AI search cuts site clicks",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Anthropic scanner sent 85,077 bug reports in two months",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Uber and WeRide bring GXR robotaxis to London tests",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "SAP in exclusive talks to buy Pigment planning platform",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Grammarly parent settles expert review suit for $3.5M",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "85,077",
+     "Bug reports Anthropic's OSS Scanner sent in two months"
+    ],
+    [
+     "594",
+     "Open-source projects enrolled in the scanner"
+    ],
+    [
+     "$3B",
+     "CNBC's reported price for Pigment, unconfirmed by SAP"
+    ],
+    [
+     "279,000",
+     "Experts Grammarly's tool drew on, per the reporting"
+    ]
+   ],
+   "watchbox": [
+    "The court's first rulings in the Roblox case",
+    "Whether Google restores or rewrites the post",
+    "How fast maintainers clear the scanner backlog",
+    "A permit filing for London robotaxi pilots",
+    "Signing and terms in the SAP-Pigment talks",
+    "Judge approval of the Grammarly settlement"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "FTC and states sue Roblox over child safety claims",
+   "archive_summary": "5 stories and 1 brief: the Roblox suit, Google's deleted post, Anthropic's scanner, WeRide in London, SAP's Pigment talks, and Grammarly's settlement.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 43
   }
  ],
  "homepage": {
-  "edition": "2026-12-22",
-  "briefs": "2026-12-22",
+  "edition": "2026-12-23",
+  "briefs": "2026-12-23",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
