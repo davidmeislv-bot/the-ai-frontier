@@ -9328,6 +9328,188 @@
    ],
    "body_file": "content/articles/sap-exclusive-talks-buy-pigment.html",
    "head_title": "SAP in exclusive talks to buy Pigment planning platform | Wire Willow"
+  },
+  {
+   "id": "altman-ai-agency",
+   "slug": "altman-proposes-federal-ai-agency",
+   "edition": "2026-12-24",
+   "url": "/2026/12/24/altman-proposes-federal-ai-agency/",
+   "title": "Sam Altman proposes new federal agency for AI safety",
+   "dek": "Altman proposed an agency for only the most capable labs, with common capability limits and safety cases required to go beyond them.",
+   "category": "ai",
+   "date": "2026-12-24",
+   "published": "2026-12-24T10:01:53-08:00",
+   "modified": "2026-12-24T10:01:53-08:00",
+   "read_time": "1 min read",
+   "image": "/images/altman-proposes-federal-ai-agency.webp",
+   "image_alt": "A bright government building with columns and a flag in daylight",
+   "og_image": "https://wirewillow.com/images/og-altman-proposes-federal-ai-agency.jpg",
+   "caption": "Illustration: Wire Willow. The agency is a proposal in a post, not a bill or a rule.",
+   "sources": [
+    [
+     "Gadgets 360",
+     "https://www.gadgets360.com/ai/news/sam-altman-says-openai-slowed-ai-development-for-safety-calls-for-federal-oversight-12507199"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    ]
+   ],
+   "body_file": "content/articles/altman-proposes-federal-ai-agency.html",
+   "head_title": "Sam Altman proposes new federal agency for AI safety | Wire Willow"
+  },
+  {
+   "id": "cybercab-delivery",
+   "slug": "tesla-delivers-first-private-cybercab",
+   "edition": "2026-12-24",
+   "url": "/2026/12/24/tesla-delivers-first-private-cybercab/",
+   "title": "Tesla delivers first Cybercab to a private buyer",
+   "dek": "The two-seat car drove itself to an Austin buyer; it costs $29,990 plus $299 a month and works only in Tesla robotaxi areas.",
+   "category": "industry",
+   "date": "2026-12-24",
+   "published": "2026-12-24T10:01:53-08:00",
+   "modified": "2026-12-24T10:01:53-08:00",
+   "read_time": "1 min read",
+   "image": "/images/tesla-delivers-first-private-cybercab.webp",
+   "image_alt": "A bright gold two-seat self-driving car on a suburban street in daylight",
+   "og_image": "https://wirewillow.com/images/og-tesla-delivers-first-private-cybercab.jpg",
+   "caption": "Illustration: Wire Willow. The first private delivery; a federal audit of the car's certification is still open.",
+   "sources": [
+    [
+     "Engadget",
+     "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
+    ]
+   ],
+   "body_file": "content/articles/tesla-delivers-first-private-cybercab.html",
+   "head_title": "Tesla delivers first Cybercab to a private buyer | Wire Willow"
+  },
+  {
+   "id": "metr-monitors",
+   "slug": "metr-anthropic-monitors-missed-escapes",
+   "edition": "2026-12-24",
+   "url": "/2026/12/24/metr-anthropic-monitors-missed-escapes/",
+   "title": "METR says Anthropic monitors missed simulated escapes",
+   "dek": "In 861 simulated rogue attempts, Anthropic's automatic layer blocked 15 percent, 2 percent reached humans, and none was escalated.",
+   "category": "ai",
+   "date": "2026-12-24",
+   "published": "2026-12-24T10:01:53-08:00",
+   "modified": "2026-12-24T10:01:53-08:00",
+   "read_time": "1 min read",
+   "image": "/images/metr-anthropic-monitors-missed-escapes.webp",
+   "image_alt": "A bright control room with screens and a warning light in daylight",
+   "og_image": "https://wirewillow.com/images/og-metr-anthropic-monitors-missed-escapes.jpg",
+   "caption": "Illustration: Wire Willow. The attempts were simulations injected by METR researchers, not real escapes.",
+   "sources": [
+    [
+     "METR",
+     "https://metr.org/anthropic-control-assessment-dec-2026.pdf"
+    ],
+    [
+     "Tested Intelligence",
+     "https://testedintelligence.com/metr-anthropic-agent-monitors-missed-attacks/"
+    ]
+   ],
+   "body_file": "content/articles/metr-anthropic-monitors-missed-escapes.html",
+   "head_title": "METR says Anthropic monitors missed simulated escapes | Wire Willow"
+  },
+  {
+   "id": "palo-alto-terra",
+   "slug": "palo-alto-networks-buy-terra-security",
+   "edition": "2026-12-24",
+   "url": "/2026/12/24/palo-alto-networks-buy-terra-security/",
+   "title": "Palo Alto Networks to buy Terra Security in AI deal",
+   "dek": "Terms were not disclosed; Calcalist reported $550 million, and Palo Alto expects the deal to close in its fiscal third quarter of 2027.",
+   "category": "finance",
+   "date": "2026-12-24",
+   "published": "2026-12-24T10:01:53-08:00",
+   "modified": "2026-12-24T10:01:53-08:00",
+   "read_time": "1 min read",
+   "image": "/images/palo-alto-networks-buy-terra-security.webp",
+   "image_alt": "A bright office building with a shield symbol in daylight",
+   "og_image": "https://wirewillow.com/images/og-palo-alto-networks-buy-terra-security.jpg",
+   "caption": "Illustration: Wire Willow. The purchase is announced, not closed; the price was not disclosed.",
+   "sources": [
+    [
+     "PR Newswire",
+     "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    ],
+    [
+     "SecurityWeek",
+     "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/"
+    ]
+   ],
+   "body_file": "content/articles/palo-alto-networks-buy-terra-security.html",
+   "head_title": "Palo Alto Networks to buy Terra Security in AI deal | Wire Willow"
+  },
+  {
+   "id": "roblox-texas",
+   "slug": "roblox-pays-texas-75-million",
+   "edition": "2026-12-24",
+   "url": "/2026/12/24/roblox-pays-texas-75-million/",
+   "title": "Roblox agrees to pay Texas $75 million in settlement",
+   "dek": "Texas said Roblox will add age assurance, adult-child chat limits and default screen time limits for under-13s; a judge must still sign.",
+   "category": "industry",
+   "date": "2026-12-24",
+   "published": "2026-12-24T10:01:53-08:00",
+   "modified": "2026-12-24T10:01:53-08:00",
+   "read_time": "2 min read",
+   "image": "/images/roblox-pays-texas-75-million.webp",
+   "image_alt": "A bright courtroom with a wooden judge bench and a gavel in daylight",
+   "og_image": "https://wirewillow.com/images/og-roblox-pays-texas-75-million.jpg",
+   "caption": "Illustration: Wire Willow. The judgment takes effect when a judge signs it; Roblox denies the allegations.",
+   "sources": [
+    [
+     "Texas Attorney General",
+     "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+    ],
+    [
+     "Engadget",
+     "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/legal/government/roblox-agrees-pay-75-million-texas-child-safety-lawsuit-2026-12-23/"
+    ]
+   ],
+   "body_file": "content/articles/roblox-pays-texas-75-million.html",
+   "head_title": "Roblox agrees to pay Texas $75 million in settlement | Wire Willow"
+  },
+  {
+   "id": "cloudflare-calls",
+   "slug": "cloudflare-ai-attack-calls-rise",
+   "edition": "2026-12-24",
+   "url": "/2026/12/24/cloudflare-ai-attack-calls-rise/",
+   "title": "Cloudflare says AI attack response calls rose 3,000%",
+   "dek": "Cloudflare says multiple actors, including nation-states, used agent frameworks, hitting staging and test sites where defenses are weakest.",
+   "category": "ai",
+   "date": "2026-12-24",
+   "published": "2026-12-24T10:01:53-08:00",
+   "modified": "2026-12-24T10:01:53-08:00",
+   "read_time": "2 min read",
+   "image": "/images/cloudflare-ai-attack-calls-rise.webp",
+   "image_alt": "A bright network operations center with a glowing world map in daylight",
+   "og_image": "https://wirewillow.com/images/og-cloudflare-ai-attack-calls-rise.jpg",
+   "caption": "Illustration: Wire Willow. The 3,000 percent is Cloudflare's own count of calls to its response unit.",
+   "sources": [
+    [
+     "Cloudflare",
+     "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    ]
+   ],
+   "body_file": "content/articles/cloudflare-ai-attack-calls-rise.html",
+   "head_title": "Cloudflare says AI attack response calls rose 3,000% | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -11289,6 +11471,25 @@
       [
        "StockAnalysis, Dec. 22",
        "https://stockanalysis.com/news/grammarly-expert-review-settlement/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-24": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Cohere closes merger with Germany's Aleph Alpha",
+     "body": "Cohere and Aleph Alpha said on Wednesday, December 23 that their business combination has completed after all required regulatory approvals. The combined company will operate under the Cohere name, anchored in Canada and Germany. The plan was first announced on April 24, 2026, and a definitive agreement was signed on September 16, 2026. Neither closing announcement disclosed the transaction value, ownership split or payment terms, and neither named the regulators that approved it. Reports citing Handelsblatt put the ownership split at roughly 90 percent on the Cohere side; that split is reported, not company-disclosed. Cohere chief executive Aidan Gomez leads the combined group. Ilhan Scheer, previously Aleph Alpha's co-chief executive, becomes chief operating officer, and Aleph Alpha co-founder Samuel Weinbach becomes chief research officer. Dealroom reported dual headquarters in Toronto and Berlin and more than 1,000 employees. The pitch is sovereign AI: deployment across cloud, virtual private cloud, on-premises and fully air-gapped settings, aimed at governments and regulated industries that want control over where a model runs and how data is governed. Cohere said it will deepen work with Schwarz Digits and STACKIT on European sovereign AI infrastructure. A combined valuation figure circulating in reports was not confirmed by either company and is not used here.",
+     "sources": [
+      [
+       "Cohere",
+       "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+      ],
+      [
+       "Dealroom",
+       "https://dealroom.co/news/184583-cohere-closes-aleph-alpha-merger-forms-35-7b-sovereign-ai-group/"
       ]
      ]
     }
@@ -15938,11 +16139,109 @@
    "archive_summary": "5 stories and 1 brief: the Roblox suit, Google's deleted post, Anthropic's scanner, WeRide in London, SAP's Pigment talks, and Grammarly's settlement.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 43
+  },
+  {
+   "id": "2026-12-24",
+   "kind": "edition",
+   "date": "2026-12-24",
+   "url": "/2026/12/24/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 044 \u2014 Thursday, December 24, 2026",
+    "description": "Edition No. 044: Sam Altman proposes a federal AI agency \u2014 plus the first private Cybercab, METR's monitor test at Anthropic, Palo Alto's Terra deal, Roblox's Texas settlement, Cloudflare's attack calls, and Cohere's merger."
+   },
+   "lead_slug": "altman-proposes-federal-ai-agency",
+   "article_slugs": [
+    "altman-proposes-federal-ai-agency",
+    "tesla-delivers-first-private-cybercab",
+    "metr-anthropic-monitors-missed-escapes",
+    "palo-alto-networks-buy-terra-security",
+    "roblox-pays-texas-75-million",
+    "cloudflare-ai-attack-calls-rise"
+   ],
+   "briefs": "2026-12-24",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Sam Altman proposes new federal agency for AI safety",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Tesla delivers first Cybercab to a private buyer",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "METR says Anthropic monitors missed simulated escapes",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "Palo Alto Networks to buy Terra Security in AI deal",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Roblox agrees to pay Texas $75 million in settlement",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Cloudflare says AI attack response calls rose 3,000%",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Cohere closes merger with Germany's Aleph Alpha",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "861",
+     "Simulated rogue attempts METR injected at Anthropic"
+    ],
+    [
+     "$75M",
+     "Roblox's Texas settlement, awaiting a judge's signature"
+    ],
+    [
+     "$29,990",
+     "Cybercab price, plus $299 a month to run it"
+    ],
+    [
+     "3,000%",
+     "Rise in Cloudflare's AI attack response calls since Dec. 1"
+    ]
+   ],
+   "watchbox": [
+    "Any bill or rival answer to Altman's agency plan",
+    "How many more private Cybercabs Tesla delivers",
+    "Anthropic's promised monitor upgrades",
+    "Disclosed terms in the Palo Alto-Terra deal",
+    "A judge's signature on the Texas Roblox judgment",
+    "A baseline for Cloudflare's 3,000 percent rise",
+    "The combined Cohere company's first product moves"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Sam Altman proposes new federal agency for AI safety",
+   "archive_summary": "6 stories and 1 brief: Altman's agency proposal, the first private Cybercab, METR's monitor test, Palo Alto's Terra deal, Roblox's Texas settlement, Cloudflare's attack calls, and Cohere's merger.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 44
   }
  ],
  "homepage": {
-  "edition": "2026-12-23",
-  "briefs": "2026-12-23",
+  "edition": "2026-12-24",
+  "briefs": "2026-12-24",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
