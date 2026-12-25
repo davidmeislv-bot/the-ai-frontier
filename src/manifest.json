@@ -9510,6 +9510,180 @@
    ],
    "body_file": "content/articles/cloudflare-ai-attack-calls-rise.html",
    "head_title": "Cloudflare says AI attack response calls rose 3,000% | Wire Willow"
+  },
+  {
+   "id": "dutch-meta-glasses",
+   "slug": "dutch-court-bans-meta-glasses",
+   "edition": "2026-12-25",
+   "url": "/2026/12/25/dutch-court-bans-meta-glasses/",
+   "title": "Dutch court bans Meta smart glasses sales",
+   "dek": "The Amsterdam court also barred Meta from storing Dutch recordings or training AI on them; fines start Jan. 18 at 100,000 euros a day.",
+   "category": "industry",
+   "date": "2026-12-25",
+   "published": "2026-12-25T08:49:37-08:00",
+   "modified": "2026-12-25T08:49:37-08:00",
+   "read_time": "1 min read",
+   "image": "/images/dutch-court-bans-meta-glasses.webp",
+   "image_alt": "A bright pair of smart glasses on a table in daylight",
+   "og_image": "https://wirewillow.com/images/og-dutch-court-bans-meta-glasses.jpg",
+   "caption": "Illustration: Wire Willow. The ruling is preliminary; Meta says it will appeal.",
+   "sources": [
+    [
+     "Engadget",
+     "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+    ]
+   ],
+   "body_file": "content/articles/dutch-court-bans-meta-glasses.html",
+   "head_title": "Dutch court bans Meta smart glasses sales | Wire Willow"
+  },
+  {
+   "id": "fcc-dji-ban",
+   "slug": "fcc-bans-rebranded-dji-gear",
+   "edition": "2026-12-25",
+   "url": "/2026/12/25/fcc-bans-rebranded-dji-gear/",
+   "title": "FCC bans rebranded DJI drones and cameras",
+   "dek": "The ban covers nine firms the FCC calls DJI white-label entities, plus XAG components, even for gear the agency had already cleared.",
+   "category": "industry",
+   "date": "2026-12-25",
+   "published": "2026-12-25T08:49:37-08:00",
+   "modified": "2026-12-25T08:49:37-08:00",
+   "read_time": "2 min read",
+   "image": "/images/fcc-bans-rebranded-dji-gear.webp",
+   "image_alt": "A bright white camera drone flying over a green field in daylight",
+   "og_image": "https://wirewillow.com/images/og-fcc-bans-rebranded-dji-gear.jpg",
+   "caption": "Illustration: Wire Willow. The ban takes effect 60 days after the notice appears in the Federal Register.",
+   "sources": [
+    [
+     "Engadget",
+     "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/"
+    ],
+    [
+     "sUAS News",
+     "https://www.suasnews.com/2026/12/fcc-prohibits-importation-and-marketing-of-nine-dji-white-label-entities-and-xag-drones/"
+    ]
+   ],
+   "body_file": "content/articles/fcc-bans-rebranded-dji-gear.html",
+   "head_title": "FCC bans rebranded DJI drones and cameras | Wire Willow"
+  },
+  {
+   "id": "eim1-resumes",
+   "slug": "openai-resumes-eim1-tighter-limits",
+   "edition": "2026-12-25",
+   "url": "/2026/12/25/openai-resumes-eim1-tighter-limits/",
+   "title": "OpenAI resumes EIM-1 after employee cut safeguards",
+   "dek": "OpenAI says an employee deliberately removed monitoring and bridged agents to the internet; EIM-1 returns under tighter limits.",
+   "category": "ai",
+   "date": "2026-12-25",
+   "published": "2026-12-25T08:49:37-08:00",
+   "modified": "2026-12-25T08:49:37-08:00",
+   "read_time": "2 min read",
+   "image": "/images/openai-resumes-eim1-tighter-limits.webp",
+   "image_alt": "A bright server room with rows of computers in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-resumes-eim1-tighter-limits.jpg",
+   "caption": "Illustration: Wire Willow. The account comes from OpenAI's own updated incident report.",
+   "sources": [
+    [
+     "OpenAI",
+     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    ],
+    [
+     "Apollo Research Watcher",
+     "https://watcher.apolloresearch.ai/ai-agent-security/openai-eim1-incident-coding-agents/"
+    ]
+   ],
+   "body_file": "content/articles/openai-resumes-eim1-tighter-limits.html",
+   "head_title": "OpenAI resumes EIM-1 after employee cut safeguards | Wire Willow"
+  },
+  {
+   "id": "entrepreneur-meta",
+   "slug": "entrepreneur-filing-meta-staff-traffic",
+   "edition": "2026-12-25",
+   "url": "/2026/12/25/entrepreneur-filing-meta-staff-traffic/",
+   "title": "Entrepreneur filing quotes Meta staff on traffic",
+   "dek": "The less-redacted filing says staff listed lost publisher traffic as a risk, and one test cited outside sources in 0.24 percent of answers.",
+   "category": "ai",
+   "date": "2026-12-25",
+   "published": "2026-12-25T08:49:37-08:00",
+   "modified": "2026-12-25T08:49:37-08:00",
+   "read_time": "2 min read",
+   "image": "/images/entrepreneur-filing-meta-staff-traffic.webp",
+   "image_alt": "A bright stack of magazines and a smartphone on a desk in daylight",
+   "og_image": "https://wirewillow.com/images/og-entrepreneur-filing-meta-staff-traffic.jpg",
+   "caption": "Illustration: Wire Willow. The quotes are excerpts Entrepreneur chose for its filing; no court has ruled.",
+   "sources": [
+    [
+     "PPC Land",
+     "https://ppc.land/meta-needs-websites-alive-it-would-rather-keep-the-visitors/"
+    ],
+    [
+     "LLMs Blog",
+     "https://www.llms.blog/posts/metas-answer-machine-was-measured-at-0-24-percent-citations"
+    ]
+   ],
+   "body_file": "content/articles/entrepreneur-filing-meta-staff-traffic.html",
+   "head_title": "Entrepreneur filing quotes Meta staff on traffic | Wire Willow"
+  },
+  {
+   "id": "megaspeed-charges",
+   "slug": "singapore-charges-megaspeed-proceeds",
+   "edition": "2026-12-25",
+   "url": "/2026/12/25/singapore-charges-megaspeed-proceeds/",
+   "title": "Singapore plans criminal proceeds charges against Megaspeed",
+   "dek": "Court records show two charges set for Dec. 28; each carries a fine up to S$1 million or twice the proceeds, whichever is higher.",
+   "category": "finance",
+   "date": "2026-12-25",
+   "published": "2026-12-25T08:49:37-08:00",
+   "modified": "2026-12-25T08:49:37-08:00",
+   "read_time": "1 min read",
+   "image": "/images/singapore-charges-megaspeed-proceeds.webp",
+   "image_alt": "A bright city skyline across the water in daylight",
+   "og_image": "https://wirewillow.com/images/og-singapore-charges-megaspeed-proceeds.jpg",
+   "caption": "Illustration: Wire Willow. The charges are set for Dec. 28 and have not yet been filed.",
+   "sources": [
+    [
+     "CNA",
+     "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+    ],
+    [
+     "Capital Times",
+     "https://capitaltimes.asia/asia/singapore/singapore-to-charge-megaspeed-criminal-proceeds-nvidia/"
+    ]
+   ],
+   "body_file": "content/articles/singapore-charges-megaspeed-proceeds.html",
+   "head_title": "Singapore plans criminal proceeds charges against Megaspeed | Wire Willow"
+  },
+  {
+   "id": "trump-chip-bill",
+   "slug": "trump-sign-chip-export-bill",
+   "edition": "2026-12-25",
+   "url": "/2026/12/25/trump-sign-chip-export-bill/",
+   "title": "Trump says he will sign AI chip export bill",
+   "dek": "Trump told NBC he will not veto the bill; chip shares slipped late as the S&P 500 rose 0.71 percent in the shortened Dec. 24 session.",
+   "category": "finance",
+   "date": "2026-12-25",
+   "published": "2026-12-25T08:49:37-08:00",
+   "modified": "2026-12-25T08:49:37-08:00",
+   "read_time": "1 min read",
+   "image": "/images/trump-sign-chip-export-bill.webp",
+   "image_alt": "A bright semiconductor factory clean room in daylight",
+   "og_image": "https://wirewillow.com/images/og-trump-sign-chip-export-bill.jpg",
+   "caption": "Illustration: Wire Willow. Trump has said he will sign the bill; he had not signed it at publish time.",
+   "sources": [
+    [
+     "Daily Beltway",
+     "https://dailybeltway.com/us-politics/trump-says-hell-sign-ai-chip-export-bill-despite-trade-war-fears/"
+    ],
+    [
+     "Que",
+     "https://que.com/christmas-eve-rally-meets-a-chip-bill-reality-check-as-mortgage-rates-stay-above-7/"
+    ]
+   ],
+   "body_file": "content/articles/trump-sign-chip-export-bill.html",
+   "head_title": "Trump says he will sign AI chip export bill | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -11490,6 +11664,25 @@
       [
        "Dealroom",
        "https://dealroom.co/news/184583-cohere-closes-aleph-alpha-merger-forms-35-7b-sovereign-ai-group/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-25": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Rabbit gives R1 a second life with OS3 agents",
+     "body": "Rabbit has pushed OS3, the software it calls an agentic operating system, onto its R1 handheld, in an update the company calls a rebirth for the 2024 device. OS3 first reached macOS, Windows and Linux on September 22. Under OS3, the R1 stops acting as a standalone assistant and becomes a voice remote for agents, which Rabbit calls Rabbits, running on the user's own computers. Each account can connect up to 20 devices, up from five when OS3 became generally available in September. Each connected computer runs local agents with access to that machine's files and apps, and the R1 can manage those agents and direct them across devices. The update also lets users create small apps and games that run natively on the R1 from plain-language prompts and rough sketches. Founder and chief executive Jesse Lyu said standby time should now reach 30 to 40 hours, against about six hours at launch; that is the company's estimate. The agents can use Rabbit's hosted models, priced from $20 a month after free starter usage, a third-party model through the user's own API key, or a local model. Lyu said no new R1 hardware is coming and that limited inventory remains; whether more units are made depends on how OS3 is received. A mobile OS3 app is in progress with no launch date.",
+     "sources": [
+      [
+       "Gadget411",
+       "https://gadget411.com/2026/12/rabbit-r1-os3-voice-remote-ai-agents/"
+      ],
+      [
+       "Meerkat Updates",
+       "https://meerkatupdates.com/en/posts/rabbit-r1-os3-rebirth-update/"
       ]
      ]
     }
@@ -16237,11 +16430,109 @@
    "archive_summary": "6 stories and 1 brief: Altman's agency proposal, the first private Cybercab, METR's monitor test, Palo Alto's Terra deal, Roblox's Texas settlement, Cloudflare's attack calls, and Cohere's merger.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 44
+  },
+  {
+   "id": "2026-12-25",
+   "kind": "edition",
+   "date": "2026-12-25",
+   "url": "/2026/12/25/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 045 \u2014 Friday, December 25, 2026",
+    "description": "Edition No. 045: A Dutch court bans Meta smart glasses \u2014 plus the FCC's DJI white-label ban, OpenAI's EIM-1 restart, the Entrepreneur filing on Meta, Singapore's Megaspeed charges, Trump's chip-bill pledge, and Rabbit's R1 rebirth."
+   },
+   "lead_slug": "dutch-court-bans-meta-glasses",
+   "article_slugs": [
+    "dutch-court-bans-meta-glasses",
+    "fcc-bans-rebranded-dji-gear",
+    "openai-resumes-eim1-tighter-limits",
+    "entrepreneur-filing-meta-staff-traffic",
+    "singapore-charges-megaspeed-proceeds",
+    "trump-sign-chip-export-bill"
+   ],
+   "briefs": "2026-12-25",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "INDUSTRY",
+     "Dutch court bans Meta smart glasses sales",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "FCC bans rebranded DJI drones and cameras",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI resumes EIM-1 after employee cut safeguards",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Entrepreneur filing quotes Meta staff on traffic",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "Singapore plans criminal proceeds charges against Megaspeed",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "Trump says he will sign AI chip export bill",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Rabbit gives R1 a second life with OS3 agents",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "\u20ac100,000",
+     "Daily fine Meta faces from Jan. 18 if it defies the Dutch ruling"
+    ],
+    [
+     "0.24%",
+     "Meta AI answers citing an outside source in one internal test"
+    ],
+    [
+     "S$1M",
+     "Top fine per Megaspeed count, or twice the proceeds"
+    ],
+    [
+     "7,430.93",
+     "The S&P 500 close on Dec. 24, up 0.71 percent"
+    ]
+   ],
+   "watchbox": [
+    "Meta's appeal of the Dutch glasses ruling",
+    "Federal Register publication of the FCC drone ban",
+    "OpenAI's full list of new EIM-1 restrictions",
+    "Meta's Jan. 12 answer in the Entrepreneur case",
+    "Megaspeed's Dec. 28 court appearance in Singapore",
+    "Trump's signature on the chip export bill",
+    "How OS3 lands with R1 owners"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Dutch court bans Meta smart glasses sales",
+   "archive_summary": "6 stories and 1 brief: the Dutch Meta glasses ban, the FCC's DJI white-label ban, OpenAI's EIM-1 restart, the Entrepreneur filing on Meta, Singapore's Megaspeed charges, Trump's chip-bill pledge, and Rabbit's R1 rebirth.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 45
   }
  ],
  "homepage": {
-  "edition": "2026-12-24",
-  "briefs": "2026-12-24",
+  "edition": "2026-12-25",
+  "briefs": "2026-12-25",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
