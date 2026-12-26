@@ -9684,6 +9684,151 @@
    ],
    "body_file": "content/articles/trump-sign-chip-export-bill.html",
    "head_title": "Trump says he will sign AI chip export bill | Wire Willow"
+  },
+  {
+   "id": "coinbase-deposit-bug",
+   "slug": "coinbase-deposit-bug-corporate-cash",
+   "edition": "2026-12-26",
+   "url": "/2026/12/26/coinbase-deposit-bug-corporate-cash/",
+   "title": "Coinbase confirms deposit bug took corporate cash",
+   "dek": "Coinbase says no customer funds were hit and the bug is patched; on-chain trackers put the withdrawals at 80 to 86 million dollars.",
+   "category": "finance",
+   "date": "2026-12-26",
+   "published": "2026-12-26T10:14:29-08:00",
+   "modified": "2026-12-26T10:14:29-08:00",
+   "read_time": "2 min read",
+   "image": "/images/coinbase-deposit-bug-corporate-cash.webp",
+   "image_alt": "A bright modern office with rows of computer screens in daylight",
+   "og_image": "https://wirewillow.com/images/og-coinbase-deposit-bug-corporate-cash.jpg",
+   "caption": "Illustration: Wire Willow. Coinbase confirms the bug and the theft of company cash; it has given no amount.",
+   "sources": [
+    [
+     "Coinbase Support and chief security officer Jeff Lunglhofer statements on X, Dec. 25 (primary)",
+     "https://cryptonews.com/news/coinbase-corporate-cash-stolen-platform-bug/"
+    ],
+    [
+     "CryptoNews full report, Dec. 26, and Gray Wolf Analytics on-chain tracing, Dec. 26",
+     "https://graywolfai.com/intelligence/coinbase-deposit-processing-bug-corporate-cash-december-2026-d4547c08"
+    ]
+   ],
+   "body_file": "content/articles/coinbase-deposit-bug-corporate-cash.html",
+   "head_title": "Coinbase confirms deposit bug took corporate cash | Wire Willow"
+  },
+  {
+   "id": "china-chip-bill-shares",
+   "slug": "china-tech-shares-chip-bill",
+   "edition": "2026-12-26",
+   "url": "/2026/12/26/china-tech-shares-chip-bill/",
+   "title": "China tech shares fall as Beijing warns on chip bill",
+   "dek": "The STAR 50 fell 2.25 percent on Dec. 25 and 8.13 percent on the week, while Beijing repeated that it will take countermeasures.",
+   "category": "finance",
+   "date": "2026-12-26",
+   "published": "2026-12-26T10:14:29-08:00",
+   "modified": "2026-12-26T10:14:29-08:00",
+   "read_time": "2 min read",
+   "image": "/images/china-tech-shares-chip-bill.webp",
+   "image_alt": "A bright stock exchange trading floor with large screens in daylight",
+   "og_image": "https://wirewillow.com/images/og-china-tech-shares-chip-bill.jpg",
+   "caption": "Illustration: Wire Willow. The chip bill was still unsigned at publish time; Beijing has announced no countermeasures.",
+   "sources": [
+    [
+     "Reuters reporting on the Dec. 25 closes and Beijing's response, via Asymmetry's full closing report",
+     "https://asymmetry.news/asia-close-december-25-2026/"
+    ],
+    [
+     "Yicai closing report and Foreign Ministry briefing, via WiseWallet",
+     "https://wisewallet.eu/news/china-stocks-close-dec-25-2026-shenzhen-down-1-6-percent-chip-bill-warning"
+    ]
+   ],
+   "body_file": "content/articles/china-tech-shares-chip-bill.html",
+   "head_title": "China tech shares fall as Beijing warns on chip bill | Wire Willow"
+  },
+  {
+   "id": "ai-pace-quitting",
+   "slug": "techcrunch-ai-pace-quitting-2026",
+   "edition": "2026-12-26",
+   "url": "/2026/12/26/techcrunch-ai-pace-quitting-2026/",
+   "title": "TechCrunch counts 16 AI pace-quitters in 2026",
+   "dek": "The count covers OpenAI, Anthropic and Google staff since February; three were fired, and several joined the evaluator METR.",
+   "category": "ai",
+   "date": "2026-12-26",
+   "published": "2026-12-26T10:14:29-08:00",
+   "modified": "2026-12-26T10:14:29-08:00",
+   "read_time": "2 min read",
+   "image": "/images/techcrunch-ai-pace-quitting-2026.webp",
+   "image_alt": "A bright empty office desk with a laptop and a cardboard box in daylight",
+   "og_image": "https://wirewillow.com/images/og-techcrunch-ai-pace-quitting-2026.jpg",
+   "caption": "Illustration: Wire Willow. The count is TechCrunch's, from public departures since February.",
+   "sources": [
+    [
+     "TechCrunch, Rebecca Bellan, Dec. 25 (primary report, opened in full)",
+     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ],
+    [
+     "detailed breakdown of the TechCrunch list, Dec. 26",
+     "https://yuyangllc.com/articles/ai-pace-quitting-departures-signatures-one-percent-attrition/"
+    ]
+   ],
+   "body_file": "content/articles/techcrunch-ai-pace-quitting-2026.html",
+   "head_title": "TechCrunch counts 16 AI pace-quitters in 2026 | Wire Willow"
+  },
+  {
+   "id": "claude-protein-data",
+   "slug": "claude-protein-data-stanford-claim",
+   "edition": "2026-12-26",
+   "url": "/2026/12/26/claude-protein-data-stanford-claim/",
+   "title": "Stanford researcher says Claude cut protein data",
+   "dek": "A Stanford PhD student says Opus removed full protein sequences with no notice; an Anthropic researcher says it was not intentional.",
+   "category": "ai",
+   "date": "2026-12-26",
+   "published": "2026-12-26T10:14:29-08:00",
+   "modified": "2026-12-26T10:14:29-08:00",
+   "read_time": "2 min read",
+   "image": "/images/claude-protein-data-stanford-claim.webp",
+   "image_alt": "A bright laboratory with a protein model and computers in daylight",
+   "og_image": "https://wirewillow.com/images/og-claude-protein-data-stanford-claim.jpg",
+   "caption": "Illustration: Wire Willow. The claim is the researcher's; Anthropic calls the pattern bad generalisation.",
+   "sources": [
+    [
+     "Fang Wu's post on X, Dec. 25, and Anthropic researcher Sholto Douglas's reply, Dec. 25 (primary posts, as reported by Gizmodo)",
+     "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745"
+    ],
+    [
+     "Gizmodo full report, Dec. 26, and LLMs Blog report on Anthropic's answer, Dec. 26",
+     "https://www.llms.blog/posts/anthropics-answer-on-the-deleted-protein-data-not-intentional-just-bad-generalization"
+    ]
+   ],
+   "body_file": "content/articles/claude-protein-data-stanford-claim.html",
+   "head_title": "Stanford researcher says Claude cut protein data | Wire Willow"
+  },
+  {
+   "id": "europe-unicorns-2026",
+   "slug": "europe-57-new-unicorns",
+   "edition": "2026-12-26",
+   "url": "/2026/12/26/europe-57-new-unicorns/",
+   "title": "Europe counts 57 new unicorns in 2026",
+   "dek": "TechCrunch counted more than one a week, led by the UK with 22 and Germany with 11; some valuations are reported, not confirmed.",
+   "category": "finance",
+   "date": "2026-12-26",
+   "published": "2026-12-26T10:14:29-08:00",
+   "modified": "2026-12-26T10:14:29-08:00",
+   "read_time": "2 min read",
+   "image": "/images/europe-57-new-unicorns.webp",
+   "image_alt": "A bright European city skyline with modern office towers in daylight",
+   "og_image": "https://wirewillow.com/images/og-europe-57-new-unicorns.jpg",
+   "caption": "Illustration: Wire Willow. Several valuations on the list are reported rather than confirmed.",
+   "sources": [
+    [
+     "TechCrunch year-end roundup, Anna Heim, Dec. 25 (primary count, opened in full)",
+     "https://www.newstake.online/story/a-look-back-at-the-european-unicorns-of-2026-techcrunch"
+    ],
+    [
+     "Foundevo tally and analysis of the TechCrunch list, Dec. 26",
+     "https://www.foundevo.com/european-unicorns-list/"
+    ]
+   ],
+   "body_file": "content/articles/europe-57-new-unicorns.html",
+   "head_title": "Europe counts 57 new unicorns in 2026 | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -11687,6 +11832,9 @@
      ]
     }
    ]
+  },
+  "2026-12-26": {
+   "briefs": []
   }
  },
  "editions": [
@@ -16528,11 +16676,94 @@
    "archive_summary": "6 stories and 1 brief: the Dutch Meta glasses ban, the FCC's DJI white-label ban, OpenAI's EIM-1 restart, the Entrepreneur filing on Meta, Singapore's Megaspeed charges, Trump's chip-bill pledge, and Rabbit's R1 rebirth.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 45
+  },
+  {
+   "id": "2026-12-26",
+   "kind": "edition",
+   "date": "2026-12-26",
+   "url": "/2026/12/26/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 046 \u2014 Saturday, December 26, 2026",
+    "description": "Edition No. 046: A deposit bug took Coinbase corporate cash \u2014 plus China's chip-bill selloff, TechCrunch's count of 16 AI pace-quitters, a Stanford researcher's Claude claim, and Europe's 57 new unicorns."
+   },
+   "lead_slug": "coinbase-deposit-bug-corporate-cash",
+   "article_slugs": [
+    "coinbase-deposit-bug-corporate-cash",
+    "china-tech-shares-chip-bill",
+    "techcrunch-ai-pace-quitting-2026",
+    "claude-protein-data-stanford-claim",
+    "europe-57-new-unicorns"
+   ],
+   "briefs": "2026-12-26",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "FINANCE",
+     "Coinbase confirms deposit bug took corporate cash",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "China tech shares fall as Beijing warns on chip bill",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "TechCrunch counts 16 AI pace-quitters in 2026",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Stanford researcher says Claude cut protein data",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "Europe counts 57 new unicorns in 2026",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$87.5M",
+     "Highest on-chain tally of the Coinbase withdrawals; Coinbase confirms no figure"
+    ],
+    [
+     "16",
+     "AI researchers and engineers TechCrunch counts as pace-quitters in 2026"
+    ],
+    [
+     "57",
+     "New European unicorns counted in 2026, more than one a week"
+    ],
+    [
+     "2.25%",
+     "The STAR 50's fall on Dec. 25 as Beijing warned on the chip bill"
+    ]
+   ],
+   "watchbox": [
+    "A confirmed Coinbase figure for the deposit-bug loss",
+    "Trump's signature on the chip export bill by Jan. 1",
+    "Beijing's answer if the chip bill becomes law",
+    "Anthropic's fix for Claude's silent data changes",
+    "Whether the pace-quitting count grows in 2027"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Coinbase confirms deposit bug took corporate cash",
+   "archive_summary": "5 stories: the Coinbase deposit bug, China's chip-bill selloff, TechCrunch's pace-quitting count, the Claude protein-data claim, and Europe's 57 new unicorns.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 46
   }
  ],
  "homepage": {
-  "edition": "2026-12-25",
-  "briefs": "2026-12-25",
+  "edition": "2026-12-26",
+  "briefs": "2026-12-26",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
