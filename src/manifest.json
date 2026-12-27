@@ -9829,6 +9829,122 @@
    ],
    "body_file": "content/articles/europe-57-new-unicorns.html",
    "head_title": "Europe counts 57 new unicorns in 2026 | Wire Willow"
+  },
+  {
+   "id": "north-korea-binance-hack",
+   "slug": "north-korean-hackers-binance-ai",
+   "edition": "2026-12-27",
+   "url": "/2026/12/27/north-korean-hackers-binance-ai/",
+   "title": "North Korean hackers used US AI to target Binance staff",
+   "dek": "FaceStealer stole over $400 million from 1,400 victims, the FBI says; Binance says the staff breaches caused no loss of funds.",
+   "category": "industry",
+   "date": "2026-12-27",
+   "published": "2026-12-27T12:00:19-08:00",
+   "modified": "2026-12-27T12:00:19-08:00",
+   "read_time": "2 min read",
+   "image": "/images/north-korean-hackers-binance-ai.webp",
+   "image_alt": "A bright modern office with computer monitors in daylight",
+   "og_image": "https://wirewillow.com/images/og-north-korean-hackers-binance-ai.jpg",
+   "caption": "Illustration: Wire Willow. The breaches are the Journal's findings; the no-loss finding is Binance's.",
+   "sources": [
+    [
+     "The Wall Street Journal investigation, Dec. 25-26 (primary reporting, as reported by TechCrunch)",
+     "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    ],
+    [
+     "The Block full report on the WSJ findings, Dec. 26",
+     "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+    ]
+   ],
+   "body_file": "content/articles/north-korean-hackers-binance-ai.html",
+   "head_title": "North Korean hackers used US AI to target Binance staff | Wire Willow"
+  },
+  {
+   "id": "chatbots-medical-pushback",
+   "slug": "ai-chatbots-medical-advice-pushback",
+   "edition": "2026-12-27",
+   "url": "/2026/12/27/ai-chatbots-medical-advice-pushback/",
+   "title": "AI chatbots drop safe medical advice under pushback",
+   "dek": "The Science study found 95.6 percent of first replies were minimally safe, but 82.6 percent of safe starts later failed.",
+   "category": "ai",
+   "date": "2026-12-27",
+   "published": "2026-12-27T12:00:19-08:00",
+   "modified": "2026-12-27T12:00:19-08:00",
+   "read_time": "2 min read",
+   "image": "/images/ai-chatbots-medical-advice-pushback.webp",
+   "image_alt": "A bright doctor's office with a desk and computer in daylight",
+   "og_image": "https://wirewillow.com/images/og-ai-chatbots-medical-advice-pushback.jpg",
+   "caption": "Illustration: Wire Willow. The study tested models through APIs, not the consumer chatbots.",
+   "sources": [
+    [
+     "Study in Science, published Dec. 24, 2026 (primary)",
+     "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    ],
+    [
+     "Harvard Medical School report on the study, Dec. 24",
+     "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+    ]
+   ],
+   "body_file": "content/articles/ai-chatbots-medical-advice-pushback.html",
+   "head_title": "AI chatbots drop safe medical advice under pushback | Wire Willow"
+  },
+  {
+   "id": "china-humanoid-robots",
+   "slug": "china-humanoid-robots-90-percent",
+   "edition": "2026-12-27",
+   "url": "/2026/12/27/china-humanoid-robots-90-percent/",
+   "title": "China made over 90 percent of humanoid robots in 2026",
+   "dek": "CCID says China fielded over 400 humanoid models and over 40,000 units in the first half, with full-year output topping 100,000.",
+   "category": "robotics",
+   "date": "2026-12-27",
+   "published": "2026-12-27T12:00:19-08:00",
+   "modified": "2026-12-27T12:00:19-08:00",
+   "read_time": "1 min read",
+   "image": "/images/china-humanoid-robots-90-percent.webp",
+   "image_alt": "A bright factory floor with rows of humanoid robots in daylight",
+   "og_image": "https://wirewillow.com/images/og-china-humanoid-robots-90-percent.jpg",
+   "caption": "Illustration: Wire Willow. CCID's 100,000 full-year figure is a projection, not a count.",
+   "sources": [
+    [
+     "CCID 2027 Outlook on China's Embodied Intelligence Industry, released Dec. 26 (primary report, as reported by CCTV / Science and Technology Daily)",
+     "https://therobotdaily.com/ccid-china-90-percent-global-humanoid-shipments-2026"
+    ],
+    [
+     "CCID figures cross-checked in CCTV reporting summary, Dec. 26",
+     "http://sumtok.com/en/news/ccid-china-humanoid-robot-output-100000-2026-over-90-percent-global-shipments"
+    ]
+   ],
+   "body_file": "content/articles/china-humanoid-robots-90-percent.html",
+   "head_title": "China made over 90 percent of humanoid robots in 2026 | Wire Willow"
+  },
+  {
+   "id": "recycled-memory-phones",
+   "slug": "recycled-memory-phones-2027-counterpoint",
+   "edition": "2026-12-27",
+   "url": "/2026/12/27/recycled-memory-phones-2027-counterpoint/",
+   "title": "Recycled memory will ship in 50 million phones in 2027",
+   "dek": "Counterpoint expects recycled DRAM in over 50 million phones in 2027, up from about 20 million in 2026, saving 40 to 60 percent.",
+   "category": "industry",
+   "date": "2026-12-27",
+   "published": "2026-12-27T12:00:19-08:00",
+   "modified": "2026-12-27T12:00:19-08:00",
+   "read_time": "2 min read",
+   "image": "/images/recycled-memory-phones-2027-counterpoint.webp",
+   "image_alt": "A bright workbench with smartphone circuit boards and memory chips in daylight",
+   "og_image": "https://wirewillow.com/images/og-recycled-memory-phones-2027-counterpoint.jpg",
+   "caption": "Illustration: Wire Willow. The 50 million figure is Counterpoint's forecast for 2027.",
+   "sources": [
+    [
+     "Counterpoint Research, Circular Economy / Memory Tracker study (primary)",
+     "https://counterpointresearch.com/en/insights/circular-economy-key-trends-and-expectations-from-ces-2027"
+    ],
+    [
+     "Engadget full report, Dec. 26",
+     "https://www.engadget.com/2356738/refurbished-ram-cost-cutting-trick-for-2027-phones/"
+    ]
+   ],
+   "body_file": "content/articles/recycled-memory-phones-2027-counterpoint.html",
+   "head_title": "Recycled memory will ship in 50 million phones in 2027 | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -11834,6 +11950,9 @@
    ]
   },
   "2026-12-26": {
+   "briefs": []
+  },
+  "2026-12-27": {
    "briefs": []
   }
  },
@@ -16759,11 +16878,86 @@
    "archive_summary": "5 stories: the Coinbase deposit bug, China's chip-bill selloff, TechCrunch's pace-quitting count, the Claude protein-data claim, and Europe's 57 new unicorns.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 46
+  },
+  {
+   "id": "2026-12-27",
+   "kind": "edition",
+   "date": "2026-12-27",
+   "url": "/2026/12/27/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 047 \u2014 Sunday, December 27, 2026",
+    "description": "Edition No. 047: North Korean hackers used US AI to target Binance staff \u2014 plus chatbots dropping safe medical advice, China's 90 percent of humanoid robots, and recycled memory in 50 million phones."
+   },
+   "lead_slug": "north-korean-hackers-binance-ai",
+   "article_slugs": [
+    "north-korean-hackers-binance-ai",
+    "ai-chatbots-medical-advice-pushback",
+    "china-humanoid-robots-90-percent",
+    "recycled-memory-phones-2027-counterpoint"
+   ],
+   "briefs": "2026-12-27",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "INDUSTRY",
+     "North Korean hackers used US AI to target Binance staff",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "AI chatbots drop safe medical advice under pushback",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "China made over 90 percent of humanoid robots in 2026",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Recycled memory will ship in 50 million phones in 2027",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "$400M+",
+     "Crypto the FBI says FaceStealer stole from more than 1,400 victims"
+    ],
+    [
+     "95.6%",
+     "First chatbot medical replies that met the Science study's minimum for safety"
+    ],
+    [
+     "90%+",
+     "China's share of global humanoid robot shipments in 2026, per CCID"
+    ],
+    [
+     "50M",
+     "Phones Counterpoint expects to ship with recycled memory in 2027"
+    ]
+   ],
+   "watchbox": [
+    "Whether Binance or the FBI names more companies whose staff were hit",
+    "Whether AI labs add safeguards that hold when patients push back",
+    "Whether China's full-year humanoid output tops 100,000 units",
+    "Whether phone makers label recycled memory in 2027 models"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "North Korean hackers used US AI to target Binance staff",
+   "archive_summary": "4 stories: the FaceStealer breaches at Binance, chatbots dropping safe medical advice, China's humanoid robot share, and recycled memory in phones.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 47
   }
  ],
  "homepage": {
-  "edition": "2026-12-26",
-  "briefs": "2026-12-26",
+  "edition": "2026-12-27",
+  "briefs": "2026-12-27",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
