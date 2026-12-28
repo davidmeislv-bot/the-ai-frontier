@@ -9945,6 +9945,126 @@
    ],
    "body_file": "content/articles/recycled-memory-phones-2027-counterpoint.html",
    "head_title": "Recycled memory will ship in 50 million phones in 2027 | Wire Willow"
+  },
+  {
+   "id": "gemini-crypto-guardrails",
+   "slug": "google-gemini-cryptography-guardrails",
+   "edition": "2026-12-28",
+   "url": "/2026/12/28/google-gemini-cryptography-guardrails/",
+   "title": "Google adds Gemini guardrails to block crypto breaking",
+   "dek": "DeepMind is rolling the safeguards out on Carbon and Neon, and will bar using Gemini to reduce the security of widely used cryptography.",
+   "category": "ai",
+   "date": "2026-12-28",
+   "published": "2026-12-28T11:21:52-08:00",
+   "modified": "2026-12-28T11:21:52-08:00",
+   "read_time": "2 min read",
+   "image": "/images/google-gemini-cryptography-guardrails.webp",
+   "image_alt": "A bright desk with a laptop and a padlock in daylight",
+   "og_image": "https://wirewillow.com/images/og-google-gemini-cryptography-guardrails.jpg",
+   "caption": "Illustration: Wire Willow. Google says the guardrails block misuse; it does not say Gemini broke any scheme.",
+   "sources": [
+    [
+     "Google DeepMind, \"Dedicated cryptanalysis safeguards for Gemini,\" Dec. 27, 2026 (primary)",
+     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    ],
+    [
+     "TechCrunch, Dec. 27",
+     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    ]
+   ],
+   "body_file": "content/articles/google-gemini-cryptography-guardrails.html",
+   "head_title": "Google adds Gemini guardrails to block crypto breaking | Wire Willow"
+  },
+  {
+   "id": "trump-chip-bill-unsigned",
+   "slug": "trump-chip-export-bill-unsigned",
+   "edition": "2026-12-28",
+   "url": "/2026/12/28/trump-chip-export-bill-unsigned/",
+   "title": "Trump will not sign chip export bill, lets it become law",
+   "dek": "Congress passed the Export Controls Modernization Act unanimously; Trump reversed a Dec. 24 pledge to sign it, calling it unnecessary.",
+   "category": "industry",
+   "date": "2026-12-28",
+   "published": "2026-12-28T11:21:52-08:00",
+   "modified": "2026-12-28T11:21:52-08:00",
+   "read_time": "2 min read",
+   "image": "/images/trump-chip-export-bill-unsigned.webp",
+   "image_alt": "A bright government building with tall columns in daylight",
+   "og_image": "https://wirewillow.com/images/og-trump-chip-export-bill-unsigned.jpg",
+   "caption": "Illustration: Wire Willow. Trump said he will neither sign nor veto the bill; Congress passed it unanimously.",
+   "sources": [
+    [
+     "President Donald Trump's Truth Social post, Dec. 27, 2026 (primary statement, as reported by Reuters and CNN)",
+     "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+    ],
+    [
+     "CNN full report, Dec. 27-28",
+     "https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill"
+    ],
+    [
+     "Congress.gov, S. 6088, Export Controls Modernization Act of 2026",
+     "https://poland.us/en/trump-wont-sign-chip-export-bill/"
+    ]
+   ],
+   "body_file": "content/articles/trump-chip-export-bill-unsigned.html",
+   "head_title": "Trump will not sign chip export bill, lets it become law | Wire Willow"
+  },
+  {
+   "id": "sk-hynix-hbm4e",
+   "slug": "sk-hynix-hbm4e-mass-production",
+   "edition": "2026-12-28",
+   "url": "/2026/12/28/sk-hynix-hbm4e-mass-production/",
+   "title": "SK hynix starts mass production of HBM4E AI memory",
+   "dek": "SK hynix says the 8-high stack holds 32GB, tops 16Gbps per pin and uses over 20 percent less power than HBM4, its prior generation.",
+   "category": "industry",
+   "date": "2026-12-28",
+   "published": "2026-12-28T11:21:52-08:00",
+   "modified": "2026-12-28T11:21:52-08:00",
+   "read_time": "2 min read",
+   "image": "/images/sk-hynix-hbm4e-mass-production.webp",
+   "image_alt": "A bright cleanroom with stacked memory chips in daylight",
+   "og_image": "https://wirewillow.com/images/og-sk-hynix-hbm4e-mass-production.jpg",
+   "caption": "Illustration: Wire Willow. The speed and efficiency figures are SK hynix's own specifications.",
+   "sources": [
+    [
+     "SK hynix press release via PR Newswire, Seoul, Dec. 27, 2026 (primary)",
+     "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html"
+    ],
+    [
+     "Reuters reporting via secondary reports, Dec. 27-28",
+     "https://www.smyg.hk/news/details/54716"
+    ]
+   ],
+   "body_file": "content/articles/sk-hynix-hbm4e-mass-production.html",
+   "head_title": "SK hynix starts mass production of HBM4E AI memory | Wire Willow"
+  },
+  {
+   "id": "china-payment-firms-hack",
+   "slug": "chinese-payment-firms-ai-hackers",
+   "edition": "2026-12-28",
+   "url": "/2026/12/28/chinese-payment-firms-ai-hackers/",
+   "title": "Chinese payment firms hit by AI hackers, Caixin says",
+   "dek": "Caixin says attackers changed code in ERP and office systems and sent bank transfer orders, with one firm losing several million yuan.",
+   "category": "industry",
+   "date": "2026-12-28",
+   "published": "2026-12-28T11:21:52-08:00",
+   "modified": "2026-12-28T11:21:52-08:00",
+   "read_time": "2 min read",
+   "image": "/images/chinese-payment-firms-ai-hackers.webp",
+   "image_alt": "A bright operations office with rows of computer screens in daylight",
+   "og_image": "https://wirewillow.com/images/og-chinese-payment-firms-ai-hackers.jpg",
+   "caption": "Illustration: Wire Willow. The AI link is Caixin's claim from industry sources; no firm is named.",
+   "sources": [
+    [
+     "Caixin report, Dec. 26-27, 2026 (primary reporting, citing industry sources)",
+     "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    ],
+    [
+     "Reuters report relaying Caixin, Dec. 27",
+     "https://www.thehindubusinessline.com/info-tech/ai-powered-hack-hits-over-50-chinese-payment-firms/article71861368.ece"
+    ]
+   ],
+   "body_file": "content/articles/chinese-payment-firms-ai-hackers.html",
+   "head_title": "Chinese payment firms hit by AI hackers, Caixin says | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -11953,6 +12073,9 @@
    "briefs": []
   },
   "2026-12-27": {
+   "briefs": []
+  },
+  "2026-12-28": {
    "briefs": []
   }
  },
@@ -16953,11 +17076,87 @@
    "archive_summary": "4 stories: the FaceStealer breaches at Binance, chatbots dropping safe medical advice, China's humanoid robot share, and recycled memory in phones.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 47
+  },
+  {
+   "id": "2026-12-28",
+   "kind": "edition",
+   "date": "2026-12-28",
+   "url": "/2026/12/28/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 048 \u2014 Monday, December 28, 2026",
+    "description": "Edition No. 048: Google adds Gemini guardrails to block crypto breaking \u2014 plus Trump letting the chip bill become law unsigned, SK hynix's HBM4E production, and AI hackers hitting Chinese payment firms."
+   },
+   "lead_slug": "google-gemini-cryptography-guardrails",
+   "article_slugs": [
+    "google-gemini-cryptography-guardrails",
+    "trump-chip-export-bill-unsigned",
+    "sk-hynix-hbm4e-mass-production",
+    "chinese-payment-firms-ai-hackers"
+   ],
+   "briefs": "2026-12-28",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Google adds Gemini guardrails to block crypto breaking",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Trump will not sign chip export bill, lets it become law",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "SK hynix starts mass production of HBM4E AI memory",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Chinese payment firms hit by AI hackers, Caixin says",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "331-0",
+     "The House vote for the chip export bill; the Senate passed it unanimously too"
+    ],
+    [
+     "32GB",
+     "Capacity of SK hynix's new 8-high HBM4E stack, now in mass production"
+    ],
+    [
+     "50+",
+     "Chinese payment firms Caixin says AI hackers hit during Christmas week"
+    ],
+    [
+     "10 days",
+     "The unsigned-bill clock, Sundays excluded, before the chip bill becomes law"
+    ]
+   ],
+   "watchbox": [
+    "The day the chip bill becomes law without a signature",
+    "Beijing's countermeasures if the chip law is implemented",
+    "Whether Gemini's crypto guardrails refuse legitimate research",
+    "SK hynix's first named HBM4E customers",
+    "Whether regulators name the payment-firm attackers"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Google adds Gemini guardrails to block crypto breaking",
+   "archive_summary": "4 stories: Gemini's cryptography guardrails, the unsigned chip export bill, SK hynix's HBM4E memory, and AI hackers hitting Chinese payment firms.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 48
   }
  ],
  "homepage": {
-  "edition": "2026-12-27",
-  "briefs": "2026-12-27",
+  "edition": "2026-12-28",
+  "briefs": "2026-12-28",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
