@@ -10065,6 +10065,122 @@
    ],
    "body_file": "content/articles/chinese-payment-firms-ai-hackers.html",
    "head_title": "Chinese payment firms hit by AI hackers, Caixin says | Wire Willow"
+  },
+  {
+   "id": "springer-nature-outage",
+   "slug": "springer-nature-sites-offline-cyber",
+   "edition": "2026-12-29",
+   "url": "/2026/12/29/springer-nature-sites-offline-cyber/",
+   "title": "Springer Nature sites stay offline after cyber incident",
+   "dek": "The publisher shut Nature, SpringerLink and BioMed Central on Dec. 24 and expects a phased return starting in the coming week, it says.",
+   "category": "industry",
+   "date": "2026-12-29",
+   "published": "2026-12-29T11:18:01-08:00",
+   "modified": "2026-12-29T11:18:01-08:00",
+   "read_time": "2 min read",
+   "image": "/images/springer-nature-sites-offline-cyber.webp",
+   "image_alt": "A bright library reading room with long tables in daylight",
+   "og_image": "https://wirewillow.com/images/og-springer-nature-sites-offline-cyber.jpg",
+   "caption": "Illustration: Wire Willow. The company says there is no evidence research records were impacted.",
+   "sources": [
+    [
+     "Springer Nature statements, Dec. 25 and Dec. 27, 2026 (primary, as quoted by BleepingComputer and Science)",
+     "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    ],
+    [
+     "Science, Dec. 28, 2026",
+     "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
+    ]
+   ],
+   "body_file": "content/articles/springer-nature-sites-offline-cyber.html",
+   "head_title": "Springer Nature sites stay offline after cyber incident | Wire Willow"
+  },
+  {
+   "id": "pentagon-cxmt-removal",
+   "slug": "pentagon-removes-cxmt-military-list",
+   "edition": "2026-12-29",
+   "url": "/2026/12/29/pentagon-removes-cxmt-military-list/",
+   "title": "Pentagon removes CXMT from Chinese military companies list",
+   "dek": "Reuters says the Federal Register notice cites an Aug. 18 appeals ruling on Hesai, and the removal is without prejudice to relisting.",
+   "category": "industry",
+   "date": "2026-12-29",
+   "published": "2026-12-29T11:18:01-08:00",
+   "modified": "2026-12-29T11:18:01-08:00",
+   "read_time": "2 min read",
+   "image": "/images/pentagon-removes-cxmt-military-list.webp",
+   "image_alt": "A bright office desk with documents and a stamp in daylight",
+   "og_image": "https://wirewillow.com/images/og-pentagon-removes-cxmt-military-list.jpg",
+   "caption": "Illustration: Wire Willow. The removal is without prejudice; the Pentagon can list CXMT again.",
+   "sources": [
+    [
+     "U.S. Department of Defense Federal Register notice, filed Dec. 28, 2026, scheduled for publication Dec. 29 (primary, as reported by Reuters and WSJ)",
+     "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/"
+    ],
+    [
+     "Engadget, Dec. 28-29, reporting Bloomberg",
+     "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/"
+    ]
+   ],
+   "body_file": "content/articles/pentagon-removes-cxmt-military-list.html",
+   "head_title": "Pentagon removes CXMT from Chinese military companies list | Wire Willow"
+  },
+  {
+   "id": "samsung-1100hz-oled",
+   "slug": "samsung-display-1100hz-oled-panel",
+   "edition": "2026-12-29",
+   "url": "/2026/12/29/samsung-display-1100hz-oled-panel/",
+   "title": "Samsung Display plans 1,100Hz OLED panel for CES 2027",
+   "dek": "Samsung Display says the 27-inch QD-OLED runs 600Hz in high-resolution mode, with a 31.5-inch 4K panel offering three modes at CES.",
+   "category": "industry",
+   "date": "2026-12-29",
+   "published": "2026-12-29T11:18:01-08:00",
+   "modified": "2026-12-29T11:18:01-08:00",
+   "read_time": "2 min read",
+   "image": "/images/samsung-display-1100hz-oled-panel.webp",
+   "image_alt": "A bright gaming desk with a large monitor in daylight",
+   "og_image": "https://wirewillow.com/images/og-samsung-display-1100hz-oled-panel.jpg",
+   "caption": "Illustration: Wire Willow. The 1,100Hz figure is Samsung Display's own claim for the panel.",
+   "sources": [
+    [
+     "Samsung Display announcement, Dec. 27, 2026 (primary, via its CES 2027 QD-OLED announcement linked by Engadget)",
+     "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/"
+    ],
+    [
+     "Notebookcheck, Dec. 27, 2026, reporting the same announcement",
+     "https://www.notebookcheck.net/Samsung-Display-to-show-its-fastest-OLED-monitor-panel-at-CES-2027-with-1-100Hz-refresh-rate.1489217.0.html"
+    ]
+   ],
+   "body_file": "content/articles/samsung-display-1100hz-oled-panel.html",
+   "head_title": "Samsung Display plans 1,100Hz OLED panel for CES 2027 | Wire Willow"
+  },
+  {
+   "id": "singapore-megaspeed-charges",
+   "slug": "singapore-charges-megaspeed-nvidia-servers",
+   "edition": "2026-12-29",
+   "url": "/2026/12/29/singapore-charges-megaspeed-nvidia-servers/",
+   "title": "Singapore charges Megaspeed over Nvidia server transfers",
+   "dek": "Police say Megaspeed conspired with Aperia to transfer 576 servers worth about $161.84 million to Superphi; the charges are allegations.",
+   "category": "industry",
+   "date": "2026-12-29",
+   "published": "2026-12-29T11:18:01-08:00",
+   "modified": "2026-12-29T11:18:01-08:00",
+   "read_time": "2 min read",
+   "image": "/images/singapore-charges-megaspeed-nvidia-servers.webp",
+   "image_alt": "A bright warehouse aisle with stacked server racks in daylight",
+   "og_image": "https://wirewillow.com/images/og-singapore-charges-megaspeed-nvidia-servers.jpg",
+   "caption": "Illustration: Wire Willow. The charges are allegations; Megaspeed had no comment.",
+   "sources": [
+    [
+     "Singapore Police Force statement, Dec. 28, 2026 (primary)",
+     "https://pro.spf.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+    ],
+    [
+     "CNN, Dec. 28, 2026",
+     "https://www.cnn.com/2026/12/28/business/singapore-criminal-charges-megaspeed-nvidia-chips-intl-hnk"
+    ]
+   ],
+   "body_file": "content/articles/singapore-charges-megaspeed-nvidia-servers.html",
+   "head_title": "Singapore charges Megaspeed over Nvidia server transfers | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -12076,6 +12192,9 @@
    "briefs": []
   },
   "2026-12-28": {
+   "briefs": []
+  },
+  "2026-12-29": {
    "briefs": []
   }
  },
@@ -17152,11 +17271,87 @@
    "archive_summary": "4 stories: Gemini's cryptography guardrails, the unsigned chip export bill, SK hynix's HBM4E memory, and AI hackers hitting Chinese payment firms.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 48
+  },
+  {
+   "id": "2026-12-29",
+   "kind": "edition",
+   "date": "2026-12-29",
+   "url": "/2026/12/29/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 049 \u2014 Tuesday, December 29, 2026",
+    "description": "Edition No. 049: Springer Nature sites stay offline after cyber incident \u2014 plus the Pentagon removing CXMT from its military list, Samsung Display's 1,100Hz OLED, and Singapore charging Megaspeed."
+   },
+   "lead_slug": "springer-nature-sites-offline-cyber",
+   "article_slugs": [
+    "springer-nature-sites-offline-cyber",
+    "pentagon-removes-cxmt-military-list",
+    "samsung-display-1100hz-oled-panel",
+    "singapore-charges-megaspeed-nvidia-servers"
+   ],
+   "briefs": "2026-12-29",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "INDUSTRY",
+     "Springer Nature sites stay offline after cyber incident",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Pentagon removes CXMT from Chinese military companies list",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Samsung Display plans 1,100Hz OLED panel for CES 2027",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Singapore charges Megaspeed over Nvidia server transfers",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "3,000+",
+     "Journals Springer Nature publishes, with its main sites offline since Dec. 24"
+    ],
+    [
+     "1,100Hz",
+     "Refresh rate of Samsung Display's new 27-inch QD-OLED panel for CES 2027"
+    ],
+    [
+     "576",
+     "Nvidia-chip servers in the Singapore charges against Megaspeed"
+    ],
+    [
+     "10%",
+     "CXMT's share of the world DRAM market in the second quarter of 2026"
+    ]
+   ],
+   "watchbox": [
+    "Which Springer Nature site returns first",
+    "Whether the Pentagon lists CXMT again in 2027",
+    "Samsung Display's resolution for the 1,100Hz mode",
+    "Megaspeed's next court date, February 22, 2027",
+    "Whether the U.S. charges Megaspeed"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Springer Nature sites stay offline after cyber incident",
+   "archive_summary": "4 stories: Springer Nature's outage, CXMT's removal from the Pentagon list, Samsung Display's 1,100Hz OLED panel, and Singapore's charges against Megaspeed.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 49
   }
  ],
  "homepage": {
-  "edition": "2026-12-28",
-  "briefs": "2026-12-28",
+  "edition": "2026-12-29",
+  "briefs": "2026-12-29",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
