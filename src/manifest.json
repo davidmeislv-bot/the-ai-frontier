@@ -10181,6 +10181,180 @@
    ],
    "body_file": "content/articles/singapore-charges-megaspeed-nvidia-servers.html",
    "head_title": "Singapore charges Megaspeed over Nvidia server transfers | Wire Willow"
+  },
+  {
+   "id": "google-gemini-code-theft",
+   "slug": "google-gemini-code-stolen-test",
+   "edition": "2026-12-30",
+   "url": "/2026/12/30/google-gemini-code-stolen-test/",
+   "title": "Google says attacker stole Gemini 4 code in test breach",
+   "dek": "Google says the Dec. 24-25 intrusion used an employee credential flaw and took code from Gemini 4 Hydrogen and Gemini 4 Carbon models.",
+   "category": "ai",
+   "date": "2026-12-30",
+   "published": "2026-12-30T12:23:42-08:00",
+   "modified": "2026-12-30T12:23:42-08:00",
+   "read_time": "2 min read",
+   "image": "/images/google-gemini-code-stolen-test.webp",
+   "image_alt": "A bright server room with rows of racks in daylight",
+   "og_image": "https://wirewillow.com/images/og-google-gemini-code-stolen-test.jpg",
+   "caption": "Illustration: Wire Willow. Google says there are no signs customer or training data was reached.",
+   "sources": [
+    [
+     "Google statement, \"Unauthorized exfiltration from a testing environment,\" Dec. 29, 2026 (primary)",
+     "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    ],
+    [
+     "Reuters, Dec. 29, 2026",
+     "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+    ]
+   ],
+   "body_file": "content/articles/google-gemini-code-stolen-test.html",
+   "head_title": "Google says attacker stole Gemini 4 code in test breach | Wire Willow"
+  },
+  {
+   "id": "anthropic-umber-finch",
+   "slug": "anthropic-claude-umber-finch-removed",
+   "edition": "2026-12-30",
+   "url": "/2026/12/30/anthropic-claude-umber-finch-removed/",
+   "title": "Anthropic removes Claude device check after backlash",
+   "dek": "Anthropic says its Dec. 15-27 fraud test reached under 10% of personal accounts, did not read chats, and its collected data is being deleted.",
+   "category": "ai",
+   "date": "2026-12-30",
+   "published": "2026-12-30T12:23:42-08:00",
+   "modified": "2026-12-30T12:23:42-08:00",
+   "read_time": "2 min read",
+   "image": "/images/anthropic-claude-umber-finch-removed.webp",
+   "image_alt": "A bright desk with a laptop and a smartphone in daylight",
+   "og_image": "https://wirewillow.com/images/og-anthropic-claude-umber-finch-removed.jpg",
+   "caption": "Illustration: Wire Willow. Anthropic says the test did not read chats and its data is being deleted.",
+   "sources": [
+    [
+     "Anthropic, \"Removing a fraud prevention test from Claude,\" Claude Help Center, updated Dec. 29, 2026 (primary)",
+     "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    ],
+    [
+     "MacRumors, Dec. 29, 2026",
+     "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
+    ]
+   ],
+   "body_file": "content/articles/anthropic-claude-umber-finch-removed.html",
+   "head_title": "Anthropic removes Claude device check after backlash | Wire Willow"
+  },
+  {
+   "id": "meta-wang-apology",
+   "slug": "meta-wang-apologizes-private-remarks",
+   "edition": "2026-12-30",
+   "url": "/2026/12/30/meta-wang-apologizes-private-remarks/",
+   "title": "Meta AI chief Wang apologizes for private AI remarks",
+   "dek": "The New York Times obtained a 45-minute summer recording; Wang says excerpts were out of context and his language was dumb and wrong.",
+   "category": "ai",
+   "date": "2026-12-30",
+   "published": "2026-12-30T12:23:42-08:00",
+   "modified": "2026-12-30T12:23:42-08:00",
+   "read_time": "2 min read",
+   "image": "/images/meta-wang-apologizes-private-remarks.webp",
+   "image_alt": "A bright conference stage with empty chairs in daylight",
+   "og_image": "https://wirewillow.com/images/og-meta-wang-apologizes-private-remarks.jpg",
+   "caption": "Illustration: Wire Willow. The remarks were one executive's private views, not a Meta plan.",
+   "sources": [
+    [
+     "The New York Times, Dec. 29, 2026, reporting a recording it obtained (primary reporting, as reported by TechCrunch and CNN)",
+     "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    ],
+    [
+     "CNN, Dec. 30, 2026",
+     "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk?cid=external-feeds_iluminar_meta"
+    ]
+   ],
+   "body_file": "content/articles/meta-wang-apologizes-private-remarks.html",
+   "head_title": "Meta AI chief Wang apologizes for private AI remarks | Wire Willow"
+  },
+  {
+   "id": "sony-playstation-policy",
+   "slug": "sony-playstation-ai-training-policy",
+   "edition": "2026-12-30",
+   "url": "/2026/12/30/sony-playstation-ai-training-policy/",
+   "title": "Sony PlayStation policy allows AI training on user data",
+   "dek": "Sony says the policy took effect Sept. 29 and may use personal information to train AI models; users were emailed only in late December.",
+   "category": "industry",
+   "date": "2026-12-30",
+   "published": "2026-12-30T12:23:42-08:00",
+   "modified": "2026-12-30T12:23:42-08:00",
+   "read_time": "2 min read",
+   "image": "/images/sony-playstation-ai-training-policy.webp",
+   "image_alt": "A bright living room with a game console and controller in daylight",
+   "og_image": "https://wirewillow.com/images/og-sony-playstation-ai-training-policy.jpg",
+   "caption": "Illustration: Wire Willow. Sony has not confirmed training a model on player data.",
+   "sources": [
+    [
+     "Sony Interactive Entertainment, PlayStation Privacy Policy, Version 10 (08.2026), effective Sept. 29, 2026 (primary, as quoted by The Verge and other outlets)",
+     "https://www.thurrott.com/games/345304/sony-is-now-using-playstation-gamers-data-for-ai-training"
+    ],
+    [
+     "The Verge, Dec. 29, 2026, as reported in full by outlets relaying its article",
+     "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    ]
+   ],
+   "body_file": "content/articles/sony-playstation-ai-training-policy.html",
+   "head_title": "Sony PlayStation policy allows AI training on user data | Wire Willow"
+  },
+  {
+   "id": "xpeng-iron-robots",
+   "slug": "xpeng-iron-robots-outearn-cars",
+   "edition": "2026-12-30",
+   "url": "/2026/12/30/xpeng-iron-robots-outearn-cars/",
+   "title": "XPeng CEO says robots could outearn cars in four years",
+   "dek": "He Xiaopeng told TechCrunch 75% of XPeng auto technology transfers to robots, with IRON mass production planned for January 2027.",
+   "category": "robotics",
+   "date": "2026-12-30",
+   "published": "2026-12-30T12:23:42-08:00",
+   "modified": "2026-12-30T12:23:42-08:00",
+   "read_time": "2 min read",
+   "image": "/images/xpeng-iron-robots-outearn-cars.webp",
+   "image_alt": "A bright showroom with a humanoid robot figure in daylight",
+   "og_image": "https://wirewillow.com/images/og-xpeng-iron-robots-outearn-cars.jpg",
+   "caption": "Illustration: Wire Willow. The outearn-cars line is the CEO's forecast, not a result.",
+   "sources": [
+    [
+     "TechCrunch, exclusive interview with He Xiaopeng, Dec. 29, 2026 (primary interview)",
+     "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    ],
+    [
+     "TechCrunch interview as reported by other outlets, Dec. 29-30, 2026",
+     "https://thebeat.tech/articles/xpengs-ceo-bets-robots-will-outearn-cars-within-four-years"
+    ]
+   ],
+   "body_file": "content/articles/xpeng-iron-robots-outearn-cars.html",
+   "head_title": "XPeng CEO says robots could outearn cars in four years | Wire Willow"
+  },
+  {
+   "id": "robbyant-funding",
+   "slug": "robbyant-ant-robot-funding-round",
+   "edition": "2026-12-30",
+   "url": "/2026/12/30/robbyant-ant-robot-funding-round/",
+   "title": "Robbyant raises 6 billion yuan for robot AI models",
+   "dek": "Robbyant says more than 20 investors joined the Series A, funding embodied-native foundation models and commercial deployment of LingBot.",
+   "category": "finance",
+   "date": "2026-12-30",
+   "published": "2026-12-30T12:23:42-08:00",
+   "modified": "2026-12-30T12:23:42-08:00",
+   "read_time": "2 min read",
+   "image": "/images/robbyant-ant-robot-funding-round.webp",
+   "image_alt": "A bright laboratory with robot arms on a bench in daylight",
+   "og_image": "https://wirewillow.com/images/og-robbyant-ant-robot-funding-round.jpg",
+   "caption": "Illustration: Wire Willow. Robbyant disclosed no valuation for the round.",
+   "sources": [
+    [
+     "Robbyant Series A announcement, Dec. 29, 2026 (primary, as reported by Reuters)",
+     "https://www.thehindubusinessline.com/info-tech/ant-group-founded-ai-firm-robbyantraises-840-million-in-funding-round/article71867858.ece"
+    ],
+    [
+     "Reuters, Dec. 29, 2026, as carried by BusinessLine and other outlets",
+     "https://therobotdaily.com/robbyant-6-billion-yuan-series-a-ant-group-robot-brain"
+    ]
+   ],
+   "body_file": "content/articles/robbyant-ant-robot-funding-round.html",
+   "head_title": "Robbyant raises 6 billion yuan for robot AI models | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -12196,6 +12370,25 @@
   },
   "2026-12-29": {
    "briefs": []
+  },
+  "2026-12-30": {
+   "briefs": [
+    {
+     "eyebrow": "INDUSTRY",
+     "title": "Springer Nature restores Nature and SpringerLink",
+     "body": "Springer Nature said in a statement on Tuesday, December 29 that nature.com and Springer Nature Link are back online and that all of its published research content can again be read and downloaded, five days after it shut its platforms down over a cybersecurity incident on December 24. Publishing of research papers will resume this week, it said, further functions will return in stages as final checks finish, and an update on new submissions will come in the coming days. Its teams, with outside experts, are still investigating, and it said there is no evidence research records have been impacted. This follows Edition No. 049, Story 1, which reported the shutdown; submissions, as distinct from reading, had no reopening date in the December 29 statement.",
+     "sources": [
+      [
+       "Springer Nature statement, Dec. 29, 2026 (primary, as carried by Nasdaq / RTTNews)",
+       "https://www.nasdaq.com/articles/springer-nature-restores-research-platforms-after-cybersecurity-incident"
+      ],
+      [
+       "Chemical &amp; Engineering News update, Dec. 29, 2026",
+       "https://cen.acs.org/policy/publishing/springer-nature-website-outage-cybersecurity/104/web/2026/12"
+      ]
+     ]
+    }
+   ]
   }
  },
  "editions": [
@@ -17347,11 +17540,101 @@
    "archive_summary": "4 stories: Springer Nature's outage, CXMT's removal from the Pentagon list, Samsung Display's 1,100Hz OLED panel, and Singapore's charges against Megaspeed.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 49
+  },
+  {
+   "id": "2026-12-30",
+   "kind": "edition",
+   "date": "2026-12-30",
+   "url": "/2026/12/30/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 050 \u2014 Wednesday, December 30, 2026",
+    "description": "Edition No. 050: Google says attacker stole Gemini 4 code in test breach \u2014 plus Anthropic removing its Claude device check, Meta's Wang apology, Sony's AI training policy, XPeng robots, and Robbyant's raise."
+   },
+   "lead_slug": "google-gemini-code-stolen-test",
+   "article_slugs": [
+    "google-gemini-code-stolen-test",
+    "anthropic-claude-umber-finch-removed",
+    "meta-wang-apologizes-private-remarks",
+    "sony-playstation-ai-training-policy",
+    "xpeng-iron-robots-outearn-cars",
+    "robbyant-ant-robot-funding-round"
+   ],
+   "briefs": "2026-12-30",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "Google says attacker stole Gemini 4 code in test breach",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Anthropic removes Claude device check after backlash",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Meta AI chief Wang apologizes for private AI remarks",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Sony PlayStation policy allows AI training on user data",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "XPeng CEO says robots could outearn cars in four years",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "Robbyant raises 6 billion yuan for robot AI models",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "2",
+     "Gemini 4 models whose code Google says an attacker copied"
+    ],
+    [
+     "<10%",
+     "Share of personal Claude accounts Anthropic's device check reached"
+    ],
+    [
+     "6B yuan",
+     "Robbyant's Series A for robot AI foundation models"
+    ],
+    [
+     "75%",
+     "Share of XPeng auto technology its CEO says transfers to robots"
+    ]
+   ],
+   "watchbox": [
+    "Whether Google names the Gemini code attacker",
+    "Anthropic's next fraud test and how it is announced",
+    "Whether the full Wang recording is published",
+    "Sony's answer on a PlayStation AI-training opt-out",
+    "XPeng's IRON production start in January 2027"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "Google says attacker stole Gemini 4 code in test breach",
+   "archive_summary": "6 stories and 1 brief: the Gemini code theft, Anthropic's device check, Wang's apology, Sony's policy, XPeng robots, Robbyant's raise, and Springer Nature's return.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 50
   }
  ],
  "homepage": {
-  "edition": "2026-12-29",
-  "briefs": "2026-12-29",
+  "edition": "2026-12-30",
+  "briefs": "2026-12-30",
   "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
