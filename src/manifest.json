@@ -10355,6 +10355,180 @@
    ],
    "body_file": "content/articles/robbyant-ant-robot-funding-round.html",
    "head_title": "Robbyant raises 6 billion yuan for robot AI models | Wire Willow"
+  },
+  {
+   "id": "us-p256-shift",
+   "slug": "us-agencies-p256-post-quantum",
+   "edition": "2026-12-31",
+   "url": "/2026/12/31/us-agencies-p256-post-quantum/",
+   "title": "US agencies name P-256 in faster post-quantum shift",
+   "dek": "Five agencies named DSA, Diffie-Hellman groups and pairing-based crypto as fix-now items, and NIST moved the P-256 cutoff to the end of 2027.",
+   "category": "ai",
+   "date": "2026-12-31",
+   "published": "2026-12-31T10:12:55-08:00",
+   "modified": "2026-12-31T10:12:55-08:00",
+   "read_time": "2 min read",
+   "image": "/images/us-agencies-p256-post-quantum.webp",
+   "image_alt": "A bright records room with shelves of bound volumes in daylight",
+   "og_image": "https://wirewillow.com/images/og-us-agencies-p256-post-quantum.jpg",
+   "caption": "Illustration: Wire Willow. The agencies still name no lab and no finding.",
+   "sources": [
+    [
+     "Joint statement of ODNI, ONCD, NSA, CISA and NIST, Dec. 30, 2026, and NIST revised transition schedule (primary, as reported in full by The Hacker News)",
+     "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    ],
+    [
+     "Symbolic Software analysis of the Dec. 30 statement and NIST timelines, Dec. 31, 2026",
+     "https://symbolic.software/blog/2026-12-31-usg-post-quantum-follow-up/"
+    ]
+   ],
+   "body_file": "content/articles/us-agencies-p256-post-quantum.html",
+   "head_title": "US agencies name P-256 in faster post-quantum shift | Wire Willow"
+  },
+  {
+   "id": "spacex-grok-claude",
+   "slug": "spacex-grok-claude-training-report",
+   "edition": "2026-12-31",
+   "url": "/2026/12/31/spacex-grok-claude-training-report/",
+   "title": "SpaceX trained Grok on Claude answers, Times reports",
+   "dek": "The Times says more than a dozen current and former staff described over a year of distillation, ended after Anthropic complained in November.",
+   "category": "ai",
+   "date": "2026-12-31",
+   "published": "2026-12-31T10:12:55-08:00",
+   "modified": "2026-12-31T10:12:55-08:00",
+   "read_time": "2 min read",
+   "image": "/images/spacex-grok-claude-training-report.webp",
+   "image_alt": "A bright rocket hangar with a spacecraft in daylight",
+   "og_image": "https://wirewillow.com/images/og-spacex-grok-claude-training-report.jpg",
+   "caption": "Illustration: Wire Willow. The distillation account is the Times' report, not a finding.",
+   "sources": [
+    [
+     "The New York Times, Dec. 30, 2026, reporting based on more than a dozen current and former SpaceX employees and internal memos (primary reporting, as relayed in full by Android Headlines and The Next Web)",
+     "https://www.androidheadlines.com/2026/12/spacex-used-anthropic-claude-train-grok-ai-distillation.html"
+    ],
+    [
+     "SiliconANGLE / The Decoder relays of the Times report, Dec. 30, 2026",
+     "https://trustthebench.com/news/spacex-grok-claude-distillation-report"
+    ]
+   ],
+   "body_file": "content/articles/spacex-grok-claude-training-report.html",
+   "head_title": "SpaceX trained Grok on Claude answers, Times reports | Wire Willow"
+  },
+  {
+   "id": "snap-teen-settlement",
+   "slug": "snap-teen-settlement-time-limit",
+   "edition": "2026-12-31",
+   "url": "/2026/12/31/snap-teen-settlement-time-limit/",
+   "title": "Snap settles teen safety claims for at least $337M",
+   "dek": "Snap will cap feed time for users aged 13 to 17 at 90 minutes a day by default, block most use overnight, and pay over eight years to 2034.",
+   "category": "industry",
+   "date": "2026-12-31",
+   "published": "2026-12-31T10:12:55-08:00",
+   "modified": "2026-12-31T10:12:55-08:00",
+   "read_time": "2 min read",
+   "image": "/images/snap-teen-settlement-time-limit.webp",
+   "image_alt": "A bright desk with smartphones and a clock in daylight",
+   "og_image": "https://wirewillow.com/images/og-snap-teen-settlement-time-limit.jpg",
+   "caption": "Illustration: Wire Willow. Snap did not admit wrongdoing in the settlement.",
+   "sources": [
+    [
+     "Snap Inc. Form 8-K and newsroom announcement, Dec. 30, 2026 (primary, as reported in full by Inc. and state attorneys general releases)",
+     "https://www.inc.com/kevin-haynes/snapchats-500-million-reckoning-spells-a-major-shake-up/91460694"
+    ],
+    [
+     "New York and California attorneys general releases, Dec. 30, 2026, as carried in full by the Milwaukee Journal Sentinel",
+     "https://www.jsonline.com/story/news/2026/12/30/snapchat-settlement-new-child-safety-measures-time-limits/93426996007/"
+    ]
+   ],
+   "body_file": "content/articles/snap-teen-settlement-time-limit.html",
+   "head_title": "Snap settles teen safety claims for at least $337M | Wire Willow"
+  },
+  {
+   "id": "xiaomi-robotics-2",
+   "slug": "xiaomi-robotics-2-factory-run",
+   "edition": "2026-12-31",
+   "url": "/2026/12/31/xiaomi-robotics-2-factory-run/",
+   "title": "Xiaomi robot model folds 3,294 boxes in 20-hour run",
+   "dek": "Xiaomi says one set of weights finished 52 of 96 scored trials on unseen tasks, and the model is not yet out for outsiders to test themselves.",
+   "category": "robotics",
+   "date": "2026-12-31",
+   "published": "2026-12-31T10:12:55-08:00",
+   "modified": "2026-12-31T10:12:55-08:00",
+   "read_time": "2 min read",
+   "image": "/images/xiaomi-robotics-2-factory-run.webp",
+   "image_alt": "A bright factory floor with robots folding boxes in daylight",
+   "og_image": "https://wirewillow.com/images/og-xiaomi-robotics-2-factory-run.jpg",
+   "caption": "Illustration: Wire Willow. Every figure in the run is Xiaomi's own measurement.",
+   "sources": [
+    [
+     "Xiaomi Robotics, Xiaomi-Robotics-2 project page and repository, Dec. 30, 2026 (primary)",
+     "https://therobotdaily.com/xiaomi-robotics-2-one-model-200-tasks-20-hour-factory-run"
+    ],
+    [
+     "Pandaily reporting on the Dec. 30 release, as carried in full by The Robotics Media",
+     "https://theroboticsmedia.com/article/xiaomi-robotics-2-foundation-model-3294-bins-20-hours"
+    ]
+   ],
+   "body_file": "content/articles/xiaomi-robotics-2-factory-run.html",
+   "head_title": "Xiaomi robot model folds 3,294 boxes in 20-hour run | Wire Willow"
+  },
+  {
+   "id": "xtx-cva-debuts",
+   "slug": "xtx-cva-hong-kong-debuts",
+   "edition": "2026-12-31",
+   "url": "/2026/12/31/xtx-cva-hong-kong-debuts/",
+   "title": "XTX and CVA more than double in Hong Kong debuts",
+   "dek": "The two Shenzhen chip designers raised HK$973.1 million combined; CVA's retail tranche was subscribed 6,378.59 times, XTX's 403.3 times.",
+   "category": "finance",
+   "date": "2026-12-31",
+   "published": "2026-12-31T10:12:55-08:00",
+   "modified": "2026-12-31T10:12:55-08:00",
+   "read_time": "2 min read",
+   "image": "/images/xtx-cva-hong-kong-debuts.webp",
+   "image_alt": "A bright stock exchange hall with a large screen in daylight",
+   "og_image": "https://wirewillow.com/images/og-xtx-cva-hong-kong-debuts.jpg",
+   "caption": "Illustration: Wire Willow. A first-day price set by retail orders is weak evidence of value.",
+   "sources": [
+    [
+     "Reuters, Dec. 30, 2026, reporting the closes and the companies' allotment results (primary reporting)",
+     "https://www.communicationstoday.co.in/chinese-chip-designers-cva-innovation-xtx-technology-surge/"
+    ],
+    [
+     "CompaniesHistory analysis of the allotment results and prospectus figures, Dec. 31, 2026",
+     "https://www.companieshistory.com/two-chinese-chip-designers-more-than-double-in-hong-kong-trading-debuts/"
+    ]
+   ],
+   "body_file": "content/articles/xtx-cva-hong-kong-debuts.html",
+   "head_title": "XTX and CVA more than double in Hong Kong debuts | Wire Willow"
+  },
+  {
+   "id": "death-bets-act",
+   "slug": "trump-death-bets-act-signed",
+   "edition": "2026-12-31",
+   "url": "/2026/12/31/trump-death-bets-act-signed/",
+   "title": "Trump signs ban on prediction bets on war and death",
+   "dek": "The DEATH BETS Act, S. 4035, binds only markets registered with the CFTC; it adds a ban on contracts that turn on an individual's death.",
+   "category": "finance",
+   "date": "2026-12-31",
+   "published": "2026-12-31T10:12:55-08:00",
+   "modified": "2026-12-31T10:12:55-08:00",
+   "read_time": "2 min read",
+   "image": "/images/trump-death-bets-act-signed.webp",
+   "image_alt": "A bright government building with columns in daylight",
+   "og_image": "https://wirewillow.com/images/og-trump-death-bets-act-signed.jpg",
+   "caption": "Illustration: Wire Willow. The ban binds only markets registered with the CFTC.",
+   "sources": [
+    [
+     "Engadget, Dec. 30, 2026, reporting the signing and the sponsors' statements",
+     "https://www.engadget.com/2360764/trump-signs-death-bets-act/"
+    ],
+    [
+     "Text and legislative history of S. 4035 as reported by CryptoNews, Dec. 30, 2026",
+     "https://cryptonews.com/news/trump-signs-death-bets-act-prediction-markets/"
+    ]
+   ],
+   "body_file": "content/articles/trump-death-bets-act-signed.html",
+   "head_title": "Trump signs ban on prediction bets on war and death | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -12385,6 +12559,36 @@
       [
        "Chemical &amp; Engineering News update, Dec. 29, 2026",
        "https://cen.acs.org/policy/publishing/springer-nature-website-outage-cybersecurity/104/web/2026/12"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12-31": {
+   "briefs": [
+    {
+     "eyebrow": "AI",
+     "title": "Anthropic foiled break-in attempts, Reuters source says",
+     "body": "Anthropic detected and stopped attempts to break into its systems similar to the intrusion Google disclosed on Tuesday, December 29, a source familiar with the matter told Reuters on Wednesday, December 30. The source said Anthropic has no indication anything was stolen, and found no impact on source code, customer or employee data, models or model weights. Reuters could not establish whether the same actor was behind both the Google intrusion and the Anthropic attempts, and Anthropic itself has made no statement in the reporting; this is a single-source report, carried as a brief for that reason. It follows Edition No. 050, Story 1, on the theft of Gemini 4 code.",
+     "sources": [
+      [
+       "Reuters, Dec. 30, 2026",
+       "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+      ]
+     ]
+    },
+    {
+     "eyebrow": "INDUSTRY",
+     "title": "Google removes Pixel Camera Coach on January 31",
+     "body": "Google has emailed Pixel 10 and Pixel 11 owners that Camera Coach, the Gemini-powered feature in the Pixel Camera app that suggests framing, angles and modes while a photo is being composed, will no longer be available starting January 31, 2027. The email, published in full by Droid Life, gives a 30-day transition window, says no action is needed, that removal is automatic, and that existing photos and videos are not affected, and it points owners to the My Pixel app for tips. The email gives no reason; Google told Android Authority and 9to5Google, as reported by The Verge and other outlets on December 30, that the feature saw limited use. No replacement has been announced.",
+     "sources": [
+      [
+       "Google email to Pixel owners, Dec. 29-30, 2026 (primary, published in full by Droid Life)",
+       "https://www.droid-life.com/2026/12/29/google-kills-off-camera-coach-on-pixel-10-and-11/"
+      ],
+      [
+       "The Verge, Dec. 30, 2026, as reported in full by MobileSyrup",
+       "https://mobilesyrup.com/2026/12/30/google-pixel-camera-coach-shutdown-2027"
       ]
      ]
     }
@@ -17630,12 +17834,102 @@
    "archive_summary": "6 stories and 1 brief: the Gemini code theft, Anthropic's device check, Wang's apology, Sony's policy, XPeng robots, Robbyant's raise, and Springer Nature's return.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 50
+  },
+  {
+   "id": "2026-12-31",
+   "kind": "edition",
+   "date": "2026-12-31",
+   "url": "/2026/12/31/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 051 \u2014 Thursday, December 31, 2026",
+    "description": "Edition No. 051: US agencies name P-256 in faster post-quantum shift \u2014 plus SpaceX's Grok training report, Snap's teen settlement, Xiaomi's robot run, Hong Kong debuts, and the DEATH BETS Act."
+   },
+   "lead_slug": "us-agencies-p256-post-quantum",
+   "article_slugs": [
+    "us-agencies-p256-post-quantum",
+    "spacex-grok-claude-training-report",
+    "snap-teen-settlement-time-limit",
+    "xiaomi-robotics-2-factory-run",
+    "xtx-cva-hong-kong-debuts",
+    "trump-death-bets-act-signed"
+   ],
+   "briefs": "2026-12-31",
+   "briefs_label": "Two more things",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "US agencies name P-256 in faster post-quantum shift",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "SpaceX trained Grok on Claude answers, Times reports",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "Snap settles teen safety claims for at least $337M",
+     "",
+     ""
+    ],
+    [
+     "ROBOTICS",
+     "Xiaomi robot model folds 3,294 boxes in 20-hour run",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "XTX and CVA more than double in Hong Kong debuts",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "Trump signs ban on prediction bets on war and death",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "2027",
+     "NIST's new cutoff year for P-256 in new signatures"
+    ],
+    [
+     "$337M",
+     "Floor of Snap's teen-safety settlement with 38 attorneys general"
+    ],
+    [
+     "3,294",
+     "Boxes Xiaomi's robot model folded in a 20-hour factory run"
+    ],
+    [
+     "6,378x",
+     "Retail oversubscription of CVA's Hong Kong offering"
+    ]
+   ],
+   "watchbox": [
+    "Whether any AI lab confirms the agencies' cryptography finding",
+    "Anthropic's and SpaceX's formal word on the Grok training report",
+    "Court approvals of the Snap settlement in each state",
+    "Xiaomi-Robotics-2's open-source release and outside tests",
+    "Whether the DEATH BETS Act changes Kalshi's contract list"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "US agencies name P-256 in faster post-quantum shift",
+   "archive_summary": "6 stories and 2 briefs: the post-quantum shift, the Grok distillation report, Snap's settlement, Xiaomi's robots, two Hong Kong debuts, the DEATH BETS Act, Anthropic's foiled break-ins, and Pixel Camera Coach's end.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 51
   }
  ],
  "homepage": {
-  "edition": "2026-12-30",
-  "briefs": "2026-12-30",
-  "briefs_label": "One more thing",
+  "edition": "2026-12-31",
+  "briefs": "2026-12-31",
+  "briefs_label": "Two more things",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
