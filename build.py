@@ -408,7 +408,7 @@ def derive(m):
         e["head"]["og_image"] = lead["og_image"] if lead else site["default_og_image"]
         e["head"]["og_image_alt"] = lead["image_alt"] if lead else site["default_og_image_alt"]
     m["homepage"]["lastmod"] = max(e["lastmod"] for e in m["editions"])
-    m["desks_in_use"] = [label for value, label in DESKS
+    m["desks_in_use"] = [(value, label) for value, label in DESKS
                          if any(a["category"] == value for a in m["articles"])]
 
 
@@ -757,7 +757,9 @@ class Builder:
             "footer_intro": esc(self.site["footer_intro"]),
             "footer_edition": esc(edition_line),
             "footer_fine": esc(fine_line),
-            "footer_desks": " · ".join(esc(d) for d in self.m["desks_in_use"]),
+            "footer_desks": " · ".join(
+                '<a href="/?desk=%s">%s</a>' % (esc(value), esc(label))
+                for value, label in self.m["desks_in_use"]),
         })
 
     def default_footer(self):
