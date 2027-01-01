@@ -50,6 +50,18 @@ function initFilter() {
     });
   }
   search.addEventListener("input", apply);
+
+  /* Footer desk links arrive as /?desk=<filter>. When today's edition has
+   * that desk, start with it already selected; otherwise ignore the
+   * parameter and show the whole front page. */
+  const requested = new URLSearchParams(window.location.search).get("desk");
+  if (requested && buttons.some((b) => b.dataset.filter === requested)) {
+    filter = requested;
+    for (const b of buttons) {
+      b.setAttribute("aria-pressed", String(b.dataset.filter === requested));
+    }
+    apply();
+  }
 }
 
 /* ---------- 2. Ticker pause control (WCAG 2.2.2) ---------- */
