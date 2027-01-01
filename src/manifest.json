@@ -10529,6 +10529,209 @@
    ],
    "body_file": "content/articles/trump-death-bets-act-signed.html",
    "head_title": "Trump signs ban on prediction bets on war and death | Wire Willow"
+  },
+  {
+   "id": "grok-5-beta",
+   "slug": "spacexsi-grok-5-beta-launch",
+   "edition": "2027-01-01",
+   "url": "/2027/01/01/spacexsi-grok-5-beta-launch/",
+   "title": "SpaceXSI opens Grok 5 beta at half price",
+   "dek": "Grok 5 scored 60 on Artificial Analysis, behind Opus 5.6 at 65 and GPT-6.3 Astra at 61, in a closed beta for Ultra and enterprise users.",
+   "category": "ai",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:04:27-08:00",
+   "modified": "2027-01-01T11:04:27-08:00",
+   "read_time": "2 min read",
+   "image": "/images/spacexsi-grok-5-beta-launch.webp",
+   "image_alt": "A bright control room with screens and consoles in daylight",
+   "og_image": "https://wirewillow.com/images/og-spacexsi-grok-5-beta-launch.jpg",
+   "caption": "Illustration: Wire Willow. Grok 5's launch scores are early beta figures.",
+   "sources": [
+    [
+     "SpaceX Super Intelligence, Introducing Grok 5, Dec. 31, 2026 (primary, as reported in full by TSN)",
+     "https://tsnmedia.org/grok-5-beta-launch/"
+    ],
+    [
+     "Artificial Analysis listing and beta pricing, as reported Jan. 1, 2027",
+     "https://trustloud.com/grok-5-release-date/"
+    ]
+   ],
+   "body_file": "content/articles/spacexsi-grok-5-beta-launch.html",
+   "head_title": "SpaceXSI opens Grok 5 beta at half price | Wire Willow"
+  },
+  {
+   "id": "anthropic-sift-titles",
+   "slug": "anthropic-claude-titles-sift",
+   "edition": "2027-01-01",
+   "url": "/2027/01/01/anthropic-claude-titles-sift/",
+   "title": "Anthropic sent Claude chat titles to Sift",
+   "dek": "Anthropic says titles, some page addresses and, in limited cases, phone location went to fraud vendor Sift from June 2024 to December 2026.",
+   "category": "ai",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:04:27-08:00",
+   "modified": "2027-01-01T11:04:27-08:00",
+   "read_time": "2 min read",
+   "image": "/images/anthropic-claude-titles-sift.webp",
+   "image_alt": "A bright desk with index cards and a laptop in daylight",
+   "og_image": "https://wirewillow.com/images/og-anthropic-claude-titles-sift.jpg",
+   "caption": "Illustration: Wire Willow. What went to Sift was titles, not full conversations.",
+   "sources": [
+    [
+     "Anthropic Help Center notice, Jan. 1, 2027, and Rahul Patil apology, Jan. 1, 2027 (primary, as reported in full)",
+     "https://cms.llms.blog/anthropic-put-the-sift-sharing-in-writing-two-and-a-half-years-of-chat-titles/"
+    ],
+    [
+     "Cybersecurity News report on the notice, Jan. 1, 2027",
+     "https://cybersecuritynews.com/claude-shared-private-chat-titles/"
+    ]
+   ],
+   "body_file": "content/articles/anthropic-claude-titles-sift.html",
+   "head_title": "Anthropic sent Claude chat titles to Sift | Wire Willow"
+  },
+  {
+   "id": "codex-opt-out",
+   "slug": "openai-codex-code-opt-out",
+   "edition": "2027-01-01",
+   "url": "/2027/01/01/openai-codex-code-opt-out/",
+   "title": "OpenAI Codex sent local code despite opt-out",
+   "dek": "OpenAI says a June bug sent Git diffs after each turn; it has disabled the feature, discards the events and says training opt-outs held.",
+   "category": "ai",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:04:27-08:00",
+   "modified": "2027-01-01T11:04:27-08:00",
+   "read_time": "2 min read",
+   "image": "/images/openai-codex-code-opt-out.webp",
+   "image_alt": "A bright workshop bench with a laptop and tools in daylight",
+   "og_image": "https://wirewillow.com/images/og-openai-codex-code-opt-out.jpg",
+   "caption": "Illustration: Wire Willow. OpenAI says training opt-outs held on its servers.",
+   "sources": [
+    [
+     "OpenAI Codex lead Thibault Sottiaux statements, Dec. 31, 2026 (primary, as reported in full)",
+     "https://web-observer.com/openai-codex-sent-local-code-changes-analytics-off-december-2026/"
+    ],
+    [
+     "Mooth / Clark Holton technical test, Dec. 31, 2026, as reported in full",
+     "https://www.llms.blog/posts/openais-codex-app-sent-opted-out-code-to-its-servers-since-june"
+    ]
+   ],
+   "body_file": "content/articles/openai-codex-code-opt-out.html",
+   "head_title": "OpenAI Codex sent local code despite opt-out | Wire Willow"
+  },
+  {
+   "id": "starcloud-fcc",
+   "slug": "fcc-starcloud-88000-satellites",
+   "edition": "2027-01-01",
+   "url": "/2027/01/01/fcc-starcloud-88000-satellites/",
+   "title": "FCC clears Starcloud for 88,000 satellites",
+   "dek": "The order is the FCC's second for an orbital AI data center; first deployment is due by Dec. 30, 2033, and the full fleet by Dec. 30, 2040.",
+   "category": "ai",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:04:27-08:00",
+   "modified": "2027-01-01T11:04:27-08:00",
+   "read_time": "1 min read",
+   "image": "/images/fcc-starcloud-88000-satellites.webp",
+   "image_alt": "A bright sky with satellites above a horizon in daylight",
+   "og_image": "https://wirewillow.com/images/og-fcc-starcloud-88000-satellites.jpg",
+   "caption": "Illustration: Wire Willow. 88,000 is a licence ceiling, not a fleet.",
+   "sources": [
+    [
+     "Federal Communications Commission, Report and Order DA-26-1400, adopted and released Dec. 31, 2026 (primary)",
+     "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space"
+    ],
+    [
+     "Engadget, Jan. 1, 2027",
+     "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+    ]
+   ],
+   "body_file": "content/articles/fcc-starcloud-88000-satellites.html",
+   "head_title": "FCC clears Starcloud for 88,000 satellites | Wire Willow"
+  },
+  {
+   "id": "faa-asi-warrant",
+   "slug": "faa-warrant-asi-stake",
+   "edition": "2027-01-01",
+   "url": "/2027/01/01/faa-warrant-asi-stake/",
+   "title": "FAA takes warrant for up to 10% of ASI",
+   "dek": "The warrant cost nothing up front; ASI holds a 12-year FAA contract worth about $875 million and a $3 billion valuation from October.",
+   "category": "finance",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:04:27-08:00",
+   "modified": "2027-01-01T11:04:27-08:00",
+   "read_time": "2 min read",
+   "image": "/images/faa-warrant-asi-stake.webp",
+   "image_alt": "A bright airport control tower in daylight",
+   "og_image": "https://wirewillow.com/images/og-faa-warrant-asi-stake.jpg",
+   "caption": "Illustration: Wire Willow. A warrant is an option, not an owned stake.",
+   "sources": [
+    [
+     "Federal Aviation Administration announcement, Dec. 31, 2026 (primary)",
+     "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+    ],
+    [
+     "TechCrunch, Dec. 31, 2026, reporting The Wall Street Journal's 10 percent figure",
+     "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+    ]
+   ],
+   "body_file": "content/articles/faa-warrant-asi-stake.html",
+   "head_title": "FAA takes warrant for up to 10% of ASI | Wire Willow"
+  },
+  {
+   "id": "riemann-claims",
+   "slug": "ai-riemann-claims-experts",
+   "edition": "2027-01-01",
+   "url": "/2027/01/01/ai-riemann-claims-experts/",
+   "title": "AI agents claim Riemann proof, experts puzzled",
+   "dek": "TechCrunch, citing the Times, says OpenAI agents used tensor geometry; none of the rival Riemann claims has been accepted as a proof yet.",
+   "category": "ai",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:04:27-08:00",
+   "modified": "2027-01-01T11:04:27-08:00",
+   "read_time": "2 min read",
+   "image": "/images/ai-riemann-claims-experts.webp",
+   "image_alt": "A bright chalkboard with chalk and an eraser in daylight",
+   "og_image": "https://wirewillow.com/images/og-ai-riemann-claims-experts.jpg",
+   "caption": "Illustration: Wire Willow. The Riemann claims are claims, not accepted proofs.",
+   "sources": [
+    [
+     "TechCrunch, Dec. 31, 2026, reporting a New York Times account (primary reporting for this draft)",
+     "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    ],
+    [
+     "Audit of OpenAI's Dec. 31, 2026 mathematics repository release, Jan. 1, 2027",
+     "https://notes.suhaib.in/docs/insights/openai-math-new-years-eve-drop-55-papers-deep-analysis/"
+    ]
+   ],
+   "body_file": "content/articles/ai-riemann-claims-experts.html",
+   "head_title": "AI agents claim Riemann proof, experts puzzled | Wire Willow"
+  },
+  {
+   "id": "state-laws-jan1",
+   "slug": "state-tech-laws-january-1",
+   "edition": "2027-01-01",
+   "url": "/2027/01/01/state-tech-laws-january-1/",
+   "title": "New state tech laws take effect January 1",
+   "dek": "New York's RAISE Act and California AI and data-center laws are among the rules in force today; New York's teen feed ban starts Jan. 25.",
+   "category": "industry",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:04:27-08:00",
+   "modified": "2027-01-01T11:04:27-08:00",
+   "read_time": "2 min read",
+   "image": "/images/state-tech-laws-january-1.webp",
+   "image_alt": "A bright state capitol building in daylight",
+   "og_image": "https://wirewillow.com/images/og-state-tech-laws-january-1.jpg",
+   "caption": "Illustration: Wire Willow. The laws are in force; enforcement is not yet settled.",
+   "sources": [
+    [
+     "The Verge, Meet the new tech laws of 2027, Jan. 1, 2027, as reported in full",
+     "https://businessreviewamerica.com/meet-the-new-tech-laws-of-2027/"
+    ],
+    [
+     "Davis Polk client update on the New York RAISE Act, effective Jan. 1, 2027",
+     "https://www.davispolk.com/print/pdf/node/116668"
+    ]
+   ],
+   "body_file": "content/articles/state-tech-laws-january-1.html",
+   "head_title": "New state tech laws take effect January 1 | Wire Willow"
   }
  ],
  "brief_sets": {
@@ -12593,6 +12796,9 @@
      ]
     }
    ]
+  },
+  "2027-01-01": {
+   "briefs": []
   }
  },
  "editions": [
@@ -17924,12 +18130,109 @@
    "archive_summary": "6 stories and 2 briefs: the post-quantum shift, the Grok distillation report, Snap's settlement, Xiaomi's robots, two Hong Kong debuts, the DEATH BETS Act, Anthropic's foiled break-ins, and Pixel Camera Coach's end.",
    "archive_read_text": "Read the full edition \u2192",
    "seq": 51
+  },
+  {
+   "id": "2027-01-01",
+   "kind": "edition",
+   "date": "2027-01-01",
+   "url": "/2027/01/01/",
+   "head": {
+    "title": "Wire Willow \u2014 Edition No. 052 \u2014 Friday, January 1, 2027",
+    "description": "Edition No. 052: SpaceXSI opens Grok 5 beta at half price \u2014 plus Anthropic's Sift title-sharing, the Codex opt-out bug, Starcloud's 88,000 satellites, the FAA's ASI warrant, Riemann claims, and new state tech laws."
+   },
+   "lead_slug": "spacexsi-grok-5-beta-launch",
+   "article_slugs": [
+    "spacexsi-grok-5-beta-launch",
+    "anthropic-claude-titles-sift",
+    "openai-codex-code-opt-out",
+    "fcc-starcloud-88000-satellites",
+    "faa-warrant-asi-stake",
+    "ai-riemann-claims-experts",
+    "state-tech-laws-january-1"
+   ],
+   "briefs": "2027-01-01",
+   "briefs_label": "One more thing",
+   "briefs_links": false,
+   "ticker": [
+    [
+     "AI",
+     "SpaceXSI opens Grok 5 beta at half price",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "Anthropic sent Claude chat titles to Sift",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "OpenAI Codex sent local code despite opt-out",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "FCC clears Starcloud for 88,000 satellites",
+     "",
+     ""
+    ],
+    [
+     "FINANCE",
+     "FAA takes warrant for up to 10% of ASI",
+     "",
+     ""
+    ],
+    [
+     "AI",
+     "AI agents claim Riemann proof, experts puzzled",
+     "",
+     ""
+    ],
+    [
+     "INDUSTRY",
+     "New state tech laws take effect January 1",
+     "",
+     ""
+    ]
+   ],
+   "band_stats": [
+    [
+     "60",
+     "Grok 5's Artificial Analysis score, behind Opus 5.6 at 65"
+    ],
+    [
+     "1 MiB",
+     "Per-turn ceiling on Codex diff uploads in the tested build"
+    ],
+    [
+     "88,000",
+     "Satellites the FCC cleared Starcloud to deploy"
+    ],
+    [
+     "10%",
+     "Ceiling on the FAA's warrant in Air Space Intelligence"
+    ]
+   ],
+   "watchbox": [
+    "Grok 5's model card and wider beta access",
+    "Whether Sift confirms the Claude titles are deleted",
+    "OpenAI's published analytics list and settings rework",
+    "Starcloud's first satellite launch date",
+    "Whether the FAA ever exercises the ASI warrant"
+   ],
+   "footer_fine": "Illustrations: original editorial artwork created for this edition",
+   "archive_headline": "SpaceXSI opens Grok 5 beta at half price",
+   "archive_summary": "7 stories: Grok 5's beta, Anthropic's Sift notice, the Codex opt-out bug, Starcloud's satellite clearance, the FAA's warrant, the Riemann claims, and the new state tech laws.",
+   "archive_read_text": "Read the full edition \u2192",
+   "seq": 52
   }
  ],
  "homepage": {
-  "edition": "2026-12-31",
-  "briefs": "2026-12-31",
-  "briefs_label": "Two more things",
+  "edition": "2027-01-01",
+  "briefs": "2027-01-01",
+  "briefs_label": "One more thing",
   "briefs_links": false,
   "head": {
    "title": "Wire Willow \u2014 Daily Tech News: AI, Robotics, Drones, Fintech & Gossip",
